@@ -1,0 +1,29 @@
+services:
+  mitsubunkun:
+    image: thzhth/mitsubunkun:latest
+    platform: linux/amd64
+    container_name: mitsubunkun
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 30s
+    shm_size: 512m
+    security_opt:
+      - no-new-privileges:true
+      - seccomp:./chromium-seccomp.json
+    env_file:
+      - ./mitsubunkun.env
+    ports:
+      - "127.0.0.1:7530:7530"
+      - "127.0.0.1:6080:6080"
+    volumes:
+      - data:/var/lib/postgresql
+      - type: bind
+        source: /srv/asmr
+        target: /library
+        read_only: true
+        bind:
+          create_host_path: false
+
+volumes:
+  data:
+    name: mitsubunkun-data
