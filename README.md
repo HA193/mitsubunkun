@@ -11,7 +11,7 @@
 
 <p align="center"><a href="https://github.com/HA193/mitsubunkun/releases/latest">Windows · Android 다운로드</a> · <a href="#docker">Docker 설치</a> · <a href="https://github.com/HA193/mitsubunkun-extensions/releases/latest">확장</a> · <a href="https://github.com/HA193/mitsubunkun-addon/releases/latest">애드온</a><br>
 <sub><strong>한국어</strong> | <a href="./README.ja.md">日本語</a> | <a href="./README.en.md">English</a> | <a href="./README.zh-CN.md">简体中文</a> | <a href="./README.zh-TW.md">繁體中文</a></sub></p>
-<sub><strong><a href="https://arca.live/b/momoirocode/190279799">및챈이여 영원하라</a></strong></sub></p>
+<p align="center"><sub><strong><a href="https://arca.live/b/momoirocode/190279799">및챈이여 영원하라</a></strong></sub></p>
 ---
 
 https://github.com/user-attachments/assets/d3790a85-ed4d-4249-96cc-2a269e1610c5
