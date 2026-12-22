@@ -9,14 +9,14 @@
   </picture>
 </p>
 
-<p align="center"><a href="https://github.com/HA193/mitsubunkun/releases/latest">下载 Windows 和 Android 版</a> · <a href="#docker">Docker 安装</a> · <a href="https://github.com/HA193/mitsubunkun-extensions/releases/latest">扩展</a> · <a href="https://github.com/HA193/mitsubunkun-addon/releases/latest">附加组件</a></p>
-<p align="center"><sub><a href="./README.md">한국어</a> | <a href="./README.ja.md">日本語</a> | <a href="./README.en.md">English</a> | <strong>简体中文</strong> | <a href="./README.zh-TW.md">繁體中文</a></sub></p>
+<p align="center"><a href="https://github.com/HA193/mitsubunkun/releases/latest">下载 Windows 和 Android 版</a> · <a href="#docker">Docker 安装</a> · <a href="https://github.com/HA193/mitsubunkun-extensions/releases/latest">扩展</a> · <a href="https://github.com/HA193/mitsubunkun-addon/releases/latest">附加组件</a><br>
+<sub><a href="./README.md">한국어</a> | <a href="./README.ja.md">日本語</a> | <a href="./README.en.md">English</a> | <strong>简体中文</strong> | <a href="./README.zh-TW.md">繁體中文</a></sub></p>
 
 ---
 
 https://github.com/user-attachments/assets/7daf2043-6032-40fb-8107-d8b48ce8913e
 
-<p align="center"><sub><a href="https://youtu.be/6ua4CEJxLkg">在 YouTube 上观看 · 4K 60fps</a></sub></p>
+<p align="center"><sup><a href="https://youtu.be/6ua4CEJxLkg">在 YouTube 上观看 · 4K 60fps</a></sup></p>
 
 **Mitsubunkun** 是一个私人音声库。你可以把 ASMR 和同人音声作品收在一起，打开浏览器就能听。
 

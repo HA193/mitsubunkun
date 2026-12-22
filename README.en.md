@@ -9,14 +9,14 @@
   </picture>
 </p>
 
-<p align="center"><a href="https://github.com/HA193/mitsubunkun/releases/latest">Windows and Android downloads</a> · <a href="#docker">Install with Docker</a> · <a href="https://github.com/HA193/mitsubunkun-extensions/releases/latest">Extensions</a> · <a href="https://github.com/HA193/mitsubunkun-addon/releases/latest">Add-ons</a></p>
-<p align="center"><sub><a href="./README.md">한국어</a> | <a href="./README.ja.md">日本語</a> | <strong>English</strong> | <a href="./README.zh-CN.md">简体中文</a> | <a href="./README.zh-TW.md">繁體中文</a></sub></p>
+<p align="center"><a href="https://github.com/HA193/mitsubunkun/releases/latest">Windows and Android downloads</a> · <a href="#docker">Install with Docker</a> · <a href="https://github.com/HA193/mitsubunkun-extensions/releases/latest">Extensions</a> · <a href="https://github.com/HA193/mitsubunkun-addon/releases/latest">Add-ons</a><br>
+<sub><a href="./README.md">한국어</a> | <a href="./README.ja.md">日本語</a> | <strong>English</strong> | <a href="./README.zh-CN.md">简体中文</a> | <a href="./README.zh-TW.md">繁體中文</a></sub></p>
 
 ---
 
 https://github.com/user-attachments/assets/0435ea65-e08e-487a-b61b-172b0dced914
 
-<p align="center"><sub><a href="https://youtu.be/28Y5Jwbt_Ns">Watch on YouTube · 4K 60fps</a></sub></p>
+<p align="center"><sup><a href="https://youtu.be/28Y5Jwbt_Ns">Watch on YouTube · 4K 60fps</a></sup></p>
 
 **Mitsubunkun** is a personal library for ASMR and indie Japanese audio dramas. Bring your collection together and listen from your browser.
 

@@ -9,14 +9,14 @@
   </picture>
 </p>
 
-<p align="center"><a href="https://github.com/HA193/mitsubunkun/releases/latest">Windows・Android 版のダウンロード</a> · <a href="#docker">Docker での導入</a> · <a href="https://github.com/HA193/mitsubunkun-extensions/releases/latest">拡張機能</a> · <a href="https://github.com/HA193/mitsubunkun-addon/releases/latest">アドオン</a></p>
-<p align="center"><sub><a href="./README.md">한국어</a> | <strong>日本語</strong> | <a href="./README.en.md">English</a> | <a href="./README.zh-CN.md">简体中文</a> | <a href="./README.zh-TW.md">繁體中文</a></sub></p>
+<p align="center"><a href="https://github.com/HA193/mitsubunkun/releases/latest">Windows・Android 版のダウンロード</a> · <a href="#docker">Docker での導入</a> · <a href="https://github.com/HA193/mitsubunkun-extensions/releases/latest">拡張機能</a> · <a href="https://github.com/HA193/mitsubunkun-addon/releases/latest">アドオン</a><br>
+<sub><a href="./README.md">한국어</a> | <strong>日本語</strong> | <a href="./README.en.md">English</a> | <a href="./README.zh-CN.md">简体中文</a> | <a href="./README.zh-TW.md">繁體中文</a></sub></p>
 
 ---
 
 https://github.com/user-attachments/assets/6d8d01cb-98f1-4348-a3f8-7ccfd960a3e8
 
-<p align="center"><sub><a href="https://youtu.be/BOcDaAbdhck">YouTube で見る · 4K 60fps</a></sub></p>
+<p align="center"><sup><a href="https://youtu.be/BOcDaAbdhck">YouTube で見る · 4K 60fps</a></sup></p>
 
 **Mitsubunkun（みっつぶんくん）** は、ASMR や同人音声をひとまとめにして、ブラウザで聴ける自分専用のライブラリです。
 

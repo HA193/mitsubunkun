@@ -9,14 +9,14 @@
   </picture>
 </p>
 
-<p align="center"><a href="https://github.com/HA193/mitsubunkun/releases/latest">Windows · Android 다운로드</a> · <a href="#docker">Docker 설치</a> · <a href="https://github.com/HA193/mitsubunkun-extensions/releases/latest">확장</a> · <a href="https://github.com/HA193/mitsubunkun-addon/releases/latest">애드온</a></p>
-<p align="center"><sub><strong>한국어</strong> | <a href="./README.ja.md">日本語</a> | <a href="./README.en.md">English</a> | <a href="./README.zh-CN.md">简体中文</a> | <a href="./README.zh-TW.md">繁體中文</a></sub></p>
+<p align="center"><a href="https://github.com/HA193/mitsubunkun/releases/latest">Windows · Android 다운로드</a> · <a href="#docker">Docker 설치</a> · <a href="https://github.com/HA193/mitsubunkun-extensions/releases/latest">확장</a> · <a href="https://github.com/HA193/mitsubunkun-addon/releases/latest">애드온</a><br>
+<sub><strong>한국어</strong> | <a href="./README.ja.md">日本語</a> | <a href="./README.en.md">English</a> | <a href="./README.zh-CN.md">简体中文</a> | <a href="./README.zh-TW.md">繁體中文</a></sub></p>
 
 ---
 
 https://github.com/user-attachments/assets/d3790a85-ed4d-4249-96cc-2a269e1610c5
 
-<p align="center"><sub><a href="https://youtu.be/Z3kyIfwDnmE">YouTube에서 보기 · 4K 60fps</a></sub></p>
+<p align="center"><sup><a href="https://youtu.be/Z3kyIfwDnmE">YouTube에서 보기 · 4K 60fps</a></sup></p>
 
 <strong>Mitsubunkun(미츠분쿤)</strong>은 ASMR과 동인음성 작품을 한곳에 모아 브라우저에서 듣는 개인용 라이브러리 프로그램입니다.
 
