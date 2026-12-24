@@ -1,0 +1,19 @@
+# Mitsubunkun 연동 애드온의 소스와 라이선스
+
+[Windows 1.8.3 및 Android 1.6.0 배포본](https://github.com/HA193/mitsubunkun-addon/releases/tag/v1.8.7)에 해당합니다. `Mitsubunkun-Add-on-Notices-1.8.7.zip`은 세 배포 파일에 들어 있는 고지문을 플랫폼별로 모은 자료입니다. 추가 자료의 SHA-256은 `ADDON-SOURCES-SHA256SUMS.txt`에서 확인할 수 있습니다.
+
+## Android 1.6.0
+
+USB DAC 출력용 [usbdac 0.2.2](https://github.com/johnneerdael/usbdac/releases/tag/v0.2.2)에는 [libusb 1.0.27](https://github.com/libusb/libusb/tree/v1.0.27)이 정적으로 연결되어 있습니다. libusb에는 GNU LGPL 2.1 이상이 적용됩니다. 사용자는 본인이 사용하기 위해 이 작업물을 수정하고 수정 사항을 디버깅하기 위해 역공학할 수 있습니다. 전체 조건은 `Android/usbdac/libusb-COPYING.txt`와 [LGPL 2.1 제6조](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html#section6)에서 확인할 수 있습니다.
+
+1. 원본 `Mitsubunkun-Add-on-Android-1.6.0.apk`와 함께 제공되는 `Mitsubunkun-Add-on-Android-usbdac-0.2.2-relink-source.zip`을 받으세요.
+2. ZIP의 `README.md`를 따라 `Rebuild-Usbdac.ps1`로 소스를 준비합니다. [libusb1-sys 0.7.0](https://crates.io/crates/libusb1-sys/0.7.0)의 libusb 소스를 수정한 뒤 변경된 드라이버를 빌드하세요. ZIP에는 usbdac, libusb와 Cargo 의존성 소스가 들어 있습니다.
+3. `Repack-Addon.ps1`의 `-InputApk`에 원본 APK 경로를 지정해 새 드라이버로 교체하고 본인의 키로 서명하세요. 서명자가 달라 기존 설치본 위에 업데이트할 수 없습니다. 기존 데이터를 보존하려면 별도 기기나 테스트 환경을 사용하세요.
+
+그 밖의 구성 요소는 [llama.cpp 1.1.0](https://github.com/ggml-org/llama.cpp/tree/v1.1.0), [Kotlin 2.4.0](https://github.com/JetBrains/kotlin/tree/v2.4.0), [Kotlin Coroutines 1.11.0](https://github.com/Kotlin/kotlinx.coroutines/tree/1.11.0), [JetBrains annotations 23.0.0](https://github.com/JetBrains/java-annotations/tree/23.0.0)입니다. Flick의 USB 오디오 코드에 관한 출처와 변경 내역은 `Android/usbdac/usbdac-NOTICE.txt`에 있습니다.
+
+## Windows 1.8.3
+
+- 오디오 출력과 디코딩에 [NAudio 3.3.0](https://www.nuget.org/packages/NAudio.Wasapi/3.3.0), [Concentus 2.2.3](https://www.nuget.org/packages/Concentus/2.2.3), [System.Numerics.Tensors 9.0.0](https://www.nuget.org/packages/System.Numerics.Tensors/9.0.0)을 사용합니다.
+- 호스트는 [Steinberg VST3 pluginterfaces](https://github.com/steinbergmedia/vst3_pluginterfaces/tree/4f547e8e102b47de4a8b8aaf343c73b700786372)와 [Zig 0.13.0](https://ziglang.org/download/0.13.0/)을 사용해 빌드했습니다. LLVM, MinGW-w64 등 관련 고지문은 `Windows/`와 `Windows-ARM64/`에 있습니다. 사용자 기기에 설치한 VST3 플러그인은 포함하지 않습니다.
+- Windows 연동에는 [Microsoft.Windows.SDK.NET.Ref 10.0.19041.57](https://www.nuget.org/packages/Microsoft.Windows.SDK.NET.Ref/10.0.19041.57) 및 [C#/WinRT](https://github.com/microsoft/CsWinRT)를 사용합니다. Windows x64에서는 [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0)이 필요합니다. Windows ARM64 패키지에는 해당 아키텍처용 런타임이 포함됩니다.
