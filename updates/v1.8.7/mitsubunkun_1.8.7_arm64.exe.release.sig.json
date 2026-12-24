@@ -1,0 +1,1 @@
+{"version":2,"platform":"windows-server-arm64","artifact":"mitsubunkun_1.8.7_arm64.exe","releaseVersion":"1.8.7","sha256":"f37bfac8f365ad3d2763f4829f9849a5879bdf4db4fa0978f9523d5d226f6d23","proof":{"version":2,"role":"server","kid":"mbk-srv-github-1f317b77240c","signature":"ua4_ccm7R8atK_LNuow7BUTgwJY96Y5ME5m2aemnBWAieF7K-3Aw8spGvuUMYIF6D536a6bkdbeiPIUv0i78cw"}}

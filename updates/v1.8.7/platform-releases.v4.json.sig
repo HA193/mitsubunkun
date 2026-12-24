@@ -1,0 +1,1 @@
+{"version":4,"server":{"version":2,"role":"server","kid":"mbk-srv-github-1f317b77240c","signature":"1yEMMqsSfcFJrqgD1Vekv2_aYmI2beJX6ATk7_7cSQzq4KERDk_9jLvrTQqNNslY7wBdAlGSVMjo_6jKMYSQgg"},"addon":{"version":2,"role":"addon","kid":"mbk-addon-github-4b0319dc2bdb","signature":"BLqO4X1lJSvh0yNm3xYzQte90tCBdyzWw_vf4wPRMPeDAJJuXNY2aMexpiXk8RXUi9__rV6XRSZ-FbOiKucLvA"}}
