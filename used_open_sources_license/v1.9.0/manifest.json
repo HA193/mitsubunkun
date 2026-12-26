@@ -1,0 +1,272 @@
+{
+  "format": 1,
+  "tag": "v1.9.0",
+  "chunkSize": 50331648,
+  "files": [
+    {
+      "path": "addons/ADDON-SOURCES-SHA256SUMS.txt",
+      "size": 332,
+      "sha256": "87534d1072854c7f160e1e5c9adb1ed8d479ac39e2f8a6cf8721db4ed82c0a11",
+      "parts": [
+        "87534d1072854c7f160e1e5c9adb1ed8d479ac39e2f8a6cf8721db4ed82c0a11"
+      ]
+    },
+    {
+      "path": "addons/Mitsubunkun-Add-on-Android-usbdac-0.2.2-relink-source.zip",
+      "size": 16134615,
+      "sha256": "372b547d4a4825972fc67b436fc391539cb2e0d71e4588858588eb41c8df2e4b",
+      "parts": [
+        "372b547d4a4825972fc67b436fc391539cb2e0d71e4588858588eb41c8df2e4b"
+      ]
+    },
+    {
+      "path": "addons/Mitsubunkun-Add-on-Notices-1.8.7.zip",
+      "size": 331656,
+      "sha256": "9abf15f60b1006caf7527f69fc6ab4a7bf949b8d60ceef448e249be7e962b132",
+      "parts": [
+        "9abf15f60b1006caf7527f69fc6ab4a7bf949b8d60ceef448e249be7e962b132"
+      ]
+    },
+    {
+      "path": "addons/Mitsubunkun-Add-on-Sources-1.8.7.ko.md",
+      "size": 3355,
+      "sha256": "fbb21a13f3ed0b5ff4a221ab80fd18fd977dff962959a52ffae6132b89498b94",
+      "parts": [
+        "fbb21a13f3ed0b5ff4a221ab80fd18fd977dff962959a52ffae6132b89498b94"
+      ]
+    },
+    {
+      "path": "docker/DOCKER-SOURCES-SHA256SUMS.txt",
+      "size": 735,
+      "sha256": "87574dff654bc31e7e37cb3d417d7ad749ca1b6f8fc346f27e6fd4ad31abd6f2",
+      "parts": [
+        "87574dff654bc31e7e37cb3d417d7ad749ca1b6f8fc346f27e6fd4ad31abd6f2"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-1.9.0-Debian-01.zip",
+      "size": 1448600118,
+      "sha256": "1f17690486e5b1e7ef4a53883c3d16413656588652ed7b64acaf687754e6c544",
+      "parts": [
+        "61ecd4461348ae4c63e52d1eb40f01b2ece749ecbbf8ab3ba26748922562859e",
+        "2c207f2ff1a629156bcb5d50df4907c3602e4776d8df174cb8429328f58e4752",
+        "8d79d03770345b2f3749599e309636c53cbccabfa58ea20efe82e47fd498fdb3",
+        "3a3753cce9aa78a6067cfd828625e0abaaa86d61b661c947bd18799f515c39f5",
+        "33171e291dadc913a813f99a6be00ba985c3a2a20c92fc9be807401e6a139909",
+        "32ce8ca2021dabf312004e4f10cd006ae5966736bf6250b6fc43317afe15c0b3",
+        "f55fcc56c914abb80b7d9ca8c2e71dd719ca428558c39f940449af0ad1891666",
+        "b6fd6c2d2c6a52eed825aa246e734fca15b26003522f4cf4ecf467d1cdf5714f",
+        "944a9231e0b6a39cb6656a84d3be58be458309f29710bfb68eb234eb850c1dd5",
+        "6b15f4424ce6a07b2cef1f255ff7b22818b795f64fa7525f143c49187b344302",
+        "c5f1437ee4d952489e30d8d81a646c5a670777e9864b6e36ef82b1e02a94ce42",
+        "228cfdc10a937b24fecdef0152e572db7305e6c7a4b9088ee6d515f0e9c16219",
+        "0d076991ac090ff38f17858ed1c2d4aa959341381e0c26d85bffdc127f66948d",
+        "8e2d3eb1e972763504d7b9c6af322859e1ec51e2b44470bb7f0fd8dda1ea5fd4",
+        "11b32d9ecde43950b893f07d2b75c01de6b819f6b73851b90cab28450d531aef",
+        "baf12f96ab2ec9b886d4ac45f4ca9aaeffb11e657199a56f47ddd444f52291cb",
+        "3332c1d81905c10649f55bc8036df5e541bd86ed3ac432c86fa5320dde79f35b",
+        "49d7745d8df707377b44db30a86f09dfbf1d858ad67379d5df47574371195574",
+        "a10208db3b42931f2ade3ae745126a751afce077f143ee3223a6ec75c5b8a2a0",
+        "fb04bdcc5e970f0303d8ecca398b8ee9cc2f25afa41da28fc8e52fd5e10787d9",
+        "179156b3c8406f313498129bc5e8d3315b4ba4204f7ca1cc8cb8684171f4bd91",
+        "506e1dde0cc7f280bc01e3d6d0a32244573b7a0b2fe2ddb3e3276fa5871deb02",
+        "fbd2701d12c7c33b81adde2674bffc9a3147325b0790a1d63bb56e1b189354a5",
+        "6eacfbe138d156e2e04092056701588253fdead4970d395ca574b60945fe3db5",
+        "0508010363be064fb374ee09c805534b74c5c4bee7e595c2f0b6fd45a08c9695",
+        "6940b735ed3fa5b706d8e1711c149ba48eecfc93880edd4056bc57b2de947a3c",
+        "0225190ad91e6143ad43cfeb88ea85b5b53c14a9757b63c872c53ebbc0f5c893",
+        "7f56ee66a2f876890649989aaec4e44025e16ccf9cd24eb1c1ff57c2480a3114",
+        "b605338e8c4c5ce3d3f4284d267cd5ee1e75e8d47242b483f30062cbaa871d2f"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-1.9.0-Debian-02.zip",
+      "size": 1118728282,
+      "sha256": "24a3907a05dbaca6a4b01b540a16f0aae4be94bc2b0bdf4d565c29e93fe4dede",
+      "parts": [
+        "99bc3766a64f05846d2e185cf5cc2835438eb2c54b9b0fd027a77941bf9335c7",
+        "3fb408e0f2dc4ba7367c03e3397236368b15346ba95f71c80b557e71bacdccad",
+        "ed4972693f3e3b449905f91d9c447fdab164688db5bb78bcea958eaf6abdeda7",
+        "102788048c390b2b8388e881a39cc59cd50576e04ce955174cbc2d9f1a9fbd9e",
+        "feb089cd8ae4ff37c621364d3e3a3bc5c60ac8c7fc11b351d23f9d54249f2981",
+        "bbcb43eeb0f8f3cc7625d4c4b942218147645ae1fd91bc23b758cceeb26af5d2",
+        "070576df5b64b36a96440774776dd9389f7a430b040ede53cc64812266e123cd",
+        "2959368f45ec6a5d24c36e73243a94a1260c63bcbec44854ccf0c4796fdc6841",
+        "f950296bc6433e9d59454c7e177bc865740b9bdb02bb76419ae372e63cadb3b9",
+        "20ada7815f10ba85d5c3fe4fc70fe4967f582030304571ae61a60686841897db",
+        "b7236311f9236f48cd2f645063cb67c068b9ba66933f0d6e329a32a2728e2b70",
+        "8e8bd9d52807ca554efc31cac5341b0689e812d0474d138dbc6490978fbf5a69",
+        "986c32b110fdba7b9a93e89c15dd4e60241526a312f36210b1e72d8b8c466f84",
+        "a15ccdc5416e7fc64436b02981a9ad1589beff658245820f88f4973437937732",
+        "98f46bd07ce6dc2eda0ac6c6e485d61c2af13e7fd9fcc1f1efe421798710c016",
+        "0d973d8192250d5b7d40b5b275aa86f8decc18d7d26efc3f1245b1d16f177048",
+        "fca94f22906dfefc14e29eb2ac2561bddb0f3df9d734128d5e50a6f537715908",
+        "27b52f5c7efe061a2c31e445044f5cb58eb261ef04202e2afd9810b3f7dc9737",
+        "ec24dc7dc9280d563b9bcb04a53acb8c16a21023826810da5d730ce7399acf76",
+        "a6dd32ba23aef2e5dcbaaa38add19f132451c7a97ac606e896920056fd11e558",
+        "6493883448d0f40e7605d15da35df56b59fdd9cdb7e2038a2626b72a6b9bad2e",
+        "bcb4eb0f44a941386a41d169a102897970016c2b2e0e6963932cc5c8fa978d09",
+        "d136f336cd2235a584cf981ba9ac831ceb8d3b204a454abf9446d001321ab64e"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-1.9.0-Debian.json",
+      "size": 411809,
+      "sha256": "33ff318dd19a2e9e0ae0b39fb5a351f77cf8eef65ee8b250d1d5d454c9fe2bb3",
+      "parts": [
+        "33ff318dd19a2e9e0ae0b39fb5a351f77cf8eef65ee8b250d1d5d454c9fe2bb3"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-1.9.0-Extra-Sources.zip",
+      "size": 164883750,
+      "sha256": "0f71240179340e80bcc804424b59f5f78bd94d9b3245b6cb837be3ab06fe8daa",
+      "parts": [
+        "f90b907e2f605ed4d1cda23940c8461d375cf03988f78b47de022ea6501d2a0d",
+        "cadf75ba5838c62db0747565c49d7d0d3df6af0f9bb815bd50f8b103845f78bf",
+        "8ff19c6333e6a89603f876f2a010147e9da30188840c2533787dd29524f4c6a5",
+        "ca259315dbded16a730cf515bb44ab59c3935d4e699aca7618eaf821301e4c3a"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-1.9.0-Notices.zip",
+      "size": 2407231,
+      "sha256": "25c510fbfd35c01d4bd0fb4c1a1b6a025297e01a881a0fdac7631fd15cd10808",
+      "parts": [
+        "25c510fbfd35c01d4bd0fb4c1a1b6a025297e01a881a0fdac7631fd15cd10808"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-1.9.0-Packages.json",
+      "size": 111087,
+      "sha256": "6a08a67aed921ec0930488119c5a1dbd89b387dcecf0e8b20ba494427521eafa",
+      "parts": [
+        "6a08a67aed921ec0930488119c5a1dbd89b387dcecf0e8b20ba494427521eafa"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-1.9.0-Sources.ko.md",
+      "size": 3697,
+      "sha256": "fa2b7f1c94effa8bb42ec69588d4c014a922cf81d2208b160db1b638e83d8f59",
+      "parts": [
+        "fa2b7f1c94effa8bb42ec69588d4c014a922cf81d2208b160db1b638e83d8f59"
+      ]
+    },
+    {
+      "path": "extensions/Mitsubunkun-DeepFilterNet-Streaming-Corresponding-Source-0.5.6.zip",
+      "size": 79247,
+      "sha256": "badebde834f8619b949a2c0bccb2ec34c912bca842dbf8c25147fb25b5e8d8ed",
+      "parts": [
+        "badebde834f8619b949a2c0bccb2ec34c912bca842dbf8c25147fb25b5e8d8ed"
+      ]
+    },
+    {
+      "path": "extensions/Mitsubunkun-Neural-Noise-Corresponding-Source-0.2-0.5.6.zip",
+      "size": 106110086,
+      "sha256": "9e59ee792fbcbef7de0a22420f7a790457842729ee56df0bf2eea598c1f5fe4d",
+      "parts": [
+        "c66991adb35413506b7401a00c436f13bef524b533e7bf4fcf971d0adb29a7cc",
+        "486e2ee62560955815cb20259f23d212bb2271e3d199b570195c04f1e657d0ec",
+        "36405a41d9986de832fb50e69033a7e2217eb74d7c8cd46513465baab7933c5e"
+      ]
+    },
+    {
+      "path": "extensions/Mitsubunkun-Neural-Noise-Windows-arm64-Build-0.2-0.5.6.zip",
+      "size": 510220,
+      "sha256": "29cdbc689d6c0f97658804df363184a979935246eb8359f3101d0b39efcbd3d5",
+      "parts": [
+        "29cdbc689d6c0f97658804df363184a979935246eb8359f3101d0b39efcbd3d5"
+      ]
+    },
+    {
+      "path": "extensions/Mitsubunkun-Player-Tools-and-Notices-0.17.3.zip",
+      "size": 24268,
+      "sha256": "d5881680dd3a0c2e7520b57851accc6e132c7f538422111f4a4fbb8174373386",
+      "parts": [
+        "d5881680dd3a0c2e7520b57851accc6e132c7f538422111f4a4fbb8174373386"
+      ]
+    },
+    {
+      "path": "extensions/Mitsubunkun-Resampler-Corresponding-Source-1.2.0.zip",
+      "size": 18859085,
+      "sha256": "69b6a832922f271bf4b731ade0dac353c2b35775c4bbe691a43df52858ddd4b1",
+      "parts": [
+        "69b6a832922f271bf4b731ade0dac353c2b35775c4bbe691a43df52858ddd4b1"
+      ]
+    },
+    {
+      "path": "extensions/Neokikoeru-Codec-Corresponding-Source-1.6.9.zip",
+      "size": 43396756,
+      "sha256": "b528af3f4600bf97bccd56c91a5c8431f4aed2dce107aecb760ba99ec610cf7e",
+      "parts": [
+        "b528af3f4600bf97bccd56c91a5c8431f4aed2dce107aecb760ba99ec610cf7e"
+      ]
+    },
+    {
+      "path": "server/Mitsubunkun-Server-Source-Materials-1.9.0.zip",
+      "size": 188553743,
+      "sha256": "a15a1b1fd6ad319baa167a14470ffa10d4fc22eb5f12aceb22afb9b3a22a9baa",
+      "parts": [
+        "f2be3ecbc641201ab9e64d63d19da71f493d4ec0af38ad8659c49be5a06354f1",
+        "eeb0575e6684c009444911e0c5836347291fc34eddcdb02c4b9557e222050b18",
+        "716d4482b4b708dde2e5b5c4e981f45ac3c3167ae25377236e5415d326c075aa",
+        "47e5cecb3182ff6c37728b73fcc1d951714b074e7b253d607eb9271924a80e26"
+      ]
+    },
+    {
+      "path": "server/Mitsubunkun-Server-Source-Materials-1.9.0.zip.sha256",
+      "size": 112,
+      "sha256": "4c626a606043cf2123bc7ccc1f192d0df192be29e47d46403d2d42a4735e0286",
+      "parts": [
+        "4c626a606043cf2123bc7ccc1f192d0df192be29e47d46403d2d42a4735e0286"
+      ]
+    },
+    {
+      "path": "server/Mitsubunkun-Server-Source-Materials-win-arm64-1.9.0.zip",
+      "size": 290057766,
+      "sha256": "4655c78c57bace25a617e89de19f2d559d0a73eed6b8eb1b0e35f61c8b073287",
+      "parts": [
+        "37b4ac9ff9db46380b6ab3b0c62849579fe265532dd0eab4d898d63c356454fd",
+        "2490bbe3ea42ffa1cd26661953f8dbff8bb4a4c8e9b48d14079b8321ddd2bedf",
+        "d8c1ea4687dcff9d5b9c31811c13077005df877d3bae1a2f6f34fc5a6e19e7e4",
+        "0f4c5eac81b5a1fde3b47c1ced5dad3b9d15f24359fb4b4a7d9c40faac50e230",
+        "af969d930955fd966b55903a8efea4da25a78fa3420bc50df291f9b56f7a3a66",
+        "ab788294ef30cc1ef2f55f9777706e78d9f1fcbe6c6128e444d74c15881d5413"
+      ]
+    },
+    {
+      "path": "server/Mitsubunkun-Server-Source-Materials-win-arm64-1.9.0.zip.sha256",
+      "size": 122,
+      "sha256": "b6cba3dd0b9c1c6f6db81b6d1ff1b90bb6d372fc26f7e791328fdc8d98f5b648",
+      "parts": [
+        "b6cba3dd0b9c1c6f6db81b6d1ff1b90bb6d372fc26f7e791328fdc8d98f5b648"
+      ]
+    },
+    {
+      "path": "server/Neokikoeru-Codec-Corresponding-Source-1.6.9.zip",
+      "size": 43396756,
+      "sha256": "b528af3f4600bf97bccd56c91a5c8431f4aed2dce107aecb760ba99ec610cf7e",
+      "parts": [
+        "b528af3f4600bf97bccd56c91a5c8431f4aed2dce107aecb760ba99ec610cf7e"
+      ]
+    },
+    {
+      "path": "server/Neokikoeru-FFmpeg-Windows-arm64-8.1.1-source.zip",
+      "size": 101060646,
+      "sha256": "9a402de3155fbeb7cfe176d4252cfe5c2d5d40733191e41deccd3141fdf41cc0",
+      "parts": [
+        "f7f939b38ed4ed6677d2d9d0da5310cb387d8fb7859e2d92e178b96ee4370620",
+        "99236745de4cb0899f52cf57a56b5da92e9ad844a9c448e039c5c3fa62ec723c",
+        "a6d2225faa01eb0716a6881f7f09c089120288b10519763c58f65d246801f302"
+      ]
+    },
+    {
+      "path": "server/Neokikoeru-Whisper-Windows-arm64-1.9.6-source.zip",
+      "size": 10194056,
+      "sha256": "2f1e400b4e66f41afab1ce393f1ab28f224bf654b033b10c1f213d0b45f9ac98",
+      "parts": [
+        "2f1e400b4e66f41afab1ce393f1ab28f224bf654b033b10c1f213d0b45f9ac98"
+      ]
+    }
+  ]
+}
