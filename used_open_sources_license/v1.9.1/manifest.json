@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "tag": "v1.9.1",
+  "chunkSize": 50331648,
+  "files": [
+    {
+      "path": "addons/ADDON-SOURCES-SHA256SUMS.txt",
+      "size": 332,
+      "sha256": "538f51de8b82dab82a7ef1f8c0259b82044b4ec7b619e48a2733a011a030ec6c",
+      "parts": [
+        "538f51de8b82dab82a7ef1f8c0259b82044b4ec7b619e48a2733a011a030ec6c"
+      ]
+    },
+    {
+      "path": "addons/Mitsubunkun-Add-on-Android-usbdac-0.2.2-relink-source.zip",
+      "size": 16134615,
+      "sha256": "372b547d4a4825972fc67b436fc391539cb2e0d71e4588858588eb41c8df2e4b",
+      "parts": [
+        "372b547d4a4825972fc67b436fc391539cb2e0d71e4588858588eb41c8df2e4b"
+      ]
+    },
+    {
+      "path": "addons/Mitsubunkun-Add-on-Notices-1.9.1.zip",
+      "size": 647905,
+      "sha256": "4d841deeb5f1afbc89bdfd1a7fd0e9389e35d8e8481cc53892a8bd0e177fc260",
+      "parts": [
+        "4d841deeb5f1afbc89bdfd1a7fd0e9389e35d8e8481cc53892a8bd0e177fc260"
+      ]
+    },
+    {
+      "path": "addons/Mitsubunkun-Add-on-Sources-1.9.1.ko.md",
+      "size": 3669,
+      "sha256": "6828813680399e1481396eedd257f0ca9e25908859f1d38e382518b8705b9142",
+      "parts": [
+        "6828813680399e1481396eedd257f0ca9e25908859f1d38e382518b8705b9142"
+      ]
+    }
+  ]
+}
