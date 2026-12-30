@@ -73,7 +73,7 @@ Kikoeru で書いたレビューも、エクスポートしたファイルから
 
 ## Windows・Android 版のダウンロード
 
-**Windows**　[Releases](https://github.com/HA193/mitsubunkun/releases/latest) から `mitsubunkun_バージョン.exe` をダウンロードしてインストールし、サーバーを起動します。
+**Windows**　[Releases](https://github.com/HA193/mitsubunkun/releases/latest) から `mitsubunkun_バージョン.exe` をダウンロードしてインストールし、サーバーを起動します。Windows 11 ARM64 では `mitsubunkun_バージョン_arm64.exe` を選択してください。
 
 **Android**　[Releases](https://github.com/HA193/mitsubunkun/releases/latest) の `Mitsubunkun-Server-Android-バージョン.apk` をインストールし、アプリからサーバーを起動します。
 
@@ -85,7 +85,7 @@ Kikoeru で書いたレビューも、エクスポートしたファイルから
 
 ## Docker
 
-Linux x86-64 の PC や NAS では [Docker Hub のイメージ](https://hub.docker.com/r/thzhth/mitsubunkun)を利用できます。アプリ、PostgreSQL 18、DLsite ログイン用の Chromium と noVNC が一つのコンテナで動きます。
+x86-64 または ARM64 の Linux PC や NAS では [Docker Hub のイメージ](https://hub.docker.com/r/thzhth/mitsubunkun)を利用できます。アプリ、PostgreSQL 18、DLsite ログイン用の Chromium と noVNC が一つのコンテナで動きます。
 
 共通の準備を済ませたら、**① コマンド**か **② Compose** のどちらかを選んでください。以下は Linux で作品フォルダを読み取り専用にする例です。
 
@@ -117,7 +117,6 @@ Linux x86-64 の PC や NAS では [Docker Hub のイメージ](https://hub.dock
 ```sh
 docker run -d \
   --name mitsubunkun \
-  --platform linux/amd64 \
   --init --restart unless-stopped --stop-timeout 30 \
   --shm-size 512m \
   --security-opt no-new-privileges=true \
@@ -140,7 +139,6 @@ docker run -d \
 services:
   mitsubunkun:
     image: thzhth/mitsubunkun:latest
-    platform: linux/amd64
     container_name: mitsubunkun
     init: true
     restart: unless-stopped

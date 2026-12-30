@@ -1,7 +1,6 @@
 services:
   mitsubunkun:
     image: thzhth/mitsubunkun:latest
-    platform: linux/amd64
     container_name: mitsubunkun
     init: true
     restart: unless-stopped

@@ -73,7 +73,7 @@ https://github.com/user-attachments/assets/4bcc4c9e-cde8-465b-ab2f-d34183cf0451
 
 ## 下載 Windows 與 Android 版
 
-**Windows**　從 [Releases](https://github.com/HA193/mitsubunkun/releases/latest) 下載並安裝 `mitsubunkun_版本號.exe`，再啟動伺服器。
+**Windows**　從 [Releases](https://github.com/HA193/mitsubunkun/releases/latest) 下載並安裝 `mitsubunkun_版本號.exe`，再啟動伺服器。使用 Windows 11 ARM64 時，請選擇 `mitsubunkun_版本號_arm64.exe`。
 
 **Android**　從 [Releases](https://github.com/HA193/mitsubunkun/releases/latest) 下載並安裝 `Mitsubunkun-Server-Android-版本號.apk`，在 App 裡啟動伺服器。
 
@@ -85,7 +85,7 @@ https://github.com/user-attachments/assets/4bcc4c9e-cde8-465b-ab2f-d34183cf0451
 
 ## Docker
 
-使用 x86-64 Linux 電腦或 NAS 時，可以選用 [Docker Hub 映像檔](https://hub.docker.com/r/thzhth/mitsubunkun)。應用程式、PostgreSQL 18、登入 DLsite 用的 Chromium 和 noVNC 都在同一個容器執行。
+使用 x86-64 或 ARM64 架構的 Linux 電腦或 NAS 時，可以選用 [Docker Hub 映像檔](https://hub.docker.com/r/thzhth/mitsubunkun)。應用程式、PostgreSQL 18、登入 DLsite 用的 Chromium 和 noVNC 都在同一個容器執行。
 
 完成事前準備後，從**① 指令**和 **② Compose** 擇一即可。以下範例在 Linux 終端機執行，作品資料夾以唯讀方式掛載。
 
@@ -117,7 +117,6 @@ https://github.com/user-attachments/assets/4bcc4c9e-cde8-465b-ab2f-d34183cf0451
 ```sh
 docker run -d \
   --name mitsubunkun \
-  --platform linux/amd64 \
   --init --restart unless-stopped --stop-timeout 30 \
   --shm-size 512m \
   --security-opt no-new-privileges=true \
@@ -140,7 +139,6 @@ docker run -d \
 services:
   mitsubunkun:
     image: thzhth/mitsubunkun:latest
-    platform: linux/amd64
     container_name: mitsubunkun
     init: true
     restart: unless-stopped

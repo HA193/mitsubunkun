@@ -73,7 +73,7 @@ Install optional features in **Extension Manager**. Some features that run on yo
 
 ## Windows and Android downloads
 
-**Windows** — Download `mitsubunkun_VERSION.exe` from [Releases](https://github.com/HA193/mitsubunkun/releases/latest), install it and start the server.
+**Windows** — Download `mitsubunkun_VERSION.exe` from [Releases](https://github.com/HA193/mitsubunkun/releases/latest), install it and start the server. On Windows 11 ARM64, choose `mitsubunkun_VERSION_arm64.exe`.
 
 **Android** — Install `Mitsubunkun-Server-Android-VERSION.apk` from [Releases](https://github.com/HA193/mitsubunkun/releases/latest) and start the server in the app.
 
@@ -85,7 +85,7 @@ Already running a server elsewhere? Open its address in your browser.
 
 ## Docker
 
-On an x86-64 Linux PC or NAS, use the [Docker Hub image](https://hub.docker.com/r/thzhth/mitsubunkun). One container runs Mitsubunkun, PostgreSQL 18, Chromium for DLsite sign-in and noVNC.
+On an x86-64 or ARM64 Linux PC or NAS, use the [Docker Hub image](https://hub.docker.com/r/thzhth/mitsubunkun). One container runs Mitsubunkun, PostgreSQL 18, Chromium for DLsite sign-in and noVNC.
 
 Complete the setup below, then choose **either `docker run` or Compose**. These examples use a Linux shell and mount your collection read-only.
 
@@ -117,7 +117,6 @@ Replace `/srv/asmr` with the **absolute path to your collection on the server**,
 ```sh
 docker run -d \
   --name mitsubunkun \
-  --platform linux/amd64 \
   --init --restart unless-stopped --stop-timeout 30 \
   --shm-size 512m \
   --security-opt no-new-privileges=true \
@@ -140,7 +139,6 @@ Download [compose.yaml](./docker/compose.yaml) into the same folder or save the 
 services:
   mitsubunkun:
     image: thzhth/mitsubunkun:latest
-    platform: linux/amd64
     container_name: mitsubunkun
     init: true
     restart: unless-stopped

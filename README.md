@@ -73,7 +73,7 @@ Kikoeru에서 남긴 리뷰도 내보내기 파일을 불러와 해당 작품의
 
 ## Windows · Android 다운로드
 
-**Windows**　[Releases](https://github.com/HA193/mitsubunkun/releases/latest)에서 `mitsubunkun_버전.exe`를 내려받아 설치한 뒤 서버를 실행하세요.
+**Windows**　[Releases](https://github.com/HA193/mitsubunkun/releases/latest)에서 `mitsubunkun_버전.exe`를 내려받아 설치한 뒤 서버를 실행하세요. Windows 11 ARM64를 사용하면 `mitsubunkun_버전_arm64.exe`를 선택하세요.
 
 **Android**　[Releases](https://github.com/HA193/mitsubunkun/releases/latest)에서 `Mitsubunkun-Server-Android-버전.apk`를 내려받아 설치한 뒤 앱에서 서버를 시작하세요.
 
@@ -85,7 +85,7 @@ Kikoeru에서 남긴 리뷰도 내보내기 파일을 불러와 해당 작품의
 
 ## Docker
 
-Linux x86-64 PC나 NAS에서는 [Docker Hub 배포 이미지](https://hub.docker.com/r/thzhth/mitsubunkun)를 사용할 수 있습니다. 앱과 PostgreSQL 18, DLsite 로그인용 Chromium과 noVNC가 한 컨테이너에서 실행됩니다.
+Linux x86-64 또는 ARM64 기반 PC와 NAS에서는 [Docker Hub 배포 이미지](https://hub.docker.com/r/thzhth/mitsubunkun)를 사용할 수 있습니다. 앱과 PostgreSQL 18, DLsite 로그인용 Chromium과 noVNC가 한 컨테이너에서 실행됩니다.
 
 **공통 준비**를 마친 뒤 **① 명령어**와 **② Compose** 중 하나만 진행하세요. 아래 예시는 Linux 터미널 기준이며, 작품 폴더는 읽기 전용으로 연결합니다.
 
@@ -117,7 +117,6 @@ Linux x86-64 PC나 NAS에서는 [Docker Hub 배포 이미지](https://hub.docker
 ```sh
 docker run -d \
   --name mitsubunkun \
-  --platform linux/amd64 \
   --init --restart unless-stopped --stop-timeout 30 \
   --shm-size 512m \
   --security-opt no-new-privileges=true \
@@ -140,7 +139,6 @@ docker run -d \
 services:
   mitsubunkun:
     image: thzhth/mitsubunkun:latest
-    platform: linux/amd64
     container_name: mitsubunkun
     init: true
     restart: unless-stopped

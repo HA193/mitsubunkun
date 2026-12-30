@@ -73,7 +73,7 @@ https://github.com/user-attachments/assets/7daf2043-6032-40fb-8107-d8b48ce8913e
 
 ## 下载 Windows 和 Android 版
 
-**Windows**　从 [Releases](https://github.com/HA193/mitsubunkun/releases/latest) 下载并安装 `mitsubunkun_版本号.exe`，然后启动服务器。
+**Windows**　从 [Releases](https://github.com/HA193/mitsubunkun/releases/latest) 下载并安装 `mitsubunkun_版本号.exe`，然后启动服务器。在 Windows 11 ARM64 上，请选择 `mitsubunkun_版本号_arm64.exe`。
 
 **Android**　从 [Releases](https://github.com/HA193/mitsubunkun/releases/latest) 下载并安装 `Mitsubunkun-Server-Android-版本号.apk`，在应用里启动服务器。
 
@@ -85,7 +85,7 @@ https://github.com/user-attachments/assets/7daf2043-6032-40fb-8107-d8b48ce8913e
 
 ## Docker
 
-使用 x86-64 Linux 电脑或 NAS 时，可以用 [Docker Hub 镜像](https://hub.docker.com/r/thzhth/mitsubunkun)。应用、PostgreSQL 18、用于登录 DLsite 的 Chromium 和 noVNC 都在一个容器里运行。
+使用 x86-64 或 ARM64 架构的 Linux 电脑或 NAS 时，可以用 [Docker Hub 镜像](https://hub.docker.com/r/thzhth/mitsubunkun)。应用、PostgreSQL 18、用于登录 DLsite 的 Chromium 和 noVNC 都在一个容器里运行。
 
 做好准备后，**① 命令行**和 **② Compose** 任选一种。下方示例在 Linux 终端执行，作品目录以只读方式挂载。
 
@@ -117,7 +117,6 @@ https://github.com/user-attachments/assets/7daf2043-6032-40fb-8107-d8b48ce8913e
 ```sh
 docker run -d \
   --name mitsubunkun \
-  --platform linux/amd64 \
   --init --restart unless-stopped --stop-timeout 30 \
   --shm-size 512m \
   --security-opt no-new-privileges=true \
@@ -140,7 +139,6 @@ docker run -d \
 services:
   mitsubunkun:
     image: thzhth/mitsubunkun:latest
-    platform: linux/amd64
     container_name: mitsubunkun
     init: true
     restart: unless-stopped
