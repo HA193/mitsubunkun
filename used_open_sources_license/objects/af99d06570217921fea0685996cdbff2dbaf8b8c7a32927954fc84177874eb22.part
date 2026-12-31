@@ -1,0 +1,14 @@
+# Mitsubunkun Docker 2.0.1 소스와 고지
+
+이미지 종류와 CPU에 맞는 파일을 선택하세요. 같은 태그의 이미지라도 다이제스트가 다를 수 있습니다.
+
+| 이미지 | CPU | OCI 인덱스 | 이미지 매니페스트 |
+|---|---|---|---|
+| all-in-one | amd64 | sha256:0359c76f53aeb310fe451bd8cf36ce3efcd1d8f1ba6374fba6c75c69add1c755 | sha256:66bede90c872d04ac7be2c3ecca0eb78e6aad7102456e847a3acd755c3f30506 |
+| all-in-one | arm64 | sha256:0359c76f53aeb310fe451bd8cf36ce3efcd1d8f1ba6374fba6c75c69add1c755 | sha256:78aea8f16f9b974427ab1ecab747832c6d10fbbad5aa70e7c3b49b0d137fde33 |
+| slim | amd64 | sha256:db438ed6dc681235b511f381a71251d944e244bbe564cf201bc0086ccda9fd31 | sha256:7f527098d3d2f8af777e5330291fe45740c77364073d21b0441a576f4b76660f |
+| slim | arm64 | sha256:db438ed6dc681235b511f381a71251d944e244bbe564cf201bc0086ccda9fd31 | sha256:4aa0b30ea91514d9bbad4def36888b1dd70967ddf485dae1e5f02f1688e15cdd |
+
+각 대상의 Packages.json에는 설치된 패키지, Notices.zip에는 고지 원문이 있습니다.
+Debian.json에서 소스 버전과 해당 ZIP 이름을 확인하세요. Extra-Sources.zip에 추가 소스와 출처가 있습니다.
+받은 파일은 DOCKER-SOURCES-SHA256SUMS.txt의 SHA-256과 대조하세요.
