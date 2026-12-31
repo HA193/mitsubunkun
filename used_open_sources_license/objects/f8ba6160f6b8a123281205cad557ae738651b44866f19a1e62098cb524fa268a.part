@@ -1,0 +1,4928 @@
+{
+  "browser": [
+    {
+      "license": "MIT",
+      "modules": 4,
+      "name": "@noble/hashes",
+      "path": "node_modules/@noble/hashes",
+      "version": "2.4.0"
+    },
+    {
+      "license": "MIT",
+      "modules": 1,
+      "name": "@vue/reactivity",
+      "path": "node_modules/@vue/reactivity",
+      "version": "3.5.46"
+    },
+    {
+      "license": "MIT",
+      "modules": 1,
+      "name": "@vue/runtime-core",
+      "path": "node_modules/@vue/runtime-core",
+      "version": "3.5.46"
+    },
+    {
+      "license": "MIT",
+      "modules": 1,
+      "name": "@vue/runtime-dom",
+      "path": "node_modules/@vue/runtime-dom",
+      "version": "3.5.46"
+    },
+    {
+      "license": "MIT",
+      "modules": 1,
+      "name": "@vue/shared",
+      "path": "node_modules/@vue/shared",
+      "version": "3.5.46"
+    },
+    {
+      "license": "MIT",
+      "modules": 1,
+      "name": "qrcode-generator",
+      "path": "node_modules/qrcode-generator",
+      "version": "2.0.4"
+    },
+    {
+      "license": "MIT",
+      "modules": 136,
+      "name": "quasar",
+      "path": "node_modules/quasar",
+      "version": "2.35.6"
+    },
+    {
+      "license": "ISC",
+      "modules": 1,
+      "name": "saxes",
+      "path": "node_modules/saxes",
+      "version": "6.0.0"
+    },
+    {
+      "license": "MIT",
+      "modules": 1,
+      "name": "vue",
+      "path": "node_modules/vue",
+      "version": "3.5.46"
+    },
+    {
+      "license": "MIT",
+      "modules": 3,
+      "name": "xmlchars",
+      "path": "node_modules/xmlchars",
+      "version": "2.2.0"
+    }
+  ],
+  "image": {
+    "arch": "arm64",
+    "archManifestDigests": {
+      "amd64": "sha256:664dbff59e8c22c6a68c87f86c3975b548d01e781aa8bf240b56267494e6dd10",
+      "arm64": "sha256:74da01c3c5f606bf4043d4b9fcb1e9dda0372835772cabe6ab047e75bd1305b7"
+    },
+    "configDigest": "sha256:14032eaceecf0500938582929127e2e27fe755aa0f247e0be23ad9d983bfb867",
+    "dpkgStatusSha256": "fc99eb48af0cb09b3f31883d0f442a084d0e1b2349950875f7a3543f2a0472cd",
+    "layerDigests": [
+      "sha256:7f1aa0b5c351d0542b2066749ed47608e5873bcdd1fd14f4df6f0a05cac02f8e",
+      "sha256:d0615ab6c2f8bbcba5fc21346243a314f8485de520da5c7c3060ee935bc5ec51",
+      "sha256:7037444f379dbc30f849cd08ac4c77fc1f311e453520b987544b3f0dfa3f332a",
+      "sha256:24fa45622c7de65fd4a287c79128ebb90c87b274efeb2b8a3479c682afb4ee9d",
+      "sha256:9f964b5bbe8c2ac19041c79cf9b4c748179f32cac835fab7a4a7190900cdfe4f",
+      "sha256:65d0e0592babba7fd8a739272b18a1576ca08485e0b110d2537aed976fc32d3d",
+      "sha256:1f35531b20148f6bd76f47b7423879c3039c9b5e78d43d47e61c73e7a00c42e7",
+      "sha256:6a7d7267d7aafbfe0f994b3eef687dd48ab04e4a0df4b90ffc3d9acdc3044161",
+      "sha256:e894b2f44861fb6827f8287dc758be7020ec8a700bdaf510fb40e3ffb328655f",
+      "sha256:b8f62d40dcaf0803a7508e6e8d78712efd979af70872065d96d9cd1ed8bdd77f",
+      "sha256:0d36ed393b284af98018b618408d9bb7a49b687aa20c7e3be8a88755f835a5f0",
+      "sha256:c020db7324397bcc28e920c2427ba6c07b966adf49ae4281509f018272e7b60e",
+      "sha256:b704c73781abcb6c4d3836acb894591e907b41064e89b9e804a5a7e0245d54af",
+      "sha256:5572f3d9ef9dfc43c64dd49abe4425e8a0efb9b26b529ba7315f927c4940257c",
+      "sha256:1c91c6731e9e025db3c475acc2382985507bdf700d428d4c33f63241505ece7e",
+      "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+      "sha256:baee1325936d049c2bb494c0938c4823409a067cc1be1a0de02c9947b9daf8d4",
+      "sha256:06bfe5b6a72e2471b32d5e45af6366de6f3443fc4ec18920e816b7e38c738b8d",
+      "sha256:b69e81f634717b8ea64277f365e179702a3d65c2e901b4ccd9c9a5ef92a3dd57",
+      "sha256:fffe19377b62c156c4a6eef4453dcd4cd2556f73d965cb020a25074408aefe41",
+      "sha256:01377a1f6a17c2e2d6606b2fa0a4a9e6c5188ea1dad63d052a97498a58ad6d63",
+      "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+      "sha256:0b01b4035bb9f9e88bbc305a191945f81aad24b1b5412e77d9e57ec352251c9e",
+      "sha256:9a35df019310073f89075127533b2526d8bcc844c6c73dbbb06da6b08509f534",
+      "sha256:cf034b7da5a3ab973daa2a9405880c7eb53a983ab712dfafd98b829399a70cb3",
+      "sha256:c9710fd480602c367f4ef711e53fc8fb3e999fd47cf53ab57a0ee6e8c60ca110",
+      "sha256:4eb501bc8c9ab0b907b3887f386938ed56cb92300a466951c52eb251a37e583a",
+      "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+      "sha256:b075494ba62433b8721c100ad34ad32927c62a39cb214f3a7e4ae253c6e4038b",
+      "sha256:f8bc764e20672fea28240df5aeca1abe5ec3d4f9aed564187469c8cace19ab2d",
+      "sha256:911e6de3ce8fa57c21a2934cf86f988b639dd1551cfde91b360bbf9a70b19249",
+      "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1"
+    ],
+    "manifestDigest": "sha256:74da01c3c5f606bf4043d4b9fcb1e9dda0372835772cabe6ab047e75bd1305b7",
+    "npmLockSha256": "de5fa05f32338c30e5834e3722eea53dce50ae8cfd4e852866b46bda454cc947",
+    "ociIndexDigest": "sha256:8ac94a9268f0a3df4a84a85553242c7c8e84df8578a0188b3db5cfa6a799aa9d",
+    "releaseInputSha256": "233f4abc25621ec3001ef16dbe41dc0a4cdf6d706cb63e90094e49e4ab446ac6",
+    "releaseVersion": "2.0.2",
+    "revision": "cef1068dc20b3c8ca714b07898831886e8c73a5e2930863bcdcff1721ef5f354",
+    "runtimeLockSha256": "e5603efad3f2e84af27dc4da52a8b0f079ea75b1f37b1afdc0982f6fc803d4b6",
+    "variant": "all-in-one"
+  },
+  "native": {
+    "app/node_modules/@img/sharp-libvips-linux-arm64/lib/libvips-cpp.so.8.18.7": "97c2ae9a663cd3de58a34d68820994e49e0e261fddbd4616bd726a72610bbc8f",
+    "app/node_modules/@img/sharp-linux-arm64/lib/sharp-linux-arm64-0.35.5.node": "6c3c549bd1bae0fe0b34832917a39950abd4db8feea874f8447ed07cded7854b",
+    "app/runtime/archive/7zz": "265e45b5847392c0cd97a84acb6b3f9933c3e43d698fb5a2979f5e9a80c05758",
+    "opt/mitsubunkun/runtime/whisper/whisper-cli": "1eaab234dbe52348c16e94811a84fb361063a2d38ec1567c67571c3cfb216133",
+    "opt/mitsubunkun/runtime/whisper/whisper-server": "7af78cd1f5457b12e51260f73e42b0178e84208a9a63885e51790e45e5381896",
+    "usr/local/bin/node": "0a641ff36b2298049753e28ff4b53a89d94d2047eff914307920861278f21ce3"
+  },
+  "npm": [
+    {
+      "integrity": "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==",
+      "license": "MIT",
+      "name": "@img/colour",
+      "path": "node_modules/@img/colour",
+      "url": "https://www.npmjs.com/package/@img/colour/v/1.1.0",
+      "version": "1.1.0"
+    },
+    {
+      "integrity": "sha512-Y3dgX/6lE2QhQb+Gxy0WZxfg9MEm/JBjamZpS2IklP7xIQoKN4hzAm7KcMVGtaVDt3neE9OKBC7vAfonA/Lr1A==",
+      "license": "LGPL-3.0-or-later",
+      "name": "@img/sharp-libvips-linux-arm64",
+      "path": "node_modules/@img/sharp-libvips-linux-arm64",
+      "url": "https://www.npmjs.com/package/@img/sharp-libvips-linux-arm64/v/1.3.4",
+      "version": "1.3.4"
+    },
+    {
+      "integrity": "sha512-LYVx5JTsOM2CBzmxreh+nl64/3H6Xb09iSLknqH47z2T2DFFxDeFLP5y4dJwe6H7uGQlHPyEEtIqyo3DYsRwdQ==",
+      "license": "Apache-2.0",
+      "name": "@img/sharp-linux-arm64",
+      "path": "node_modules/@img/sharp-linux-arm64",
+      "url": "https://www.npmjs.com/package/@img/sharp-linux-arm64/v/0.35.5",
+      "version": "0.35.5"
+    },
+    {
+      "integrity": "sha512-3bU/EFdhd0MOqZOtnbY3LleUMT4ZFoGJxSWo8vZkmDnsxcQ3iUPHJ0F9PV6nQHo3RAaAG9VGy/OJYQUCk93meQ==",
+      "license": "MIT",
+      "name": "@noble/curves",
+      "path": "node_modules/@noble/curves",
+      "url": "https://www.npmjs.com/package/@noble/curves/v/2.5.2",
+      "version": "2.5.2"
+    },
+    {
+      "integrity": "sha512-mhnBGOEFngMqupzVZ3fN0kiDrb5SMM9mXnG3FE4FlUSR+wRlaUr1P5GGvTc7aaiZfW5ZtDwPMILuy7IyNpIE4g==",
+      "license": "MIT",
+      "name": "@noble/hashes",
+      "path": "node_modules/@noble/curves/node_modules/@noble/hashes",
+      "url": "https://www.npmjs.com/package/@noble/hashes/v/2.5.1",
+      "version": "2.5.1"
+    },
+    {
+      "integrity": "sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==",
+      "license": "MIT",
+      "name": "@noble/hashes",
+      "path": "node_modules/@noble/hashes",
+      "url": "https://www.npmjs.com/package/@noble/hashes/v/2.4.0",
+      "version": "2.4.0"
+    },
+    {
+      "integrity": "sha512-8Tbr8r0iPx0pXelmN6yzDQ2hSibFHoXP3ryN73YNtaEMqto0h3HKW0nKeP2lfkFASUzilyyoNN0oapvv0BxV9A==",
+      "license": "MIT",
+      "name": "@peculiar/asn1-asym-key",
+      "path": "node_modules/@peculiar/asn1-asym-key",
+      "url": "https://www.npmjs.com/package/@peculiar/asn1-asym-key/v/3.3.0",
+      "version": "3.3.0"
+    },
+    {
+      "integrity": "sha512-EKZfCHNp/Ab0oLgXtXoUF22EOxiLIatXYPxf8RiYom0hLemSnzaIrcj42p563Z+eDchM64qeJkC3rAot1YJwOg==",
+      "license": "MIT",
+      "name": "@peculiar/asn1-cms",
+      "path": "node_modules/@peculiar/asn1-cms",
+      "url": "https://www.npmjs.com/package/@peculiar/asn1-cms/v/3.3.0",
+      "version": "3.3.0"
+    },
+    {
+      "integrity": "sha512-RWsLiJdq8ojwJNElZ3Box/prN+OR2LKX+CZYPKHFZ2iz+wx5upFdEVMerhaX+OTVkBtFf21zlt2AWeRkzYpdOg==",
+      "license": "MIT",
+      "name": "@peculiar/asn1-csr",
+      "path": "node_modules/@peculiar/asn1-csr",
+      "url": "https://www.npmjs.com/package/@peculiar/asn1-csr/v/3.3.0",
+      "version": "3.3.0"
+    },
+    {
+      "integrity": "sha512-zIpiIVrJAUN+FcUz68MAi3+fOBL9Quw5GYpSIlc6QtwI+x2YY3VfDM+LleCmxK4ruIi177wp+YQ/vnFjKJEpyw==",
+      "license": "MIT",
+      "name": "@peculiar/asn1-ecc",
+      "path": "node_modules/@peculiar/asn1-ecc",
+      "url": "https://www.npmjs.com/package/@peculiar/asn1-ecc/v/3.3.0",
+      "version": "3.3.0"
+    },
+    {
+      "integrity": "sha512-JDftB7DYsf7u1FDeBFrmnUgx2kB64EPaKBuVVNRBUFqlOXhm+VENALQ4OT3UGsFFDdxoLemzU3cyrZACiDwWlQ==",
+      "license": "MIT",
+      "name": "@peculiar/asn1-pfx",
+      "path": "node_modules/@peculiar/asn1-pfx",
+      "url": "https://www.npmjs.com/package/@peculiar/asn1-pfx/v/3.3.0",
+      "version": "3.3.0"
+    },
+    {
+      "integrity": "sha512-ib0Li5HAAW6vwXjqMEiNyFIrCfswGqZdHchAHfOr50midCcn698JekwriD+L9crIWPCtzNZHaLEyN78SIg80wA==",
+      "license": "MIT",
+      "name": "@peculiar/asn1-pkcs8",
+      "path": "node_modules/@peculiar/asn1-pkcs8",
+      "url": "https://www.npmjs.com/package/@peculiar/asn1-pkcs8/v/3.3.0",
+      "version": "3.3.0"
+    },
+    {
+      "integrity": "sha512-G/hGkWPPBN2XGJPFvO4Tpa66sfJKPzCIYn4V7KoER+tjCKZnF1jMpvof/vFQB5/5dkutgC3MUfZ+L3RCR/fU2A==",
+      "license": "MIT",
+      "name": "@peculiar/asn1-pkcs9",
+      "path": "node_modules/@peculiar/asn1-pkcs9",
+      "url": "https://www.npmjs.com/package/@peculiar/asn1-pkcs9/v/3.3.0",
+      "version": "3.3.0"
+    },
+    {
+      "integrity": "sha512-42gg6LR+/jrszYXz0hXBYORUSjLZUe4vqwcoGW2ANAKebmzu5uEX75mRbE4+sifKuIQSdk8dn2QdvZmtO7t5fA==",
+      "license": "MIT",
+      "name": "@peculiar/asn1-rsa",
+      "path": "node_modules/@peculiar/asn1-rsa",
+      "url": "https://www.npmjs.com/package/@peculiar/asn1-rsa/v/3.3.0",
+      "version": "3.3.0"
+    },
+    {
+      "integrity": "sha512-xp/NKz0yNo1IDR/SQZkitMO5AuZOCdxrB7jkN1kNgc4rknt8WjgZ3cBHms9Nit7NmR6MKLbrcsmaCDEV77jCcQ==",
+      "license": "MIT",
+      "name": "@peculiar/asn1-schema",
+      "path": "node_modules/@peculiar/asn1-schema",
+      "url": "https://www.npmjs.com/package/@peculiar/asn1-schema/v/3.3.0",
+      "version": "3.3.0"
+    },
+    {
+      "integrity": "sha512-rROwujPXAOQRjgFHjYgr/0roiT/gxw3OmvpKNO3tW0hyfv1AMsP4yvSmvDkZ1LDYPhdpA0rbXGrbG4PM9dZCMw==",
+      "license": "MIT",
+      "name": "@peculiar/asn1-x509",
+      "path": "node_modules/@peculiar/asn1-x509",
+      "url": "https://www.npmjs.com/package/@peculiar/asn1-x509/v/3.3.0",
+      "version": "3.3.0"
+    },
+    {
+      "integrity": "sha512-BX1krQDK4BDdFquaCTd2vmrjsnyNTfmjcOr5PFY1PjgUmkhHcItL88mnRbltzxTWa9fcCPjAjd1SPr4N4ul13g==",
+      "license": "MIT",
+      "name": "@peculiar/asn1-x509-attr",
+      "path": "node_modules/@peculiar/asn1-x509-attr",
+      "url": "https://www.npmjs.com/package/@peculiar/asn1-x509-attr/v/3.3.0",
+      "version": "3.3.0"
+    },
+    {
+      "integrity": "sha512-670QIUZT5rN160FsoQMaqpuCAhMHhLGrHlDXK9oSpdgvJrwwsYtJSUkrPAztEKH2G7l9cu1f+4Ipq2D+K51KFQ==",
+      "license": "MIT",
+      "name": "@peculiar/asn1-x509-post-quantum",
+      "path": "node_modules/@peculiar/asn1-x509-post-quantum",
+      "url": "https://www.npmjs.com/package/@peculiar/asn1-x509-post-quantum/v/3.3.0",
+      "version": "3.3.0"
+    },
+    {
+      "integrity": "sha512-lOZ2eXlCrB1fnceaspfy+gSOj2A/zXAZdzhvdnCx+fvbzZ/OA89wD0Mwqr4jViA83K0wAld9cCYDr0qI7EgVaA==",
+      "license": "MIT",
+      "name": "@peculiar/utils",
+      "path": "node_modules/@peculiar/utils",
+      "url": "https://www.npmjs.com/package/@peculiar/utils/v/4.2.0",
+      "version": "4.2.0"
+    },
+    {
+      "integrity": "sha512-lf4REZmc+lWDJ5BWtAsLc3Os3cMt2FMYphg4mg4nNlV9Nc1SOzjW48XERALi2TA/yoC4ifRf2mP9BCQJCdTzyg==",
+      "license": "MIT",
+      "name": "@peculiar/x509",
+      "path": "node_modules/@peculiar/x509",
+      "url": "https://www.npmjs.com/package/@peculiar/x509/v/3.1.1",
+      "version": "3.1.1"
+    },
+    {
+      "integrity": "sha512-5cvg6CtKwfgdmVqY1WIiXKc3Q1bkRqGLi+2W/6ao+6Y7gu/RCwRuAhGEzh5B4KlszSuTLgZYuqFqo5bImjNKng==",
+      "license": "MIT",
+      "name": "accepts",
+      "path": "node_modules/accepts",
+      "url": "https://www.npmjs.com/package/accepts/v/2.0.0",
+      "version": "2.0.0"
+    },
+    {
+      "integrity": "sha512-TQf59BsZnytt8GdJKLPfUZ54g/iaUL2OWDSFCCvMOhsHduDQxO8xC4PNeyIkVcA5KwL2phPSv0douC0fgWzmnA==",
+      "license": "MIT",
+      "name": "agent-base",
+      "path": "node_modules/agent-base",
+      "url": "https://www.npmjs.com/package/agent-base/v/9.0.0",
+      "version": "9.0.0"
+    },
+    {
+      "integrity": "sha512-ix/FxPn0MDjeyJ7i/yoHGFt/EX6LyNbxSEhPPXODPL+KB0VPk86UYfL0lMdy+KCnv+fmvIzySwaK5COwqVbWTQ==",
+      "license": "MIT",
+      "name": "asn1",
+      "path": "node_modules/asn1",
+      "url": "https://www.npmjs.com/package/asn1/v/0.2.6",
+      "version": "0.2.6"
+    },
+    {
+      "integrity": "sha512-+I//4cYPccV8LdmBLiX8CYvf9Sp3vQsrqu2QNXRcrbiWvcx/UdlFiqUJJzxRQxgsZmvhXhn4cSKeSmoFjVdupA==",
+      "license": "MIT",
+      "name": "asn1.js",
+      "path": "node_modules/asn1.js",
+      "url": "https://www.npmjs.com/package/asn1.js/v/5.4.1",
+      "version": "5.4.1"
+    },
+    {
+      "integrity": "sha512-kcL7adqQpfp+n+18Hh43X5bmN97JSULs26OpJSycfQA6pWXxxPUgMZc+SqfmB3im32zno+u2qxCd7fTJxVai+A==",
+      "license": "BSD-3-Clause",
+      "name": "asn1js",
+      "path": "node_modules/asn1js",
+      "url": "https://www.npmjs.com/package/asn1js/v/4.1.0",
+      "version": "4.1.0"
+    },
+    {
+      "integrity": "sha512-qeFIXtP4MSoi6NLqO12WfqARWWuCKi2Rn/9hJLEmtB5yTNr9DqFWkJRCf2qShWzPeAMRnOgCrq0sg/KLv5ES9w==",
+      "license": "BSD-3-Clause",
+      "name": "bcrypt-pbkdf",
+      "path": "node_modules/bcrypt-pbkdf",
+      "url": "https://www.npmjs.com/package/bcrypt-pbkdf/v/1.0.2",
+      "version": "1.0.2"
+    },
+    {
+      "integrity": "sha512-3aRg6/JxfffFD+OlOjOFR3Vo79l39ooBTFucxx+MT3dhCtzn3EmiUPQo+6/OZuI2jbXi3YKgmiTFBgChQMwIRQ==",
+      "license": "MIT",
+      "name": "bn.js",
+      "path": "node_modules/bn.js",
+      "url": "https://www.npmjs.com/package/bn.js/v/4.12.5",
+      "version": "4.12.5"
+    },
+    {
+      "integrity": "sha512-Ifk1KcLrxaGt1occQagQNFNNOqRt1LFuehEnHHzB8Z6cRgIxRU1TBaiIsUiCdA+gy5PL7Y1IX31DNKkRmxtXjQ==",
+      "license": "MIT",
+      "name": "body-parser",
+      "path": "node_modules/body-parser",
+      "url": "https://www.npmjs.com/package/body-parser/v/2.4.0",
+      "version": "2.4.0"
+    },
+    {
+      "integrity": "sha512-zRpUiDwd/xk6ADqPMATG8vc9VPrkck7T07OIx0gnjmJAnHnTVXNQG3vfvWNuiZIkwu9KrKdA1iJKfsfTVxE6NA==",
+      "license": "BSD-3-Clause",
+      "name": "buffer-equal-constant-time",
+      "path": "node_modules/buffer-equal-constant-time",
+      "url": "https://www.npmjs.com/package/buffer-equal-constant-time/v/1.0.1",
+      "version": "1.0.1"
+    },
+    {
+      "integrity": "sha512-/Nf7TyzTx6S3yRJObOAV7956r8cr2+Oj8AC5dt8wSP3BQAoeX58NoHyCU8P8zGkNXStjTSi6fzO6F0pBdcYbEg==",
+      "license": "MIT",
+      "name": "bytes",
+      "path": "node_modules/bytes",
+      "url": "https://www.npmjs.com/package/bytes/v/3.1.2",
+      "version": "3.1.2"
+    },
+    {
+      "integrity": "sha512-Sp1ablJ0ivDkSzjcaJdxEunN5/XvksFJ2sMBFfq6x0ryhQV/2b/KwFe21cMpmHtPOSij8K99/wSfoEuTObmuMQ==",
+      "license": "MIT",
+      "name": "call-bind-apply-helpers",
+      "path": "node_modules/call-bind-apply-helpers",
+      "url": "https://www.npmjs.com/package/call-bind-apply-helpers/v/1.0.2",
+      "version": "1.0.2"
+    },
+    {
+      "integrity": "sha512-+ys997U96po4Kx/ABpBCqhA9EuxJaQWDQg7295H4hBphv3IZg0boBKuwYpt4YXp6MZ5AmZQnU/tyMTlRpaSejg==",
+      "license": "MIT",
+      "name": "call-bound",
+      "path": "node_modules/call-bound",
+      "url": "https://www.npmjs.com/package/call-bound/v/1.0.4",
+      "version": "1.0.4"
+    },
+    {
+      "integrity": "sha512-e+H0ZXHSWYrENhQzw1LPuP4oF5MzVKmDU6d3hxlvaPEYLLg62MxtQNPRx4SYSuYJSBUgnQIG4HIN2tEtNv7Dog==",
+      "license": "MIT",
+      "name": "content-disposition",
+      "path": "node_modules/content-disposition",
+      "url": "https://www.npmjs.com/package/content-disposition/v/2.0.1",
+      "version": "2.0.1"
+    },
+    {
+      "integrity": "sha512-mj7UPXE0jaqaOsukNZRUEfEi2AcL7C/vwmwcHV0O97eO1E1pxBZuyjlZrx5seTaNBg1U6+o35wpa35Qfcc+7ag==",
+      "license": "MIT",
+      "name": "content-type",
+      "path": "node_modules/content-type",
+      "url": "https://www.npmjs.com/package/content-type/v/2.1.0",
+      "version": "2.1.0"
+    },
+    {
+      "integrity": "sha512-yki5XnKuf750l50uGTllt6kKILY4nQ1eNIQatoXEByZ5dWgnKqbnqmTrBE5B4N7lrMJKQ2ytWMiTO2o0v6Ew/w==",
+      "license": "MIT",
+      "name": "cookie",
+      "path": "node_modules/cookie",
+      "url": "https://www.npmjs.com/package/cookie/v/0.7.2",
+      "version": "0.7.2"
+    },
+    {
+      "integrity": "sha512-D76uU73ulSXrD1UXF4KE2TMxVVwhsnCgfAyTg9k8P6KGZjlXKrOLe4dJQKI3Bxi5wjesZoFXJWElNWBjPZMbhg==",
+      "license": "MIT",
+      "name": "cookie-signature",
+      "path": "node_modules/cookie-signature",
+      "url": "https://www.npmjs.com/package/cookie-signature/v/1.2.2",
+      "version": "1.2.2"
+    },
+    {
+      "integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
+      "license": "MIT",
+      "name": "debug",
+      "path": "node_modules/debug",
+      "url": "https://www.npmjs.com/package/debug/v/4.4.3",
+      "version": "4.4.3"
+    },
+    {
+      "integrity": "sha512-g7nH6P6dyDioJogAAGprGpCtVImJhpPk/roCzdb3fIh61/s/nPsfR6onyMwkCAR/OlC3yBC0lESvUoQEAssIrw==",
+      "license": "MIT",
+      "name": "depd",
+      "path": "node_modules/depd",
+      "url": "https://www.npmjs.com/package/depd/v/2.0.0",
+      "version": "2.0.0"
+    },
+    {
+      "integrity": "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==",
+      "license": "Apache-2.0",
+      "name": "detect-libc",
+      "path": "node_modules/detect-libc",
+      "url": "https://www.npmjs.com/package/detect-libc/v/2.1.2",
+      "version": "2.1.2"
+    },
+    {
+      "integrity": "sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==",
+      "license": "MIT",
+      "name": "dunder-proto",
+      "path": "node_modules/dunder-proto",
+      "url": "https://www.npmjs.com/package/dunder-proto/v/1.0.1",
+      "version": "1.0.1"
+    },
+    {
+      "integrity": "sha512-nagl3RYrbNv6kQkeJIpt6NJZy8twLB/2vtz6yN9Z4vRKHN4/QZJIEbqohALSgwKdnksuY3k5Addp5lg8sVoVcQ==",
+      "license": "Apache-2.0",
+      "name": "ecdsa-sig-formatter",
+      "path": "node_modules/ecdsa-sig-formatter",
+      "url": "https://www.npmjs.com/package/ecdsa-sig-formatter/v/1.0.11",
+      "version": "1.0.11"
+    },
+    {
+      "integrity": "sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==",
+      "license": "MIT",
+      "name": "ee-first",
+      "path": "node_modules/ee-first",
+      "url": "https://www.npmjs.com/package/ee-first/v/1.1.1",
+      "version": "1.1.1"
+    },
+    {
+      "integrity": "sha512-mIteYONiEfc4xWf2F1WXovh1c8npzS00vNeiUPdwFF+QlVJni+gNvpQltLMQhob8rew/bWWc/bGTuUr0EUGt0w==",
+      "license": "MIT",
+      "name": "encodeurl",
+      "path": "node_modules/encodeurl",
+      "url": "https://www.npmjs.com/package/encodeurl/v/2.0.3",
+      "version": "2.0.3"
+    },
+    {
+      "integrity": "sha512-e3nRfgfUZ4rNGL232gUgX06QNyyez04KdjFrF+LTRoOXmrOgFKDg4BCdsjW8EnT69eqdYGmRpJwiPVYNrCaW3g==",
+      "license": "MIT",
+      "name": "es-define-property",
+      "path": "node_modules/es-define-property",
+      "url": "https://www.npmjs.com/package/es-define-property/v/1.0.1",
+      "version": "1.0.1"
+    },
+    {
+      "integrity": "sha512-Zf5H2Kxt2xjTvbJvP2ZWLEICxA6j+hAmMzIlypy4xcBg1vKVnx89Wy0GbS+kf5cwCVFFzdCFh2XSCFNULS6csw==",
+      "license": "MIT",
+      "name": "es-errors",
+      "path": "node_modules/es-errors",
+      "url": "https://www.npmjs.com/package/es-errors/v/1.3.0",
+      "version": "1.3.0"
+    },
+    {
+      "integrity": "sha512-HWcBoN6NileqtSydK2FqHbS/LoDd2pqrnQHLyJzBj4kOp/ky2MWMN694xOfkK8/SnUsW2DH7EfyVlydKCsm1Zw==",
+      "license": "MIT",
+      "name": "es-object-atoms",
+      "path": "node_modules/es-object-atoms",
+      "url": "https://www.npmjs.com/package/es-object-atoms/v/1.1.2",
+      "version": "1.1.2"
+    },
+    {
+      "integrity": "sha512-NiSupZ4OeuGwr68lGIeym/ksIZMJodUGOSCZ/FSnTxcrekbvqrgdUxlJOMpijaKZVjAJrWrGs/6Jy8OMuyj9ow==",
+      "license": "MIT",
+      "name": "escape-html",
+      "path": "node_modules/escape-html",
+      "url": "https://www.npmjs.com/package/escape-html/v/1.0.3",
+      "version": "1.0.3"
+    },
+    {
+      "integrity": "sha512-aIL5Fx7mawVa300al2BnEE4iNvo1qETxLrPI/o05L7z6go7fCw1J6EQmbK4FmJ2AS7kgVF/KEZWufBfdClMcPg==",
+      "license": "MIT",
+      "name": "etag",
+      "path": "node_modules/etag",
+      "url": "https://www.npmjs.com/package/etag/v/1.8.1",
+      "version": "1.8.1"
+    },
+    {
+      "integrity": "sha512-qCqy1xSoaugxOD4IVHb1ZWdkvCF2W3aE2okKouWj8VwJ+ztskSiXoBnCSJqfKT+cVPJhuJqe9YLbY425+Zh00g==",
+      "license": "MIT",
+      "name": "express",
+      "path": "node_modules/express",
+      "url": "https://www.npmjs.com/package/express/v/5.3.0",
+      "version": "5.3.0"
+    },
+    {
+      "integrity": "sha512-f9c00hphOgeQTlDyavwTtu6RiK8AIFjD6+jvXkNkpeQ7rirK3uFWVpalkoS4LAwbdX7mfZ8aoBfFVQX1Re/8aw==",
+      "license": "MIT",
+      "name": "fft.js",
+      "path": "node_modules/fft.js",
+      "url": "https://www.npmjs.com/package/fft.js/v/4.0.4",
+      "version": "4.0.4"
+    },
+    {
+      "integrity": "sha512-S8KoZgRZN+a5rNwqTxlZZePjT/4cnm0ROV70LedRHZ0p8u9fRID0hJUZQpkKLzro8LfmC8sx23bY6tVNxv8pQA==",
+      "license": "MIT",
+      "name": "finalhandler",
+      "path": "node_modules/finalhandler",
+      "url": "https://www.npmjs.com/package/finalhandler/v/2.1.1",
+      "version": "2.1.1"
+    },
+    {
+      "integrity": "sha512-buRG0fpBtRHSTCOASe6hD258tEubFoRLb4ZNA6NxMVHNw2gOcwHo9wyablzMzOA5z9xA9L1KNjk/Nt6MT9aYow==",
+      "license": "MIT",
+      "name": "forwarded",
+      "path": "node_modules/forwarded",
+      "url": "https://www.npmjs.com/package/forwarded/v/0.2.0",
+      "version": "0.2.0"
+    },
+    {
+      "integrity": "sha512-Rx/WycZ60HOaqLKAi6cHRKKI7zxWbJ31MhntmtwMoaTeF7XFH9hhBp8vITaMidfljRQ6eYWCKkaTK+ykVJHP2A==",
+      "license": "MIT",
+      "name": "fresh",
+      "path": "node_modules/fresh",
+      "url": "https://www.npmjs.com/package/fresh/v/2.0.0",
+      "version": "2.0.0"
+    },
+    {
+      "integrity": "sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA==",
+      "license": "MIT",
+      "name": "function-bind",
+      "path": "node_modules/function-bind",
+      "url": "https://www.npmjs.com/package/function-bind/v/1.1.2",
+      "version": "1.1.2"
+    },
+    {
+      "integrity": "sha512-9fSjSaos/fRIVIp+xSJlE6lfwhES7LNtKaCBIamHsjr2na1BiABJPo0mOjjz8GJDURarmCPGqaiVg5mfjb98CQ==",
+      "license": "MIT",
+      "name": "get-intrinsic",
+      "path": "node_modules/get-intrinsic",
+      "url": "https://www.npmjs.com/package/get-intrinsic/v/1.3.0",
+      "version": "1.3.0"
+    },
+    {
+      "integrity": "sha512-sTSfBjoXBp89JvIKIefqw7U2CCebsc74kiY6awiGogKtoSGbgjYE/G/+l9sF3MWFPNc9IcoOC4ODfKHfxFmp0g==",
+      "license": "MIT",
+      "name": "get-proto",
+      "path": "node_modules/get-proto",
+      "url": "https://www.npmjs.com/package/get-proto/v/1.0.1",
+      "version": "1.0.1"
+    },
+    {
+      "integrity": "sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==",
+      "license": "MIT",
+      "name": "gopd",
+      "path": "node_modules/gopd",
+      "url": "https://www.npmjs.com/package/gopd/v/1.2.0",
+      "version": "1.2.0"
+    },
+    {
+      "integrity": "sha512-W4Jy5ExtX/VNbyD8GdOBckDuj6AL16TemppVNxZsV3rJZEWCv2sxlCzOttZLer3zkMttbDYsWHl0qt1z3Bln+Q==",
+      "license": "NIST · HDF5",
+      "name": "h5wasm",
+      "path": "node_modules/h5wasm",
+      "url": "https://www.npmjs.com/package/h5wasm/v/0.10.3",
+      "version": "0.10.3"
+    },
+    {
+      "integrity": "sha512-1cDNdwJ2Jaohmb3sg4OmKaMBwuC48sYni5HUw2DvsC8LjGTLK9h+eb1X6RyuOHe4hT0ULCW68iomhjUoKUqlPQ==",
+      "license": "MIT",
+      "name": "has-symbols",
+      "path": "node_modules/has-symbols",
+      "url": "https://www.npmjs.com/package/has-symbols/v/1.1.0",
+      "version": "1.1.0"
+    },
+    {
+      "integrity": "sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==",
+      "license": "MIT",
+      "name": "hasown",
+      "path": "node_modules/hasown",
+      "url": "https://www.npmjs.com/package/hasown/v/2.0.4",
+      "version": "2.0.4"
+    },
+    {
+      "integrity": "sha512-4FbRdAX+bSdmo4AUFuS0WNiPz8NgFt+r8ThgNWmlrjQjt1Q7ZR9+zTlce2859x4KSXrwIsaeTqDoKQmtP8pLmQ==",
+      "license": "MIT",
+      "name": "http-errors",
+      "path": "node_modules/http-errors",
+      "url": "https://www.npmjs.com/package/http-errors/v/2.0.1",
+      "version": "2.0.1"
+    },
+    {
+      "integrity": "sha512-+tzLoMYgXvicu60sVFoswTiu6BiQ6EX3DORRJQ3W2dNpNWCyZ3tcmRFZZ3jgVyw8ziWUCeUARKCkYDY6JgFx+w==",
+      "license": "MIT",
+      "name": "http_ece",
+      "path": "node_modules/http_ece",
+      "url": "https://www.npmjs.com/package/http_ece/v/1.2.1",
+      "version": "1.2.1"
+    },
+    {
+      "integrity": "sha512-ag87y7cJJ9/3+GxFr8Oy4O5faDsGRGnBGsJj/YjOSsSx/5eadKLYTMPlzuR6obgoCDDm0abAAZitXXQkMOPSpA==",
+      "license": "MIT",
+      "name": "https-proxy-agent",
+      "path": "node_modules/https-proxy-agent",
+      "url": "https://www.npmjs.com/package/https-proxy-agent/v/9.1.0",
+      "version": "9.1.0"
+    },
+    {
+      "integrity": "sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==",
+      "license": "MIT",
+      "name": "iconv-lite",
+      "path": "node_modules/iconv-lite",
+      "url": "https://www.npmjs.com/package/iconv-lite/v/0.7.3",
+      "version": "0.7.3"
+    },
+    {
+      "integrity": "sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==",
+      "license": "ISC",
+      "name": "inherits",
+      "path": "node_modules/inherits",
+      "url": "https://www.npmjs.com/package/inherits/v/2.0.4",
+      "version": "2.0.4"
+    },
+    {
+      "integrity": "sha512-0KI/607xoxSToH7GjN1FfSbLoU0+btTicjsQSWQlh/hZykN8KpmMf7uYwPW3R+akZ6R/w18ZlXSHBYXiYUPO3g==",
+      "license": "MIT",
+      "name": "ipaddr.js",
+      "path": "node_modules/ipaddr.js",
+      "url": "https://www.npmjs.com/package/ipaddr.js/v/1.9.1",
+      "version": "1.9.1"
+    },
+    {
+      "integrity": "sha512-hvpoI6korhJMnej285dSg6nu1+e6uxs7zG3BYAm5byqDsgJNWwxzM6z6iZiAgQR4TJ30JmBTOwqZUw3WlyH3AQ==",
+      "license": "MIT",
+      "name": "is-promise",
+      "path": "node_modules/is-promise",
+      "url": "https://www.npmjs.com/package/is-promise/v/4.0.0",
+      "version": "4.0.0"
+    },
+    {
+      "integrity": "sha512-mk93iX+xGxYGLrE4ClUZQ7ejfBIr6BO8ZZJ0/sFHlMAA1lJJRkVTN1eOOf+OWHvX6d0yEAixxyPOE7P6oZhOEg==",
+      "license": "MIT",
+      "name": "jose",
+      "path": "node_modules/jose",
+      "url": "https://www.npmjs.com/package/jose/v/6.3.1",
+      "version": "6.3.1"
+    },
+    {
+      "integrity": "sha512-hRF04fqJIP8Abbkq5NKGN0Bbr3JxlQ+qhZufXVr0DvujKy93ZCbXZMHDL4EOtodSbCWxOqR8MS1tXA5hwqCXDg==",
+      "license": "MIT",
+      "name": "jwa",
+      "path": "node_modules/jwa",
+      "url": "https://www.npmjs.com/package/jwa/v/2.0.1",
+      "version": "2.0.1"
+    },
+    {
+      "integrity": "sha512-EKI/M/yqPncGUUh44xz0PxSidXFr/+r0pA70+gIYhjv+et7yxM+s29Y+VGDkovRofQem0fs7Uvf4+YmAdyRduA==",
+      "license": "MIT",
+      "name": "jws",
+      "path": "node_modules/jws",
+      "url": "https://www.npmjs.com/package/jws/v/4.0.1",
+      "version": "4.0.1"
+    },
+    {
+      "integrity": "sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==",
+      "license": "MIT",
+      "name": "math-intrinsics",
+      "path": "node_modules/math-intrinsics",
+      "url": "https://www.npmjs.com/package/math-intrinsics/v/1.1.0",
+      "version": "1.1.0"
+    },
+    {
+      "integrity": "sha512-yz3xRaG20c6/BOzvYoDaGtPmGscs7YivItZEEqe6GbwNfHuxu9YNmvnEkMzKldAGY4/80pRcQRZSEnhquk9XuQ==",
+      "license": "MIT",
+      "name": "media-typer",
+      "path": "node_modules/media-typer",
+      "url": "https://www.npmjs.com/package/media-typer/v/1.1.1",
+      "version": "1.1.1"
+    },
+    {
+      "integrity": "sha512-Snk314V5ayFLhp3fkUREub6WtjBfPdCPY1Ln8/8munuLuiYhsABgBVWsozAG+MWMbVEvcdcpbi9R7ww22l9Q3g==",
+      "license": "MIT",
+      "name": "merge-descriptors",
+      "path": "node_modules/merge-descriptors",
+      "url": "https://www.npmjs.com/package/merge-descriptors/v/2.0.0",
+      "version": "2.0.0"
+    },
+    {
+      "integrity": "sha512-aU5EJuIN2WDemCcAp2vFBfp/m4EAhWJnUNSSw0ixs7/kXbd6Pg64EmwJkNdFhB8aWt1sH2CTXrLxo/iAGV3oPQ==",
+      "license": "MIT",
+      "name": "mime-db",
+      "path": "node_modules/mime-db",
+      "url": "https://www.npmjs.com/package/mime-db/v/1.54.0",
+      "version": "1.54.0"
+    },
+    {
+      "integrity": "sha512-Lbgzdk0h4juoQ9fCKXW4by0UJqj+nOOrI9MJ1sSj4nI8aI2eo1qmvQEie4VD1glsS250n15LsWsYtCugiStS5A==",
+      "license": "MIT",
+      "name": "mime-types",
+      "path": "node_modules/mime-types",
+      "url": "https://www.npmjs.com/package/mime-types/v/3.0.2",
+      "version": "3.0.2"
+    },
+    {
+      "integrity": "sha512-UtJcAD4yEaGtjPezWuO9wC4nwUnVH/8/Im3yEHQP4b67cXlD/Qr9hdITCU1xDbSEXg2XKNaP8jsReV7vQd00/A==",
+      "license": "ISC",
+      "name": "minimalistic-assert",
+      "path": "node_modules/minimalistic-assert",
+      "url": "https://www.npmjs.com/package/minimalistic-assert/v/1.0.1",
+      "version": "1.0.1"
+    },
+    {
+      "integrity": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==",
+      "license": "MIT",
+      "name": "ms",
+      "path": "node_modules/ms",
+      "url": "https://www.npmjs.com/package/ms/v/2.1.3",
+      "version": "2.1.3"
+    },
+    {
+      "integrity": "sha512-P5mokDkSvCGBz6mZDD/2l+w9QoICRXdCyZ9ONGmTePr40oihJg3Kpn0YU3twKd6PJnwSlLBWNQeOT6yWEV2c4A==",
+      "license": "MIT",
+      "name": "nan",
+      "path": "node_modules/nan",
+      "url": "https://www.npmjs.com/package/nan/v/2.30.0",
+      "version": "2.30.0"
+    },
+    {
+      "integrity": "sha512-NMPBRMJgiQHjbd8phG3Vebdx4kZ1H121rbl5IkMqeOsahptB9BKo/d7oJ3zTXqTgagn2bWlNSXkh0QUGM31RYg==",
+      "license": "MIT",
+      "name": "negotiator",
+      "path": "node_modules/negotiator",
+      "url": "https://www.npmjs.com/package/negotiator/v/1.1.0",
+      "version": "1.1.0"
+    },
+    {
+      "integrity": "sha512-gyn4jpaxyYFm1epl3mwqc1sFShLjT9eq/63JW+Nvk286Lz6FC72pVv/SyhJHxo+sQiHEcjIHs4TtFKX/+Md07A==",
+      "license": "MIT",
+      "name": "oauth4webapi",
+      "path": "node_modules/oauth4webapi",
+      "url": "https://www.npmjs.com/package/oauth4webapi/v/3.8.9",
+      "version": "3.8.9"
+    },
+    {
+      "integrity": "sha512-IVgHNlp/jwQX271+Xzoq9LZNTWXxZK+cEOrGBOBxXNbn7fapnZ+Ts6TVMgNOuAezwG2wdtnMX97tTPK6VEnuOQ==",
+      "license": "MIT",
+      "name": "object-inspect",
+      "path": "node_modules/object-inspect",
+      "url": "https://www.npmjs.com/package/object-inspect/v/1.14.0",
+      "version": "1.14.0"
+    },
+    {
+      "integrity": "sha512-ATWUv387i+nLD49EiDoOft5scf32Vsdz3ktrQJG9bi7jRFmaXTssvyvj1EmeKVVgvesbqUtvQQvaS2TpTukAZQ==",
+      "license": "MIT",
+      "name": "on-finished",
+      "path": "node_modules/on-finished",
+      "url": "https://www.npmjs.com/package/on-finished/v/2.4.2",
+      "version": "2.4.2"
+    },
+    {
+      "integrity": "sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w==",
+      "license": "ISC",
+      "name": "once",
+      "path": "node_modules/once",
+      "url": "https://www.npmjs.com/package/once/v/1.4.0",
+      "version": "1.4.0"
+    },
+    {
+      "integrity": "sha512-wysSRjtNRRpu1S/HCVaQ7LRPSNc42lhS1szB1SihVTcA2kAarpzKyvAd+sjFX41ky7iDblGerORC8ASwpt3zqA==",
+      "license": "MIT",
+      "name": "openid-client",
+      "path": "node_modules/openid-client",
+      "url": "https://www.npmjs.com/package/openid-client/v/6.9.1",
+      "version": "6.9.1"
+    },
+    {
+      "integrity": "sha512-CiyeOxFT/JZyN5m0z9PfXw4SCBJ6Sygz1Dpl0wqjlhDEGGBP1GnsUVEL0p63hoG1fcj3fHynXi9NYO4nWOL+qQ==",
+      "license": "MIT",
+      "name": "parseurl",
+      "path": "node_modules/parseurl",
+      "url": "https://www.npmjs.com/package/parseurl/v/1.3.3",
+      "version": "1.3.3"
+    },
+    {
+      "integrity": "sha512-qRcuIdP69NPm4qbACK+aDogI5CBDMi1jKe0ry5rSQJz8JVLsC7jV8XpiJjGRLLol3N+R5ihGYcrPLTno6pAdBA==",
+      "license": "MIT",
+      "name": "path-to-regexp",
+      "path": "node_modules/path-to-regexp",
+      "url": "https://www.npmjs.com/package/path-to-regexp/v/8.4.2",
+      "version": "8.4.2"
+    },
+    {
+      "integrity": "sha512-aL96AHANtWjPLDOLqnhx+ngp9+UK7ETEU8VJrDCGvsSSi/mGLcWYsS6Herg7lmaBJe4uwrfqsa7gTEFaSizDoQ==",
+      "license": "MIT",
+      "name": "pg",
+      "path": "node_modules/pg",
+      "url": "https://www.npmjs.com/package/pg/v/8.23.1",
+      "version": "8.23.1"
+    },
+    {
+      "integrity": "sha512-6PQbsFWZcp9EmJEwy5cGQ2La+AMWpP46lgbb8X+U/XsHIUweYDNCpeuKck5RxL2MdVFi7krbbEi5nX4Zh7JhrQ==",
+      "license": "MIT",
+      "name": "pg-cloudflare",
+      "path": "node_modules/pg-cloudflare",
+      "url": "https://www.npmjs.com/package/pg-cloudflare/v/1.4.1",
+      "version": "1.4.1"
+    },
+    {
+      "integrity": "sha512-qR3kGNPBLpCNtz0evbKA0Y/MRFXwSSdT+pTJvYp/bXTcReZbvX1kzF0IyTc1QnxqF7AZbOeBhNL8R5mYQZV/MA==",
+      "license": "MIT",
+      "name": "pg-connection-string",
+      "path": "node_modules/pg-connection-string",
+      "url": "https://www.npmjs.com/package/pg-connection-string/v/2.14.1",
+      "version": "2.14.1"
+    },
+    {
+      "integrity": "sha512-WCtabS6t3c8SkpDBUlb1kjOs7l66xsGdKpIPZsg4wR+B3+u9UAum2odSsF9tnvxg80h4ZxLWMy4pRjOsFIqQpw==",
+      "license": "ISC",
+      "name": "pg-int8",
+      "path": "node_modules/pg-int8",
+      "url": "https://www.npmjs.com/package/pg-int8/v/1.0.1",
+      "version": "1.0.1"
+    },
+    {
+      "integrity": "sha512-gKtPkFdQPU3DksooVLi9LsjZxrsBUZIpa+7aVx+LV5pNh0KzP4Zleud2po+ConrxbuXGBJ6Hfer6hdgpIBpBaw==",
+      "license": "MIT",
+      "name": "pg-pool",
+      "path": "node_modules/pg-pool",
+      "url": "https://www.npmjs.com/package/pg-pool/v/3.14.0",
+      "version": "3.14.0"
+    },
+    {
+      "integrity": "sha512-p9VOFMiHB/ZbJATetbg+99PxssTVSQRnyuPSQ67mN1+1KBOjZaZ83ZQzltnxPhJwSsC3nwVjJ10DVJlerbFzLg==",
+      "license": "MIT",
+      "name": "pg-protocol",
+      "path": "node_modules/pg-protocol",
+      "url": "https://www.npmjs.com/package/pg-protocol/v/1.16.1",
+      "version": "1.16.1"
+    },
+    {
+      "integrity": "sha512-qTAAlrEsl8s4OiEQY69wDvcMIdQN6wdz5ojQiOy6YRMuynxenON0O5oCpJI6lshc6scgAY8qvJ2On/p+CXY0GA==",
+      "license": "MIT",
+      "name": "pg-types",
+      "path": "node_modules/pg-types",
+      "url": "https://www.npmjs.com/package/pg-types/v/2.2.0",
+      "version": "2.2.0"
+    },
+    {
+      "integrity": "sha512-FdW9r/jQZhSeohs1Z3sI1yxFQNFvMcnmfuj4WBMUTxOrAyLMaTcE1aAMBiTlbMNaXvBCQuVi0R7hd8udDSP7ug==",
+      "license": "MIT",
+      "name": "pgpass",
+      "path": "node_modules/pgpass",
+      "url": "https://www.npmjs.com/package/pgpass/v/1.0.5",
+      "version": "1.0.5"
+    },
+    {
+      "integrity": "sha512-VpZrUqU5A69eQyW2c5CA1jtLecCsN2U/bD6VilrFDWq5+5UIEVO7nazS3TEcHf1zuPYO/sqGvUvW62g86RXZuA==",
+      "license": "MIT",
+      "name": "postgres-array",
+      "path": "node_modules/postgres-array",
+      "url": "https://www.npmjs.com/package/postgres-array/v/2.0.0",
+      "version": "2.0.0"
+    },
+    {
+      "integrity": "sha512-5+5HqXnsZPE65IJZSMkZtURARZelel2oXUEO8rH83VS/hxH5vv1uHquPg5wZs8yMAfdv971IU+kcPUczi7NVBQ==",
+      "license": "MIT",
+      "name": "postgres-bytea",
+      "path": "node_modules/postgres-bytea",
+      "url": "https://www.npmjs.com/package/postgres-bytea/v/1.0.1",
+      "version": "1.0.1"
+    },
+    {
+      "integrity": "sha512-suDmjLVQg78nMK2UZ454hAG+OAW+HQPZ6n++TNDUX+L0+uUlLywnoxJKDou51Zm+zTCjrCl0Nq6J9C5hP9vK/Q==",
+      "license": "MIT",
+      "name": "postgres-date",
+      "path": "node_modules/postgres-date",
+      "url": "https://www.npmjs.com/package/postgres-date/v/1.0.7",
+      "version": "1.0.7"
+    },
+    {
+      "integrity": "sha512-9ZhXKM/rw350N1ovuWHbGxnGh/SNJ4cnxHiM0rxE4VN41wsg8P8zWn9hv/buK00RP4WvlOyr/RBDiptyxVbkZQ==",
+      "license": "MIT",
+      "name": "postgres-interval",
+      "path": "node_modules/postgres-interval",
+      "url": "https://www.npmjs.com/package/postgres-interval/v/1.2.0",
+      "version": "1.2.0"
+    },
+    {
+      "integrity": "sha512-5nnx0yGyVUcY6t9RnWcARWtwT9F1D8O9rt08htPvnd49W1IgZtmLkhu9WfMzQj1cFxjHIO6connUNVW5k7AVyQ==",
+      "license": "MIT",
+      "name": "proxy-addr",
+      "path": "node_modules/proxy-addr",
+      "url": "https://www.npmjs.com/package/proxy-addr/v/2.0.8",
+      "version": "2.0.8"
+    },
+    {
+      "integrity": "sha512-N8IBcM3UgCVzz2L2Lqv8DVntDnnC8/hiV4nEDUPkqq72TPUgYWjQc+bdZlBPZK9LzPAvOY//gAt0S0DApoOXWQ==",
+      "license": "MIT",
+      "name": "proxy-agent-negotiate",
+      "path": "node_modules/proxy-agent-negotiate",
+      "url": "https://www.npmjs.com/package/proxy-agent-negotiate/v/1.1.0",
+      "version": "1.1.0"
+    },
+    {
+      "integrity": "sha512-mZSiP6RnbHl4xL2Ap5HfkjLnmxfKcPWpWe/c+5XxCuetEenqmNFf1FH/ftXPCtFG5/TDobjsjz6sSNL0Sr8Z9g==",
+      "license": "MIT",
+      "name": "qrcode-generator",
+      "path": "node_modules/qrcode-generator",
+      "url": "https://www.npmjs.com/package/qrcode-generator/v/2.0.4",
+      "version": "2.0.4"
+    },
+    {
+      "integrity": "sha512-jd3COkaKVgGUW+ZHyEHCG9bH7RoaaiWuMgzsIBjUMVjLAaWGWpoUAVwljVvBHxRu/2qEHnadLGZrkutYUBPQJA==",
+      "license": "BSD-3-Clause",
+      "name": "qs",
+      "path": "node_modules/qs",
+      "url": "https://www.npmjs.com/package/qs/v/6.17.1",
+      "version": "6.17.1"
+    },
+    {
+      "integrity": "sha512-hek2mFQpPuI4E1BBKrSto+BU3e3x4xuarsbiwr3+lf7p44juvFMV0XFWQAP3xUyqXA4RrXLIoaSUGbSt056ZMw==",
+      "license": "MIT",
+      "name": "range-parser",
+      "path": "node_modules/range-parser",
+      "url": "https://www.npmjs.com/package/range-parser/v/1.3.0",
+      "version": "1.3.0"
+    },
+    {
+      "integrity": "sha512-K5zQjDllxWkf7Z5xJdV0/B0WTNqx6vxG70zJE4N0kBs4LovmEYWJzQGxC9bS9RAKu3bgM40lrd5zoLJ12MQ5BA==",
+      "license": "MIT",
+      "name": "raw-body",
+      "path": "node_modules/raw-body",
+      "url": "https://www.npmjs.com/package/raw-body/v/3.0.2",
+      "version": "3.0.2"
+    },
+    {
+      "integrity": "sha512-urBwgfrvVP/eAyXx4hluJivBKzuEbSQs9rKWCrCkbSxNv8mxPcUZKeuoF3Uy4mJl3Lwprp6yy5/39VWigZ4K6Q==",
+      "license": "Apache-2.0",
+      "name": "reflect-metadata",
+      "path": "node_modules/reflect-metadata",
+      "url": "https://www.npmjs.com/package/reflect-metadata/v/0.2.2",
+      "version": "0.2.2"
+    },
+    {
+      "integrity": "sha512-bpowRfGjEPe8t9R6fJIzhwmyCGAXwKvxBUsgJm+bJukwdcWmUXbMo7p22w7aYmQBPQTUMNqMV39YX0kMou3z8w==",
+      "license": "MIT",
+      "name": "router",
+      "path": "node_modules/router",
+      "url": "https://www.npmjs.com/package/router/v/2.3.0",
+      "version": "2.3.0"
+    },
+    {
+      "integrity": "sha512-rp3So07KcdmmKbGvgaNxQSJr7bGVSVk5S9Eq1F+ppbRo70+YeaDxkw5Dd8NPN+GD6bjnYm2VuPuCXmpuYvmCXQ==",
+      "license": "MIT",
+      "name": "safe-buffer",
+      "path": "node_modules/safe-buffer",
+      "url": "https://www.npmjs.com/package/safe-buffer/v/5.2.1",
+      "version": "5.2.1"
+    },
+    {
+      "integrity": "sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==",
+      "license": "MIT",
+      "name": "safer-buffer",
+      "path": "node_modules/safer-buffer",
+      "url": "https://www.npmjs.com/package/safer-buffer/v/2.1.2",
+      "version": "2.1.2"
+    },
+    {
+      "integrity": "sha512-xAg7SOnEhrm5zI3puOOKyy1OMcMlIJZYNJY7xLBwSze0UjhPLnWfj2GF2EpT0jmzaJKIWKHLsaSSajf35bcYnA==",
+      "license": "ISC",
+      "name": "saxes",
+      "path": "node_modules/saxes",
+      "url": "https://www.npmjs.com/package/saxes/v/6.0.0",
+      "version": "6.0.0"
+    },
+    {
+      "integrity": "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==",
+      "license": "ISC",
+      "name": "semver",
+      "path": "node_modules/semver",
+      "url": "https://www.npmjs.com/package/semver/v/7.8.6",
+      "version": "7.8.6"
+    },
+    {
+      "integrity": "sha512-1gnZf7DFcoIcajTjTwjwuDjzuz4PPcY2StKPlsGAQ1+YH20IRVrBaXSWmdjowTJ6u8Rc01PoYOGHXfP1mYcZNQ==",
+      "license": "MIT",
+      "name": "send",
+      "path": "node_modules/send",
+      "url": "https://www.npmjs.com/package/send/v/1.2.1",
+      "version": "1.2.1"
+    },
+    {
+      "integrity": "sha512-xRXBn0pPqQTVQiC8wyQrKs2MOlX24zQ0POGaj0kultvoOCstBQM5yvOhAVSUwOMjQtTvsPWoNCHfPGwaaQJhTw==",
+      "license": "MIT",
+      "name": "serve-static",
+      "path": "node_modules/serve-static",
+      "url": "https://www.npmjs.com/package/serve-static/v/2.2.1",
+      "version": "2.2.1"
+    },
+    {
+      "integrity": "sha512-E5LDX7Wrp85Kil5bhZv46j8jOeboKq5JMmYM3gVGdGH8xFpPWXUMsNrlODCrkoxMEeNi/XZIwuRvY4XNwYMJpw==",
+      "license": "ISC",
+      "name": "setprototypeof",
+      "path": "node_modules/setprototypeof",
+      "url": "https://www.npmjs.com/package/setprototypeof/v/1.2.0",
+      "version": "1.2.0"
+    },
+    {
+      "integrity": "sha512-Ywn4OnzGukp7CDMrp08RQ50YKmuwG47brZgIVPTvBaaAfQlRlygrRqSrxdCiL9M+LlzLBiJ68IR1QqvzHyjC7g==",
+      "license": "Apache-2.0",
+      "name": "sharp",
+      "path": "node_modules/sharp",
+      "url": "https://www.npmjs.com/package/sharp/v/0.35.5",
+      "version": "0.35.5"
+    },
+    {
+      "integrity": "sha512-6x6dK6zJdpTzF4sQeNYxwtvBzf6Eg4GtlesS94HOvTudUeyK2WXAaIfmDgsyslYrRBeFIlsi54AYsFGUuhmvrQ==",
+      "license": "MIT",
+      "name": "side-channel",
+      "path": "node_modules/side-channel",
+      "url": "https://www.npmjs.com/package/side-channel/v/1.1.1",
+      "version": "1.1.1"
+    },
+    {
+      "integrity": "sha512-mjn/0bi/oUURjc5Xl7IaWi/OJJJumuoJFQJfDDyO46+hBWsfaVM65TBHq2eoZBhzl9EchxOijpkbRC8SVBQU0w==",
+      "license": "MIT",
+      "name": "side-channel-list",
+      "path": "node_modules/side-channel-list",
+      "url": "https://www.npmjs.com/package/side-channel-list/v/1.0.1",
+      "version": "1.0.1"
+    },
+    {
+      "integrity": "sha512-VCjCNfgMsby3tTdo02nbjtM/ewra6jPHmpThenkTYh8pG9ucZ/1P8So4u4FGBek/BjpOVsDCMoLA/iuBKIFXRA==",
+      "license": "MIT",
+      "name": "side-channel-map",
+      "path": "node_modules/side-channel-map",
+      "url": "https://www.npmjs.com/package/side-channel-map/v/1.0.1",
+      "version": "1.0.1"
+    },
+    {
+      "integrity": "sha512-WPS/HvHQTYnHisLo9McqBHOJk2FkHO/tlpvldyrnem4aeQp4hai3gythswg6p01oSoTl58rcpiFAjF2br2Ak2A==",
+      "license": "MIT",
+      "name": "side-channel-weakmap",
+      "path": "node_modules/side-channel-weakmap",
+      "url": "https://www.npmjs.com/package/side-channel-weakmap/v/1.0.2",
+      "version": "1.0.2"
+    },
+    {
+      "integrity": "sha512-UcjcJOWknrNkF6PLX83qcHM6KHgVKNkV62Y8a5uYDVv9ydGQVwAHMKqHdJje1VTWpljG0WYpCDhrCdAOYH4TWg==",
+      "license": "ISC",
+      "name": "split2",
+      "path": "node_modules/split2",
+      "url": "https://www.npmjs.com/package/split2/v/4.2.0",
+      "version": "4.2.0"
+    },
+    {
+      "integrity": "sha512-wPldCk3asibAjQ/kziWQQt1Wh3PgDFpC0XpwclzKcdT1vql6KeYxf5LIt4nlFkUeR8WuphYMKqUA56X4rjbfgQ==",
+      "license": "MIT",
+      "name": "ssh2",
+      "path": "node_modules/ssh2",
+      "url": "https://www.npmjs.com/package/ssh2/v/1.17.0",
+      "version": "1.17.0"
+    },
+    {
+      "integrity": "sha512-DvEy55V3DB7uknRo+4iOGT5fP1slR8wQohVdknigZPMpMstaKJQWhwiYBACJE3Ul2pTnATihhBYnRhZQHGBiRw==",
+      "license": "MIT",
+      "name": "statuses",
+      "path": "node_modules/statuses",
+      "url": "https://www.npmjs.com/package/statuses/v/2.0.2",
+      "version": "2.0.2"
+    },
+    {
+      "integrity": "sha512-o5sSPKEkg/DIQNmH43V0/uerLrpzVedkUh8tGNvaeXpfpuwjKenlSox/2O/BTlZUtEe+JG7s5YhEz608PlAHRA==",
+      "license": "MIT",
+      "name": "toidentifier",
+      "path": "node_modules/toidentifier",
+      "url": "https://www.npmjs.com/package/toidentifier/v/1.0.1",
+      "version": "1.0.1"
+    },
+    {
+      "integrity": "sha512-axr3IdNuVIxnaK5XGEUFTu3YmAQ6lllgrvqfEoR16g/HGnYY/6We4oWENtAnzK6/LpJ2ur9PAb80RBt7/U4ugw==",
+      "license": "MIT",
+      "name": "tsyringe",
+      "path": "node_modules/tsyringe",
+      "url": "https://www.npmjs.com/package/tsyringe/v/4.10.0",
+      "version": "4.10.0"
+    },
+    {
+      "integrity": "sha512-Xni35NKzjgMrwevysHTCArtLDpPvye8zV/0E4EyYn43P7/7qvQwPh9BGkHewbMulVntbigmcT7rdX3BNo9wRJg==",
+      "license": "0BSD",
+      "name": "tslib",
+      "path": "node_modules/tsyringe/node_modules/tslib",
+      "url": "https://www.npmjs.com/package/tslib/v/1.14.1",
+      "version": "1.14.1"
+    },
+    {
+      "integrity": "sha512-KXXFFdAbFXY4geFIwoyNK+f5Z1b7swfXABfL7HXCmoIWMKU3dmS26672A4EeQtDzLKy7SXmfBu51JolvEKwtGA==",
+      "license": "Unlicense",
+      "name": "tweetnacl",
+      "path": "node_modules/tweetnacl",
+      "url": "https://www.npmjs.com/package/tweetnacl/v/0.14.5",
+      "version": "0.14.5"
+    },
+    {
+      "integrity": "sha512-faYHw0anBbc/kWF3zFTEnxSFOAGUX9GFbOBthvDdLsIlEoWOFOtS0zgCiQYwIskL9iGXZL3kAXD8OoZ4GmMATA==",
+      "license": "MIT",
+      "name": "type-is",
+      "path": "node_modules/type-is",
+      "url": "https://www.npmjs.com/package/type-is/v/2.1.0",
+      "version": "2.1.0"
+    },
+    {
+      "integrity": "sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==",
+      "license": "MIT",
+      "name": "undici",
+      "path": "node_modules/undici",
+      "url": "https://www.npmjs.com/package/undici/v/8.14.1",
+      "version": "8.14.1"
+    },
+    {
+      "integrity": "sha512-pjy2bYhSsufwWlKwPc+l3cN7+wuJlK6uz0YdJEOlQDbl6jo/YlPi4mb8agUkVC8BF7V8NuzeyPNqRksA3hztKQ==",
+      "license": "MIT",
+      "name": "unpipe",
+      "path": "node_modules/unpipe",
+      "url": "https://www.npmjs.com/package/unpipe/v/1.0.0",
+      "version": "1.0.0"
+    },
+    {
+      "integrity": "sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==",
+      "license": "MIT",
+      "name": "vary",
+      "path": "node_modules/vary",
+      "url": "https://www.npmjs.com/package/vary/v/1.1.2",
+      "version": "1.1.2"
+    },
+    {
+      "integrity": "sha512-iKzGK/q3k+kjoPK+fkbs8ymYvEqu5RJNAypEskW+UAYsC44upqb0f+T8QSYW4naowl9bzjlHRe8CI0NFCBzZeQ==",
+      "license": "MPL-2.0",
+      "name": "web-push",
+      "path": "node_modules/web-push",
+      "url": "https://www.npmjs.com/package/web-push/v/4.0.0",
+      "version": "4.0.0"
+    },
+    {
+      "integrity": "sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==",
+      "license": "ISC",
+      "name": "wrappy",
+      "path": "node_modules/wrappy",
+      "url": "https://www.npmjs.com/package/wrappy/v/1.0.2",
+      "version": "1.0.2"
+    },
+    {
+      "integrity": "sha512-ezVYJPCegmCKBHT601xMRCmEkPIfkpOPwDjbAtrqG2JTYl5BlJgC5EUDoHRCq81oSMoqA0Tr0S4pns1xtL+PSg==",
+      "license": "MIT",
+      "name": "ws",
+      "path": "node_modules/ws",
+      "url": "https://www.npmjs.com/package/ws/v/8.23.3",
+      "version": "8.23.3"
+    },
+    {
+      "integrity": "sha512-JZnDKK8B0RCDw84FNdDAIpZK+JuJw+s7Lz8nksI7SIuU3UXJJslUthsi+uWBUYOwPFwW7W7PRLRfUKpxjtjFCw==",
+      "license": "MIT",
+      "name": "xmlchars",
+      "path": "node_modules/xmlchars",
+      "url": "https://www.npmjs.com/package/xmlchars/v/2.2.0",
+      "version": "2.2.0"
+    },
+    {
+      "integrity": "sha512-LKYU1iAXJXUgAXn9URjiu+MWhyUXHsvfp7mcuYm9dSUKK0/CjtrUwFAxD82/mCWbtLsGjFIad0wIsod4zrTAEQ==",
+      "license": "MIT",
+      "name": "xtend",
+      "path": "node_modules/xtend",
+      "url": "https://www.npmjs.com/package/xtend/v/4.0.2",
+      "version": "4.0.2"
+    }
+  ],
+  "packages": [
+    {
+      "architecture": "all",
+      "package": "adduser",
+      "source": "adduser",
+      "sourceVersion": "3.134",
+      "version": "3.134"
+    },
+    {
+      "architecture": "all",
+      "package": "adwaita-icon-theme",
+      "source": "adwaita-icon-theme",
+      "sourceVersion": "43-1",
+      "version": "43-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "apache2-utils",
+      "source": "apache2",
+      "sourceVersion": "2.4.72-1~deb12u1",
+      "version": "2.4.72-1~deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "apt",
+      "source": "apt",
+      "sourceVersion": "2.6.2",
+      "version": "2.6.2"
+    },
+    {
+      "architecture": "all",
+      "package": "at-spi2-common",
+      "source": "at-spi2-core",
+      "sourceVersion": "2.46.0-5",
+      "version": "2.46.0-5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "base-files",
+      "source": "base-files",
+      "sourceVersion": "12.4+deb12u15",
+      "version": "12.4+deb12u15"
+    },
+    {
+      "architecture": "arm64",
+      "package": "base-passwd",
+      "source": "base-passwd",
+      "sourceVersion": "3.6.1",
+      "version": "3.6.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "bash",
+      "source": "bash",
+      "sourceVersion": "5.2.15-2",
+      "version": "5.2.15-2+b13"
+    },
+    {
+      "architecture": "arm64",
+      "package": "bsdutils",
+      "source": "util-linux",
+      "sourceVersion": "2.38.1-5+deb12u3",
+      "version": "1:2.38.1-5+deb12u3"
+    },
+    {
+      "architecture": "all",
+      "package": "ca-certificates",
+      "source": "ca-certificates",
+      "sourceVersion": "20250419~deb12u2",
+      "version": "20250419~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "chromium",
+      "source": "chromium",
+      "sourceVersion": "156.0.8078.159-1~deb12u1",
+      "version": "156.0.8078.159-1~deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "chromium-common",
+      "source": "chromium",
+      "sourceVersion": "156.0.8078.159-1~deb12u1",
+      "version": "156.0.8078.159-1~deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "coreutils",
+      "source": "coreutils",
+      "sourceVersion": "9.1-1",
+      "version": "9.1-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "dash",
+      "source": "dash",
+      "sourceVersion": "0.5.12-2",
+      "version": "0.5.12-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "dbus",
+      "source": "dbus",
+      "sourceVersion": "1.14.10-1~deb12u2",
+      "version": "1.14.10-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "dbus-bin",
+      "source": "dbus",
+      "sourceVersion": "1.14.10-1~deb12u2",
+      "version": "1.14.10-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "dbus-daemon",
+      "source": "dbus",
+      "sourceVersion": "1.14.10-1~deb12u2",
+      "version": "1.14.10-1~deb12u2"
+    },
+    {
+      "architecture": "all",
+      "package": "dbus-session-bus-common",
+      "source": "dbus",
+      "sourceVersion": "1.14.10-1~deb12u2",
+      "version": "1.14.10-1~deb12u2"
+    },
+    {
+      "architecture": "all",
+      "package": "dbus-system-bus-common",
+      "source": "dbus",
+      "sourceVersion": "1.14.10-1~deb12u2",
+      "version": "1.14.10-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "dbus-user-session",
+      "source": "dbus",
+      "sourceVersion": "1.14.10-1~deb12u2",
+      "version": "1.14.10-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "dconf-gsettings-backend",
+      "source": "dconf",
+      "sourceVersion": "0.40.0-4",
+      "version": "0.40.0-4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "dconf-service",
+      "source": "dconf",
+      "sourceVersion": "0.40.0-4",
+      "version": "0.40.0-4"
+    },
+    {
+      "architecture": "all",
+      "package": "debconf",
+      "source": "debconf",
+      "sourceVersion": "1.5.82",
+      "version": "1.5.82"
+    },
+    {
+      "architecture": "all",
+      "package": "debian-archive-keyring",
+      "source": "debian-archive-keyring",
+      "sourceVersion": "2023.3+deb12u2",
+      "version": "2023.3+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "debianutils",
+      "source": "debianutils",
+      "sourceVersion": "5.7-0.5~deb12u1",
+      "version": "5.7-0.5~deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "diffutils",
+      "source": "diffutils",
+      "sourceVersion": "1:3.8-4",
+      "version": "1:3.8-4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "dirmngr",
+      "source": "gnupg2",
+      "sourceVersion": "2.2.40-1.1+deb12u2",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "dmsetup",
+      "source": "lvm2",
+      "sourceVersion": "2.03.16-2",
+      "version": "2:1.02.185-2"
+    },
+    {
+      "architecture": "all",
+      "package": "docutils-common",
+      "source": "python-docutils",
+      "sourceVersion": "0.19+dfsg-6",
+      "version": "0.19+dfsg-6"
+    },
+    {
+      "architecture": "arm64",
+      "package": "dpkg",
+      "source": "dpkg",
+      "sourceVersion": "1.21.23",
+      "version": "1.21.23"
+    },
+    {
+      "architecture": "arm64",
+      "package": "e2fsprogs",
+      "source": "e2fsprogs",
+      "sourceVersion": "1.47.0-2",
+      "version": "1.47.0-2+b2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "ffmpeg",
+      "source": "ffmpeg",
+      "sourceVersion": "7:5.1.9-0+deb12u1",
+      "version": "7:5.1.9-0+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "findutils",
+      "source": "findutils",
+      "sourceVersion": "4.9.0-4",
+      "version": "4.9.0-4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "fontconfig",
+      "source": "fontconfig",
+      "sourceVersion": "2.14.1-4",
+      "version": "2.14.1-4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "fontconfig-config",
+      "source": "fontconfig",
+      "sourceVersion": "2.14.1-4",
+      "version": "2.14.1-4"
+    },
+    {
+      "architecture": "all",
+      "package": "fonts-dejavu-core",
+      "source": "fonts-dejavu",
+      "sourceVersion": "2.37-6",
+      "version": "2.37-6"
+    },
+    {
+      "architecture": "all",
+      "package": "fonts-noto-cjk",
+      "source": "fonts-noto-cjk",
+      "sourceVersion": "1:20220127+repack1-1",
+      "version": "1:20220127+repack1-1"
+    },
+    {
+      "architecture": "all",
+      "package": "fonts-urw-base35",
+      "source": "fonts-urw-base35",
+      "sourceVersion": "20200910-7",
+      "version": "20200910-7"
+    },
+    {
+      "architecture": "arm64",
+      "package": "gcc-12-base",
+      "source": "gcc-12",
+      "sourceVersion": "12.2.0-14+deb12u1",
+      "version": "12.2.0-14+deb12u1"
+    },
+    {
+      "architecture": "all",
+      "package": "gnupg",
+      "source": "gnupg2",
+      "sourceVersion": "2.2.40-1.1+deb12u2",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+      "architecture": "all",
+      "package": "gnupg-l10n",
+      "source": "gnupg2",
+      "sourceVersion": "2.2.40-1.1+deb12u2",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "gnupg-utils",
+      "source": "gnupg2",
+      "sourceVersion": "2.2.40-1.1+deb12u2",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "gpg",
+      "source": "gnupg2",
+      "sourceVersion": "2.2.40-1.1+deb12u2",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "gpg-agent",
+      "source": "gnupg2",
+      "sourceVersion": "2.2.40-1.1+deb12u2",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "gpg-wks-client",
+      "source": "gnupg2",
+      "sourceVersion": "2.2.40-1.1+deb12u2",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "gpg-wks-server",
+      "source": "gnupg2",
+      "sourceVersion": "2.2.40-1.1+deb12u2",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "gpgconf",
+      "source": "gnupg2",
+      "sourceVersion": "2.2.40-1.1+deb12u2",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "gpgsm",
+      "source": "gnupg2",
+      "sourceVersion": "2.2.40-1.1+deb12u2",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "gpgv",
+      "source": "gnupg2",
+      "sourceVersion": "2.2.40-1.1+deb12u2",
+      "version": "2.2.40-1.1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "grep",
+      "source": "grep",
+      "sourceVersion": "3.8-5",
+      "version": "3.8-5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "gtk-update-icon-cache",
+      "source": "gtk+3.0",
+      "sourceVersion": "3.24.38-2~deb12u3",
+      "version": "3.24.38-2~deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "gzip",
+      "source": "gzip",
+      "sourceVersion": "1.12-1",
+      "version": "1.12-1"
+    },
+    {
+      "architecture": "all",
+      "package": "hicolor-icon-theme",
+      "source": "hicolor-icon-theme",
+      "sourceVersion": "0.17-2",
+      "version": "0.17-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "hostname",
+      "source": "hostname",
+      "sourceVersion": "3.23+nmu1",
+      "version": "3.23+nmu1"
+    },
+    {
+      "architecture": "all",
+      "package": "ieee-data",
+      "source": "ieee-data",
+      "sourceVersion": "20220827.1",
+      "version": "20220827.1"
+    },
+    {
+      "architecture": "all",
+      "package": "init-system-helpers",
+      "source": "init-system-helpers",
+      "sourceVersion": "1.65.2+deb12u1",
+      "version": "1.65.2+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "iproute2",
+      "source": "iproute2",
+      "sourceVersion": "6.1.0-3",
+      "version": "6.1.0-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "less",
+      "source": "less",
+      "sourceVersion": "590-2.1~deb12u2",
+      "version": "590-2.1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libacl1",
+      "source": "acl",
+      "sourceVersion": "2.3.1-3",
+      "version": "2.3.1-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libaom3",
+      "source": "aom",
+      "sourceVersion": "3.6.0-1+deb12u3",
+      "version": "3.6.0-1+deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libapparmor1",
+      "source": "apparmor",
+      "sourceVersion": "3.0.8-3",
+      "version": "3.0.8-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libapr1",
+      "source": "apr",
+      "sourceVersion": "1.7.2-3+deb12u1",
+      "version": "1.7.2-3+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libaprutil1",
+      "source": "apr-util",
+      "sourceVersion": "1.6.3-1+deb12u1",
+      "version": "1.6.3-1+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libapt-pkg6.0",
+      "source": "apt",
+      "sourceVersion": "2.6.2",
+      "version": "2.6.2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libargon2-1",
+      "source": "argon2",
+      "sourceVersion": "0~20171227-0.3+deb12u1",
+      "version": "0~20171227-0.3+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libasound2",
+      "source": "alsa-lib",
+      "sourceVersion": "1.2.8-1",
+      "version": "1.2.8-1+b1"
+    },
+    {
+      "architecture": "all",
+      "package": "libasound2-data",
+      "source": "alsa-lib",
+      "sourceVersion": "1.2.8-1",
+      "version": "1.2.8-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libass9",
+      "source": "libass",
+      "sourceVersion": "1:0.17.1-1+deb12u1",
+      "version": "1:0.17.1-1+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libassuan0",
+      "source": "libassuan",
+      "sourceVersion": "2.5.5-5",
+      "version": "2.5.5-5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libasyncns0",
+      "source": "libasyncns",
+      "sourceVersion": "0.8-6",
+      "version": "0.8-6+b3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libatk-bridge2.0-0",
+      "source": "at-spi2-core",
+      "sourceVersion": "2.46.0-5",
+      "version": "2.46.0-5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libatk1.0-0",
+      "source": "at-spi2-core",
+      "sourceVersion": "2.46.0-5",
+      "version": "2.46.0-5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libatomic1",
+      "source": "gcc-12",
+      "sourceVersion": "12.2.0-14+deb12u1",
+      "version": "12.2.0-14+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libatspi2.0-0",
+      "source": "at-spi2-core",
+      "sourceVersion": "2.46.0-5",
+      "version": "2.46.0-5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libattr1",
+      "source": "attr",
+      "sourceVersion": "1:2.5.1-4",
+      "version": "1:2.5.1-4"
+    },
+    {
+      "architecture": "all",
+      "package": "libaudit-common",
+      "source": "audit",
+      "sourceVersion": "1:3.0.9-1",
+      "version": "1:3.0.9-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libaudit1",
+      "source": "audit",
+      "sourceVersion": "1:3.0.9-1",
+      "version": "1:3.0.9-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libavahi-client3",
+      "source": "avahi",
+      "sourceVersion": "0.8-10+deb12u1",
+      "version": "0.8-10+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libavahi-common-data",
+      "source": "avahi",
+      "sourceVersion": "0.8-10+deb12u1",
+      "version": "0.8-10+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libavahi-common3",
+      "source": "avahi",
+      "sourceVersion": "0.8-10+deb12u1",
+      "version": "0.8-10+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libavc1394-0",
+      "source": "libavc1394",
+      "sourceVersion": "0.5.4-5",
+      "version": "0.5.4-5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libavcodec59",
+      "source": "ffmpeg",
+      "sourceVersion": "7:5.1.9-0+deb12u1",
+      "version": "7:5.1.9-0+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libavdevice59",
+      "source": "ffmpeg",
+      "sourceVersion": "7:5.1.9-0+deb12u1",
+      "version": "7:5.1.9-0+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libavfilter8",
+      "source": "ffmpeg",
+      "sourceVersion": "7:5.1.9-0+deb12u1",
+      "version": "7:5.1.9-0+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libavformat59",
+      "source": "ffmpeg",
+      "sourceVersion": "7:5.1.9-0+deb12u1",
+      "version": "7:5.1.9-0+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libavutil57",
+      "source": "ffmpeg",
+      "sourceVersion": "7:5.1.9-0+deb12u1",
+      "version": "7:5.1.9-0+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libblas3",
+      "source": "lapack",
+      "sourceVersion": "3.11.0-2",
+      "version": "3.11.0-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libblkid1",
+      "source": "util-linux",
+      "sourceVersion": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libbluray2",
+      "source": "libbluray",
+      "sourceVersion": "1:1.3.4-1",
+      "version": "1:1.3.4-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libbpf1",
+      "source": "libbpf",
+      "sourceVersion": "1.1.2-0+deb12u1",
+      "version": "1:1.1.2-0+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libbrotli1",
+      "source": "brotli",
+      "sourceVersion": "1.0.9-2+deb12u1",
+      "version": "1.0.9-2+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libbs2b0",
+      "source": "libbs2b",
+      "sourceVersion": "3.1.0+dfsg-7",
+      "version": "3.1.0+dfsg-7"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libbsd0",
+      "source": "libbsd",
+      "sourceVersion": "0.11.7-2",
+      "version": "0.11.7-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libbz2-1.0",
+      "source": "bzip2",
+      "sourceVersion": "1.0.8-5",
+      "version": "1.0.8-5+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libc-ares2",
+      "source": "c-ares",
+      "sourceVersion": "1.18.1-3+deb12u1",
+      "version": "1.18.1-3+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libc-bin",
+      "source": "glibc",
+      "sourceVersion": "2.36-9+deb12u14",
+      "version": "2.36-9+deb12u14"
+    },
+    {
+      "architecture": "all",
+      "package": "libc-l10n",
+      "source": "glibc",
+      "sourceVersion": "2.36-9+deb12u14",
+      "version": "2.36-9+deb12u14"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libc6",
+      "source": "glibc",
+      "sourceVersion": "2.36-9+deb12u14",
+      "version": "2.36-9+deb12u14"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcaca0",
+      "source": "libcaca",
+      "sourceVersion": "0.99.beta20-3+deb12u1",
+      "version": "0.99.beta20-3+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcairo-gobject2",
+      "source": "cairo",
+      "sourceVersion": "1.16.0-7",
+      "version": "1.16.0-7"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcairo2",
+      "source": "cairo",
+      "sourceVersion": "1.16.0-7",
+      "version": "1.16.0-7"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcap-ng0",
+      "source": "libcap-ng",
+      "sourceVersion": "0.8.3-1",
+      "version": "0.8.3-1+b3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcap2",
+      "source": "libcap2",
+      "sourceVersion": "1:2.66-4+deb12u3",
+      "version": "1:2.66-4+deb12u3+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcap2-bin",
+      "source": "libcap2",
+      "sourceVersion": "1:2.66-4+deb12u3",
+      "version": "1:2.66-4+deb12u3+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcdio-cdda2",
+      "source": "libcdio-paranoia",
+      "sourceVersion": "10.2+2.0.1-1",
+      "version": "10.2+2.0.1-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcdio-paranoia2",
+      "source": "libcdio-paranoia",
+      "sourceVersion": "10.2+2.0.1-1",
+      "version": "10.2+2.0.1-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcdio19",
+      "source": "libcdio",
+      "sourceVersion": "2.1.0-4",
+      "version": "2.1.0-4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libchromaprint1",
+      "source": "chromaprint",
+      "sourceVersion": "1.5.1-2",
+      "version": "1.5.1-2+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcjson1",
+      "source": "cjson",
+      "sourceVersion": "1.7.15-1+deb12u4",
+      "version": "1.7.15-1+deb12u4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcodec2-1.0",
+      "source": "codec2",
+      "sourceVersion": "1.0.5-1",
+      "version": "1.0.5-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcolord2",
+      "source": "colord",
+      "sourceVersion": "1.4.6-2.2",
+      "version": "1.4.6-2.2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcom-err2",
+      "source": "e2fsprogs",
+      "sourceVersion": "1.47.0-2",
+      "version": "1.47.0-2+b2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcrypt1",
+      "source": "libxcrypt",
+      "sourceVersion": "1:4.4.33-2",
+      "version": "1:4.4.33-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcryptsetup12",
+      "source": "cryptsetup",
+      "sourceVersion": "2:2.6.1-4~deb12u2",
+      "version": "2:2.6.1-4~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libcups2",
+      "source": "cups",
+      "sourceVersion": "2.4.2-3+deb12u11",
+      "version": "2.4.2-3+deb12u11"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdatrie1",
+      "source": "libdatrie",
+      "sourceVersion": "0.2.13-2",
+      "version": "0.2.13-2+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdav1d6",
+      "source": "dav1d",
+      "sourceVersion": "1.0.0-2+deb12u1",
+      "version": "1.0.0-2+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdb5.3",
+      "source": "db5.3",
+      "sourceVersion": "5.3.28+dfsg2-1",
+      "version": "5.3.28+dfsg2-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdbus-1-3",
+      "source": "dbus",
+      "sourceVersion": "1.14.10-1~deb12u2",
+      "version": "1.14.10-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdc1394-25",
+      "source": "libdc1394",
+      "sourceVersion": "2.2.6-4",
+      "version": "2.2.6-4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdconf1",
+      "source": "dconf",
+      "sourceVersion": "0.40.0-4",
+      "version": "0.40.0-4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libde265-0",
+      "source": "libde265",
+      "sourceVersion": "1.0.11-1+deb12u4",
+      "version": "1.0.11-1+deb12u4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdebconfclient0",
+      "source": "cdebconf",
+      "sourceVersion": "0.270",
+      "version": "0.270"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdecor-0-0",
+      "source": "libdecor-0",
+      "sourceVersion": "0.1.1-2",
+      "version": "0.1.1-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdeflate0",
+      "source": "libdeflate",
+      "sourceVersion": "1.14-1",
+      "version": "1.14-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdevmapper1.02.1",
+      "source": "lvm2",
+      "sourceVersion": "2.03.16-2",
+      "version": "2:1.02.185-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdouble-conversion3",
+      "source": "double-conversion",
+      "sourceVersion": "3.2.1-1",
+      "version": "3.2.1-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdrm-amdgpu1",
+      "source": "libdrm",
+      "sourceVersion": "2.4.114-1",
+      "version": "2.4.114-1+b1"
+    },
+    {
+      "architecture": "all",
+      "package": "libdrm-common",
+      "source": "libdrm",
+      "sourceVersion": "2.4.114-1",
+      "version": "2.4.114-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdrm-nouveau2",
+      "source": "libdrm",
+      "sourceVersion": "2.4.114-1",
+      "version": "2.4.114-1+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdrm-radeon1",
+      "source": "libdrm",
+      "sourceVersion": "2.4.114-1",
+      "version": "2.4.114-1+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libdrm2",
+      "source": "libdrm",
+      "sourceVersion": "2.4.114-1",
+      "version": "2.4.114-1+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libedit2",
+      "source": "libedit",
+      "sourceVersion": "3.1-20221030-2",
+      "version": "3.1-20221030-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libelf1",
+      "source": "elfutils",
+      "sourceVersion": "0.188-2.1",
+      "version": "0.188-2.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libepoxy0",
+      "source": "libepoxy",
+      "sourceVersion": "1.5.10-1",
+      "version": "1.5.10-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libexpat1",
+      "source": "expat",
+      "sourceVersion": "2.5.0-1+deb12u6",
+      "version": "2.5.0-1+deb12u6"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libext2fs2",
+      "source": "e2fsprogs",
+      "sourceVersion": "1.47.0-2",
+      "version": "1.47.0-2+b2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libfdisk1",
+      "source": "util-linux",
+      "sourceVersion": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libffi8",
+      "source": "libffi",
+      "sourceVersion": "3.4.4-1",
+      "version": "3.4.4-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libflac12",
+      "source": "flac",
+      "sourceVersion": "1.4.2+ds-2",
+      "version": "1.4.2+ds-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libflite1",
+      "source": "flite",
+      "sourceVersion": "2.2-5",
+      "version": "2.2-5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libfontconfig1",
+      "source": "fontconfig",
+      "sourceVersion": "2.14.1-4",
+      "version": "2.14.1-4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libfontenc1",
+      "source": "libfontenc",
+      "sourceVersion": "1:1.1.4-1",
+      "version": "1:1.1.4-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libfreetype6",
+      "source": "freetype",
+      "sourceVersion": "2.12.1+dfsg-5+deb12u4",
+      "version": "2.12.1+dfsg-5+deb12u4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libfribidi0",
+      "source": "fribidi",
+      "sourceVersion": "1.0.8-2.1",
+      "version": "1.0.8-2.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgbm1",
+      "source": "mesa",
+      "sourceVersion": "22.3.6-1+deb12u2",
+      "version": "22.3.6-1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgcc-s1",
+      "source": "gcc-12",
+      "sourceVersion": "12.2.0-14+deb12u1",
+      "version": "12.2.0-14+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgcrypt20",
+      "source": "libgcrypt20",
+      "sourceVersion": "1.10.1-3+deb12u1",
+      "version": "1.10.1-3+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgdbm-compat4",
+      "source": "gdbm",
+      "sourceVersion": "1.23-3",
+      "version": "1.23-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgdbm6",
+      "source": "gdbm",
+      "sourceVersion": "1.23-3",
+      "version": "1.23-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgdk-pixbuf-2.0-0",
+      "source": "gdk-pixbuf",
+      "sourceVersion": "2.42.10+dfsg-1+deb12u4",
+      "version": "2.42.10+dfsg-1+deb12u4"
+    },
+    {
+      "architecture": "all",
+      "package": "libgdk-pixbuf2.0-common",
+      "source": "gdk-pixbuf",
+      "sourceVersion": "2.42.10+dfsg-1+deb12u4",
+      "version": "2.42.10+dfsg-1+deb12u4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgfortran5",
+      "source": "gcc-12",
+      "sourceVersion": "12.2.0-14+deb12u1",
+      "version": "12.2.0-14+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgif7",
+      "source": "giflib",
+      "sourceVersion": "5.2.1-2.5+deb12u1",
+      "version": "5.2.1-2.5+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgl1",
+      "source": "libglvnd",
+      "sourceVersion": "1.6.0-1",
+      "version": "1.6.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgl1-mesa-dri",
+      "source": "mesa",
+      "sourceVersion": "22.3.6-1+deb12u2",
+      "version": "22.3.6-1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libglapi-mesa",
+      "source": "mesa",
+      "sourceVersion": "22.3.6-1+deb12u2",
+      "version": "22.3.6-1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libglib2.0-0",
+      "source": "glib2.0",
+      "sourceVersion": "2.74.6-2+deb12u9",
+      "version": "2.74.6-2+deb12u9"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libglvnd0",
+      "source": "libglvnd",
+      "sourceVersion": "1.6.0-1",
+      "version": "1.6.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libglx-mesa0",
+      "source": "mesa",
+      "sourceVersion": "22.3.6-1+deb12u2",
+      "version": "22.3.6-1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libglx0",
+      "source": "libglvnd",
+      "sourceVersion": "1.6.0-1",
+      "version": "1.6.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgme0",
+      "source": "game-music-emu",
+      "sourceVersion": "0.6.3-6",
+      "version": "0.6.3-6"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgmp10",
+      "source": "gmp",
+      "sourceVersion": "2:6.2.1+dfsg1-1.1",
+      "version": "2:6.2.1+dfsg1-1.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgnutls30",
+      "source": "gnutls28",
+      "sourceVersion": "3.7.9-2+deb12u7",
+      "version": "3.7.9-2+deb12u7"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgomp1",
+      "source": "gcc-12",
+      "sourceVersion": "12.2.0-14+deb12u1",
+      "version": "12.2.0-14+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgpg-error0",
+      "source": "libgpg-error",
+      "sourceVersion": "1.46-1",
+      "version": "1.46-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgraphite2-3",
+      "source": "graphite2",
+      "sourceVersion": "1.3.14-1+deb12u1",
+      "version": "1.3.14-1+deb12u1"
+    },
+    {
+      "architecture": "all",
+      "package": "libgs-common",
+      "source": "ghostscript",
+      "sourceVersion": "10.0.0~dfsg-11+deb12u9",
+      "version": "10.0.0~dfsg-11+deb12u9"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgs10",
+      "source": "ghostscript",
+      "sourceVersion": "10.0.0~dfsg-11+deb12u9",
+      "version": "10.0.0~dfsg-11+deb12u9"
+    },
+    {
+      "architecture": "all",
+      "package": "libgs10-common",
+      "source": "ghostscript",
+      "sourceVersion": "10.0.0~dfsg-11+deb12u9",
+      "version": "10.0.0~dfsg-11+deb12u9"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgsm1",
+      "source": "libgsm",
+      "sourceVersion": "1.0.22-1",
+      "version": "1.0.22-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgssapi-krb5-2",
+      "source": "krb5",
+      "sourceVersion": "1.20.1-2+deb12u5",
+      "version": "1.20.1-2+deb12u5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libgtk-3-0",
+      "source": "gtk+3.0",
+      "sourceVersion": "3.24.38-2~deb12u3",
+      "version": "3.24.38-2~deb12u3"
+    },
+    {
+      "architecture": "all",
+      "package": "libgtk-3-common",
+      "source": "gtk+3.0",
+      "sourceVersion": "3.24.38-2~deb12u3",
+      "version": "3.24.38-2~deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libharfbuzz-subset0",
+      "source": "harfbuzz",
+      "sourceVersion": "6.0.0+dfsg-3",
+      "version": "6.0.0+dfsg-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libharfbuzz0b",
+      "source": "harfbuzz",
+      "sourceVersion": "6.0.0+dfsg-3",
+      "version": "6.0.0+dfsg-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libheif1",
+      "source": "libheif",
+      "sourceVersion": "1.15.1-1+deb12u3",
+      "version": "1.15.1-1+deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libhogweed6",
+      "source": "nettle",
+      "sourceVersion": "3.8.1-2",
+      "version": "3.8.1-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libhwy1",
+      "source": "highway",
+      "sourceVersion": "1.0.3-3+deb12u1",
+      "version": "1.0.3-3+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libice6",
+      "source": "libice",
+      "sourceVersion": "2:1.0.10-1",
+      "version": "2:1.0.10-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libicu72",
+      "source": "icu",
+      "sourceVersion": "72.1-3+deb12u1",
+      "version": "72.1-3+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libid3tag0",
+      "source": "libid3tag",
+      "sourceVersion": "0.15.1b-14",
+      "version": "0.15.1b-14"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libidn12",
+      "source": "libidn",
+      "sourceVersion": "1.41-1",
+      "version": "1.41-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libidn2-0",
+      "source": "libidn2",
+      "sourceVersion": "2.3.3-1",
+      "version": "2.3.3-1+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libiec61883-0",
+      "source": "libiec61883",
+      "sourceVersion": "1.2.0-6",
+      "version": "1.2.0-6+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libijs-0.35",
+      "source": "ijs",
+      "sourceVersion": "0.35-15",
+      "version": "0.35-15"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libimagequant0",
+      "source": "libimagequant",
+      "sourceVersion": "2.17.0-1",
+      "version": "2.17.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libimlib2",
+      "source": "imlib2",
+      "sourceVersion": "1.10.0-4+deb12u1",
+      "version": "1.10.0-4+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libip4tc2",
+      "source": "iptables",
+      "sourceVersion": "1.8.9-2",
+      "version": "1.8.9-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libjack-jackd2-0",
+      "source": "jackd2",
+      "sourceVersion": "1.9.21~dfsg-3",
+      "version": "1.9.21~dfsg-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libjbig0",
+      "source": "jbigkit",
+      "sourceVersion": "2.1-6.1",
+      "version": "2.1-6.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libjbig2dec0",
+      "source": "jbig2dec",
+      "sourceVersion": "0.19-3+deb12u1",
+      "version": "0.19-3+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libjpeg62-turbo",
+      "source": "libjpeg-turbo",
+      "sourceVersion": "1:2.1.5-2",
+      "version": "1:2.1.5-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libjson-c5",
+      "source": "json-c",
+      "sourceVersion": "0.16-2",
+      "version": "0.16-2"
+    },
+    {
+      "architecture": "all",
+      "package": "libjson-perl",
+      "source": "libjson-perl",
+      "sourceVersion": "4.10000-1",
+      "version": "4.10000-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libjxl0.7",
+      "source": "jpeg-xl",
+      "sourceVersion": "0.7.0-10+deb12u1",
+      "version": "0.7.0-10+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libk5crypto3",
+      "source": "krb5",
+      "sourceVersion": "1.20.1-2+deb12u5",
+      "version": "1.20.1-2+deb12u5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libkeyutils1",
+      "source": "keyutils",
+      "sourceVersion": "1.6.3-2",
+      "version": "1.6.3-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libkmod2",
+      "source": "kmod",
+      "sourceVersion": "30+20221128-1",
+      "version": "30+20221128-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libkrb5-3",
+      "source": "krb5",
+      "sourceVersion": "1.20.1-2+deb12u5",
+      "version": "1.20.1-2+deb12u5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libkrb5support0",
+      "source": "krb5",
+      "sourceVersion": "1.20.1-2+deb12u5",
+      "version": "1.20.1-2+deb12u5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libksba8",
+      "source": "libksba",
+      "sourceVersion": "1.6.3-2",
+      "version": "1.6.3-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "liblapack3",
+      "source": "lapack",
+      "sourceVersion": "3.11.0-2",
+      "version": "3.11.0-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "liblcms2-2",
+      "source": "lcms2",
+      "sourceVersion": "2.14-2+deb12u1",
+      "version": "2.14-2+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libldap-2.5-0",
+      "source": "openldap",
+      "sourceVersion": "2.5.13+dfsg-5",
+      "version": "2.5.13+dfsg-5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "liblerc4",
+      "source": "lerc",
+      "sourceVersion": "4.0.0+ds-2",
+      "version": "4.0.0+ds-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "liblilv-0-0",
+      "source": "lilv",
+      "sourceVersion": "0.24.14-1",
+      "version": "0.24.14-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libllvm15",
+      "source": "llvm-toolchain-15",
+      "sourceVersion": "1:15.0.6-4",
+      "version": "1:15.0.6-4+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libllvm19",
+      "source": "llvm-toolchain-19",
+      "sourceVersion": "1:19.1.7-3~deb12u1",
+      "version": "1:19.1.7-3~deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "liblz4-1",
+      "source": "lz4",
+      "sourceVersion": "1.9.4-1",
+      "version": "1.9.4-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "liblzma5",
+      "source": "xz-utils",
+      "sourceVersion": "5.4.1-1+deb12u2",
+      "version": "5.4.1-1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "liblzo2-2",
+      "source": "lzo2",
+      "sourceVersion": "2.10-2",
+      "version": "2.10-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libmbedcrypto7",
+      "source": "mbedtls",
+      "sourceVersion": "2.28.3-1",
+      "version": "2.28.3-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libmd0",
+      "source": "libmd",
+      "sourceVersion": "1.0.4-2",
+      "version": "1.0.4-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libminizip1",
+      "source": "minizip",
+      "sourceVersion": "1.1-8+deb12u1",
+      "version": "1.1-8+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libmnl0",
+      "source": "libmnl",
+      "sourceVersion": "1.0.4-3",
+      "version": "1.0.4-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libmount1",
+      "source": "util-linux",
+      "sourceVersion": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libmp3lame0",
+      "source": "lame",
+      "sourceVersion": "3.100-6",
+      "version": "3.100-6"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libmpg123-0",
+      "source": "mpg123",
+      "sourceVersion": "1.31.2-1+deb12u1",
+      "version": "1.31.2-1+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libmysofa1",
+      "source": "libmysofa",
+      "sourceVersion": "1.3.1~dfsg0-1",
+      "version": "1.3.1~dfsg0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libncursesw6",
+      "source": "ncurses",
+      "sourceVersion": "6.4-4",
+      "version": "6.4-4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libnettle8",
+      "source": "nettle",
+      "sourceVersion": "3.8.1-2",
+      "version": "3.8.1-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libnghttp2-14",
+      "source": "nghttp2",
+      "sourceVersion": "1.52.0-1+deb12u3",
+      "version": "1.52.0-1+deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libnode108",
+      "source": "nodejs",
+      "sourceVersion": "18.20.4+dfsg-1~deb12u3",
+      "version": "18.20.4+dfsg-1~deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libnorm1",
+      "source": "norm",
+      "sourceVersion": "1.5.9+dfsg-2",
+      "version": "1.5.9+dfsg-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libnpth0",
+      "source": "npth",
+      "sourceVersion": "1.6-3",
+      "version": "1.6-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libnsl2",
+      "source": "libnsl",
+      "sourceVersion": "1.3.0-2",
+      "version": "1.3.0-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libnspr4",
+      "source": "nspr",
+      "sourceVersion": "2:4.35-1",
+      "version": "2:4.35-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libnss-wrapper",
+      "source": "nss-wrapper",
+      "sourceVersion": "1.1.12-1",
+      "version": "1.1.12-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libnss3",
+      "source": "nss",
+      "sourceVersion": "2:3.87.1-1+deb12u4",
+      "version": "2:3.87.1-1+deb12u4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libnuma1",
+      "source": "numactl",
+      "sourceVersion": "2.0.16-1",
+      "version": "2.0.16-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libobrender32v5",
+      "source": "openbox",
+      "sourceVersion": "3.6.1-10",
+      "version": "3.6.1-10"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libobt2v5",
+      "source": "openbox",
+      "sourceVersion": "3.6.1-10",
+      "version": "3.6.1-10"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libogg0",
+      "source": "libogg",
+      "sourceVersion": "1.3.5-3",
+      "version": "1.3.5-3"
+    },
+    {
+      "architecture": "all",
+      "package": "libopenal-data",
+      "source": "openal-soft",
+      "sourceVersion": "1:1.19.1-2",
+      "version": "1:1.19.1-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libopenal1",
+      "source": "openal-soft",
+      "sourceVersion": "1:1.19.1-2",
+      "version": "1:1.19.1-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libopenh264-7",
+      "source": "openh264",
+      "sourceVersion": "2.3.1+dfsg-3+deb12u2",
+      "version": "2.3.1+dfsg-3+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libopenjp2-7",
+      "source": "openjpeg2",
+      "sourceVersion": "2.5.0-2+deb12u3",
+      "version": "2.5.0-2+deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libopenmpt0",
+      "source": "libopenmpt",
+      "sourceVersion": "0.6.9-1",
+      "version": "0.6.9-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libopus0",
+      "source": "opus",
+      "sourceVersion": "1.3.1-3",
+      "version": "1.3.1-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libp11-kit0",
+      "source": "p11-kit",
+      "sourceVersion": "0.24.1-2",
+      "version": "0.24.1-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpam-modules",
+      "source": "pam",
+      "sourceVersion": "1.5.2-6+deb12u2",
+      "version": "1.5.2-6+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpam-modules-bin",
+      "source": "pam",
+      "sourceVersion": "1.5.2-6+deb12u2",
+      "version": "1.5.2-6+deb12u2"
+    },
+    {
+      "architecture": "all",
+      "package": "libpam-runtime",
+      "source": "pam",
+      "sourceVersion": "1.5.2-6+deb12u2",
+      "version": "1.5.2-6+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpam-systemd",
+      "source": "systemd",
+      "sourceVersion": "252.39-1~deb12u2",
+      "version": "252.39-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpam0g",
+      "source": "pam",
+      "sourceVersion": "1.5.2-6+deb12u2",
+      "version": "1.5.2-6+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpango-1.0-0",
+      "source": "pango1.0",
+      "sourceVersion": "1.50.12+ds-1",
+      "version": "1.50.12+ds-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpangocairo-1.0-0",
+      "source": "pango1.0",
+      "sourceVersion": "1.50.12+ds-1",
+      "version": "1.50.12+ds-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpangoft2-1.0-0",
+      "source": "pango1.0",
+      "sourceVersion": "1.50.12+ds-1",
+      "version": "1.50.12+ds-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpangoxft-1.0-0",
+      "source": "pango1.0",
+      "sourceVersion": "1.50.12+ds-1",
+      "version": "1.50.12+ds-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpaper1",
+      "source": "libpaper",
+      "sourceVersion": "1.1.29",
+      "version": "1.1.29"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpcre2-8-0",
+      "source": "pcre2",
+      "sourceVersion": "10.42-1+deb12u2",
+      "version": "10.42-1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libperl5.36",
+      "source": "perl",
+      "sourceVersion": "5.36.0-7+deb12u4",
+      "version": "5.36.0-7+deb12u4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpgm-5.3-0",
+      "source": "libpgm",
+      "sourceVersion": "5.3.128~dfsg-2",
+      "version": "5.3.128~dfsg-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpixman-1-0",
+      "source": "pixman",
+      "sourceVersion": "0.42.2-1",
+      "version": "0.42.2-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libplacebo208",
+      "source": "libplacebo",
+      "sourceVersion": "4.208.0-3",
+      "version": "4.208.0-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpng16-16",
+      "source": "libpng1.6",
+      "sourceVersion": "1.6.39-2+deb12u6",
+      "version": "1.6.39-2+deb12u6"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpocketsphinx3",
+      "source": "pocketsphinx",
+      "sourceVersion": "0.8+5prealpha+1-15",
+      "version": "0.8+5prealpha+1-15"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpostproc56",
+      "source": "ffmpeg",
+      "sourceVersion": "7:5.1.9-0+deb12u1",
+      "version": "7:5.1.9-0+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpq5",
+      "source": "postgresql-19",
+      "sourceVersion": "19.0-2.pgdg12+1",
+      "version": "19.0-2.pgdg12+1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libproc2-0",
+      "source": "procps",
+      "sourceVersion": "2:4.0.2-3",
+      "version": "2:4.0.2-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpsl5",
+      "source": "libpsl",
+      "sourceVersion": "0.21.2-1",
+      "version": "0.21.2-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpulse0",
+      "source": "pulseaudio",
+      "sourceVersion": "16.1+dfsg1-2",
+      "version": "16.1+dfsg1-2+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpython3-stdlib",
+      "source": "python3-defaults",
+      "sourceVersion": "3.11.2-1",
+      "version": "3.11.2-1+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpython3.11-minimal",
+      "source": "python3.11",
+      "sourceVersion": "3.11.2-6+deb12u9",
+      "version": "3.11.2-6+deb12u9"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libpython3.11-stdlib",
+      "source": "python3.11",
+      "sourceVersion": "3.11.2-6+deb12u9",
+      "version": "3.11.2-6+deb12u9"
+    },
+    {
+      "architecture": "arm64",
+      "package": "librabbitmq4",
+      "source": "librabbitmq",
+      "sourceVersion": "0.11.0-1+deb12u3",
+      "version": "0.11.0-1+deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libraqm0",
+      "source": "raqm",
+      "sourceVersion": "0.7.0-4.1",
+      "version": "0.7.0-4.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "librav1e0",
+      "source": "rust-rav1e",
+      "sourceVersion": "0.5.1-6",
+      "version": "0.5.1-6"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libraw1394-11",
+      "source": "libraw1394",
+      "sourceVersion": "2.1.2-2",
+      "version": "2.1.2-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libreadline8",
+      "source": "readline",
+      "sourceVersion": "8.2-1.3",
+      "version": "8.2-1.3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "librist4",
+      "source": "librist",
+      "sourceVersion": "0.2.7+dfsg-1",
+      "version": "0.2.7+dfsg-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "librsvg2-2",
+      "source": "librsvg",
+      "sourceVersion": "2.54.7+dfsg-1~deb12u2",
+      "version": "2.54.7+dfsg-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "librubberband2",
+      "source": "rubberband",
+      "sourceVersion": "3.1.2+dfsg0-1",
+      "version": "3.1.2+dfsg0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsamplerate0",
+      "source": "libsamplerate",
+      "sourceVersion": "0.2.2-3",
+      "version": "0.2.2-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsasl2-2",
+      "source": "cyrus-sasl2",
+      "sourceVersion": "2.1.28+dfsg-10+deb12u1",
+      "version": "2.1.28+dfsg-10+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsasl2-modules-db",
+      "source": "cyrus-sasl2",
+      "sourceVersion": "2.1.28+dfsg-10+deb12u1",
+      "version": "2.1.28+dfsg-10+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsdl2-2.0-0",
+      "source": "libsdl2",
+      "sourceVersion": "2.26.5+dfsg-1",
+      "version": "2.26.5+dfsg-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libseccomp2",
+      "source": "libseccomp",
+      "sourceVersion": "2.5.4-1+deb12u1",
+      "version": "2.5.4-1+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libselinux1",
+      "source": "libselinux",
+      "sourceVersion": "3.4-1",
+      "version": "3.4-1+b6"
+    },
+    {
+      "architecture": "all",
+      "package": "libsemanage-common",
+      "source": "libsemanage",
+      "sourceVersion": "3.4-1",
+      "version": "3.4-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsemanage2",
+      "source": "libsemanage",
+      "sourceVersion": "3.4-1",
+      "version": "3.4-1+b5"
+    },
+    {
+      "architecture": "all",
+      "package": "libsensors-config",
+      "source": "lm-sensors",
+      "sourceVersion": "1:3.6.0-7.1",
+      "version": "1:3.6.0-7.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsensors5",
+      "source": "lm-sensors",
+      "sourceVersion": "1:3.6.0-7.1",
+      "version": "1:3.6.0-7.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsepol2",
+      "source": "libsepol",
+      "sourceVersion": "3.4-2.1",
+      "version": "3.4-2.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libserd-0-0",
+      "source": "serd",
+      "sourceVersion": "0.30.16-1",
+      "version": "0.30.16-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libshine3",
+      "source": "shine",
+      "sourceVersion": "3.1.1-2",
+      "version": "3.1.1-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libslang2",
+      "source": "slang2",
+      "sourceVersion": "2.3.3-3",
+      "version": "2.3.3-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsm6",
+      "source": "libsm",
+      "sourceVersion": "2:1.2.3-1",
+      "version": "2:1.2.3-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsmartcols1",
+      "source": "util-linux",
+      "sourceVersion": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsnappy1v5",
+      "source": "snappy",
+      "sourceVersion": "1.1.9-3",
+      "version": "1.1.9-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsndfile1",
+      "source": "libsndfile",
+      "sourceVersion": "1.2.0-1+deb12u1",
+      "version": "1.2.0-1+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsndio7.0",
+      "source": "sndio",
+      "sourceVersion": "1.9.0-0.3",
+      "version": "1.9.0-0.3+b2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsodium23",
+      "source": "libsodium",
+      "sourceVersion": "1.0.18-1+deb12u1",
+      "version": "1.0.18-1+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsord-0-0",
+      "source": "sord",
+      "sourceVersion": "0.16.14+git221008-1",
+      "version": "0.16.14+git221008-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsoxr0",
+      "source": "libsoxr",
+      "sourceVersion": "0.1.3-4",
+      "version": "0.1.3-4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libspectre1",
+      "source": "libspectre",
+      "sourceVersion": "0.2.12-1",
+      "version": "0.2.12-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libspeex1",
+      "source": "speex",
+      "sourceVersion": "1.2.1-2",
+      "version": "1.2.1-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsphinxbase3",
+      "source": "sphinxbase",
+      "sourceVersion": "0.8+5prealpha+1-16",
+      "version": "0.8+5prealpha+1-16"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsqlite3-0",
+      "source": "sqlite3",
+      "sourceVersion": "3.40.1-2+deb12u2",
+      "version": "3.40.1-2+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsratom-0-0",
+      "source": "sratom",
+      "sourceVersion": "0.6.14-1",
+      "version": "0.6.14-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsrt1.5-gnutls",
+      "source": "srt",
+      "sourceVersion": "1.5.1-1+deb12u2",
+      "version": "1.5.1-1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libss2",
+      "source": "e2fsprogs",
+      "sourceVersion": "1.47.0-2",
+      "version": "1.47.0-2+b2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libssh-gcrypt-4",
+      "source": "libssh",
+      "sourceVersion": "0.10.6-0+deb12u3",
+      "version": "0.10.6-0+deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libssl3",
+      "source": "openssl",
+      "sourceVersion": "3.0.22-1~deb12u2",
+      "version": "3.0.22-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libstartup-notification0",
+      "source": "startup-notification",
+      "sourceVersion": "0.12-6",
+      "version": "0.12-6+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libstdc++6",
+      "source": "gcc-12",
+      "sourceVersion": "12.2.0-14+deb12u1",
+      "version": "12.2.0-14+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsvtav1enc1",
+      "source": "svt-av1",
+      "sourceVersion": "1.4.1+dfsg-1",
+      "version": "1.4.1+dfsg-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libswresample4",
+      "source": "ffmpeg",
+      "sourceVersion": "7:5.1.9-0+deb12u1",
+      "version": "7:5.1.9-0+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libswscale6",
+      "source": "ffmpeg",
+      "sourceVersion": "7:5.1.9-0+deb12u1",
+      "version": "7:5.1.9-0+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsystemd-shared",
+      "source": "systemd",
+      "sourceVersion": "252.39-1~deb12u2",
+      "version": "252.39-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libsystemd0",
+      "source": "systemd",
+      "sourceVersion": "252.39-1~deb12u2",
+      "version": "252.39-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libtasn1-6",
+      "source": "libtasn1-6",
+      "sourceVersion": "4.19.0-2+deb12u1",
+      "version": "4.19.0-2+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libtcl8.6",
+      "source": "tcl8.6",
+      "sourceVersion": "8.6.13+dfsg-2",
+      "version": "8.6.13+dfsg-2"
+    },
+    {
+      "architecture": "all",
+      "package": "libthai-data",
+      "source": "libthai",
+      "sourceVersion": "0.1.29-1",
+      "version": "0.1.29-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libthai0",
+      "source": "libthai",
+      "sourceVersion": "0.1.29-1",
+      "version": "0.1.29-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libtheora0",
+      "source": "libtheora",
+      "sourceVersion": "1.1.1+dfsg.1-16.1+deb12u1",
+      "version": "1.1.1+dfsg.1-16.1+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libtiff6",
+      "source": "tiff",
+      "sourceVersion": "4.5.0-6+deb12u5",
+      "version": "4.5.0-6+deb12u5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libtinfo6",
+      "source": "ncurses",
+      "sourceVersion": "6.4-4",
+      "version": "6.4-4"
+    },
+    {
+      "architecture": "all",
+      "package": "libtirpc-common",
+      "source": "libtirpc",
+      "sourceVersion": "1.3.3+ds-1",
+      "version": "1.3.3+ds-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libtirpc3",
+      "source": "libtirpc",
+      "sourceVersion": "1.3.3+ds-1",
+      "version": "1.3.3+ds-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libtk8.6",
+      "source": "tk8.6",
+      "sourceVersion": "8.6.13-2",
+      "version": "8.6.13-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libtwolame0",
+      "source": "twolame",
+      "sourceVersion": "0.4.0-2",
+      "version": "0.4.0-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libudev1",
+      "source": "systemd",
+      "sourceVersion": "252.39-1~deb12u2",
+      "version": "252.39-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libudfread0",
+      "source": "libudfread",
+      "sourceVersion": "1.1.2-1",
+      "version": "1.1.2-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libunistring2",
+      "source": "libunistring",
+      "sourceVersion": "1.0-2",
+      "version": "1.0-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libunwind8",
+      "source": "libunwind",
+      "sourceVersion": "1.6.2-3",
+      "version": "1.6.2-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "liburing2",
+      "source": "liburing",
+      "sourceVersion": "2.3-3",
+      "version": "2.3-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libusb-1.0-0",
+      "source": "libusb-1.0",
+      "sourceVersion": "2:1.0.26-1",
+      "version": "2:1.0.26-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libuuid1",
+      "source": "util-linux",
+      "sourceVersion": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libuv1",
+      "source": "libuv1",
+      "sourceVersion": "1.44.2-1+deb12u1",
+      "version": "1.44.2-1+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libva-drm2",
+      "source": "libva",
+      "sourceVersion": "2.17.0-1",
+      "version": "2.17.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libva-x11-2",
+      "source": "libva",
+      "sourceVersion": "2.17.0-1",
+      "version": "2.17.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libva2",
+      "source": "libva",
+      "sourceVersion": "2.17.0-1",
+      "version": "2.17.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libvdpau1",
+      "source": "libvdpau",
+      "sourceVersion": "1.5-2",
+      "version": "1.5-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libvidstab1.1",
+      "source": "libvidstab",
+      "sourceVersion": "1.1.0-2",
+      "version": "1.1.0-2+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libvncclient1",
+      "source": "libvncserver",
+      "sourceVersion": "0.9.14+dfsg-1+deb12u2",
+      "version": "0.9.14+dfsg-1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libvncserver1",
+      "source": "libvncserver",
+      "sourceVersion": "0.9.14+dfsg-1+deb12u2",
+      "version": "0.9.14+dfsg-1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libvorbis0a",
+      "source": "libvorbis",
+      "sourceVersion": "1.3.7-1",
+      "version": "1.3.7-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libvorbisenc2",
+      "source": "libvorbis",
+      "sourceVersion": "1.3.7-1",
+      "version": "1.3.7-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libvorbisfile3",
+      "source": "libvorbis",
+      "sourceVersion": "1.3.7-1",
+      "version": "1.3.7-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libvpx7",
+      "source": "libvpx",
+      "sourceVersion": "1.12.0-1+deb12u5",
+      "version": "1.12.0-1+deb12u5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libvulkan1",
+      "source": "vulkan-loader",
+      "sourceVersion": "1.3.239.0-1",
+      "version": "1.3.239.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libwayland-client0",
+      "source": "wayland",
+      "sourceVersion": "1.21.0-1",
+      "version": "1.21.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libwayland-cursor0",
+      "source": "wayland",
+      "sourceVersion": "1.21.0-1",
+      "version": "1.21.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libwayland-egl1",
+      "source": "wayland",
+      "sourceVersion": "1.21.0-1",
+      "version": "1.21.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libwayland-server0",
+      "source": "wayland",
+      "sourceVersion": "1.21.0-1",
+      "version": "1.21.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libwebp7",
+      "source": "libwebp",
+      "sourceVersion": "1.2.4-0.2+deb12u1",
+      "version": "1.2.4-0.2+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libwebpdemux2",
+      "source": "libwebp",
+      "sourceVersion": "1.2.4-0.2+deb12u1",
+      "version": "1.2.4-0.2+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libwebpmux3",
+      "source": "libwebp",
+      "sourceVersion": "1.2.4-0.2+deb12u1",
+      "version": "1.2.4-0.2+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libx11-6",
+      "source": "libx11",
+      "sourceVersion": "2:1.8.4-2+deb12u2",
+      "version": "2:1.8.4-2+deb12u2"
+    },
+    {
+      "architecture": "all",
+      "package": "libx11-data",
+      "source": "libx11",
+      "sourceVersion": "2:1.8.4-2+deb12u2",
+      "version": "2:1.8.4-2+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libx11-xcb1",
+      "source": "libx11",
+      "sourceVersion": "2:1.8.4-2+deb12u2",
+      "version": "2:1.8.4-2+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libx264-164",
+      "source": "x264",
+      "sourceVersion": "2:0.164.3095+gitbaee400-3",
+      "version": "2:0.164.3095+gitbaee400-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libx265-199",
+      "source": "x265",
+      "sourceVersion": "3.5-2",
+      "version": "3.5-2+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxau6",
+      "source": "libxau",
+      "sourceVersion": "1:1.0.9-1",
+      "version": "1:1.0.9-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxaw7",
+      "source": "libxaw",
+      "sourceVersion": "2:1.0.14-1",
+      "version": "2:1.0.14-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcb-dri2-0",
+      "source": "libxcb",
+      "sourceVersion": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcb-dri3-0",
+      "source": "libxcb",
+      "sourceVersion": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcb-glx0",
+      "source": "libxcb",
+      "sourceVersion": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcb-present0",
+      "source": "libxcb",
+      "sourceVersion": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcb-randr0",
+      "source": "libxcb",
+      "sourceVersion": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcb-render0",
+      "source": "libxcb",
+      "sourceVersion": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcb-shape0",
+      "source": "libxcb",
+      "sourceVersion": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcb-shm0",
+      "source": "libxcb",
+      "sourceVersion": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcb-sync1",
+      "source": "libxcb",
+      "sourceVersion": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcb-util1",
+      "source": "xcb-util",
+      "sourceVersion": "0.4.0-1",
+      "version": "0.4.0-1+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcb-xfixes0",
+      "source": "libxcb",
+      "sourceVersion": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcb1",
+      "source": "libxcb",
+      "sourceVersion": "1.15-1",
+      "version": "1.15-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcomposite1",
+      "source": "libxcomposite",
+      "sourceVersion": "1:0.4.5-1",
+      "version": "1:0.4.5-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxcursor1",
+      "source": "libxcursor",
+      "sourceVersion": "1:1.2.1-1",
+      "version": "1:1.2.1-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxdamage1",
+      "source": "libxdamage",
+      "sourceVersion": "1:1.1.6-1",
+      "version": "1:1.1.6-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxdmcp6",
+      "source": "libxdmcp",
+      "sourceVersion": "1:1.1.2-3",
+      "version": "1:1.1.2-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxext6",
+      "source": "libxext",
+      "sourceVersion": "2:1.3.4-1",
+      "version": "2:1.3.4-1+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxfixes3",
+      "source": "libxfixes",
+      "sourceVersion": "1:6.0.0-2",
+      "version": "1:6.0.0-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxfont2",
+      "source": "libxfont",
+      "sourceVersion": "1:2.0.6-1+deb12u1",
+      "version": "1:2.0.6-1+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxft2",
+      "source": "xft",
+      "sourceVersion": "2.3.6-1",
+      "version": "2.3.6-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxi6",
+      "source": "libxi",
+      "sourceVersion": "2:1.8-1",
+      "version": "2:1.8-1+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxinerama1",
+      "source": "libxinerama",
+      "sourceVersion": "2:1.1.4-3",
+      "version": "2:1.1.4-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxkbcommon0",
+      "source": "libxkbcommon",
+      "sourceVersion": "1.5.0-1",
+      "version": "1.5.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxkbfile1",
+      "source": "libxkbfile",
+      "sourceVersion": "1:1.1.0-1",
+      "version": "1:1.1.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxml2",
+      "source": "libxml2",
+      "sourceVersion": "2.9.14+dfsg-1.3~deb12u6",
+      "version": "2.9.14+dfsg-1.3~deb12u6"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxmu6",
+      "source": "libxmu",
+      "sourceVersion": "2:1.1.3-3",
+      "version": "2:1.1.3-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxmuu1",
+      "source": "libxmu",
+      "sourceVersion": "2:1.1.3-3",
+      "version": "2:1.1.3-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxnvctrl0",
+      "source": "libxnvctrl",
+      "sourceVersion": "525.85.05-3~deb12u1",
+      "version": "525.85.05-3~deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxpm4",
+      "source": "libxpm",
+      "sourceVersion": "1:3.5.12-1.1+deb12u1",
+      "version": "1:3.5.12-1.1+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxrandr2",
+      "source": "libxrandr",
+      "sourceVersion": "2:1.5.2-2",
+      "version": "2:1.5.2-2+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxrender1",
+      "source": "libxrender",
+      "sourceVersion": "1:0.9.10-1.1",
+      "version": "1:0.9.10-1.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxshmfence1",
+      "source": "libxshmfence",
+      "sourceVersion": "1.3-1",
+      "version": "1.3-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxslt1.1",
+      "source": "libxslt",
+      "sourceVersion": "1.1.35-1+deb12u4",
+      "version": "1.1.35-1+deb12u4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxss1",
+      "source": "libxss",
+      "sourceVersion": "1:1.2.3-1",
+      "version": "1:1.2.3-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxt6",
+      "source": "libxt",
+      "sourceVersion": "1:1.2.1-1.1",
+      "version": "1:1.2.1-1.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxtables12",
+      "source": "iptables",
+      "sourceVersion": "1.8.9-2",
+      "version": "1.8.9-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxtst6",
+      "source": "libxtst",
+      "sourceVersion": "2:1.2.3-1.1",
+      "version": "2:1.2.3-1.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxv1",
+      "source": "libxv",
+      "sourceVersion": "2:1.0.11-1.1",
+      "version": "2:1.0.11-1.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxvidcore4",
+      "source": "xvidcore",
+      "sourceVersion": "2:1.3.7-1",
+      "version": "2:1.3.7-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxxf86dga1",
+      "source": "libxxf86dga",
+      "sourceVersion": "2:1.1.5-1",
+      "version": "2:1.1.5-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxxf86vm1",
+      "source": "libxxf86vm",
+      "sourceVersion": "1:1.1.4-1",
+      "version": "1:1.1.4-1+b2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libxxhash0",
+      "source": "xxhash",
+      "sourceVersion": "0.8.1-1",
+      "version": "0.8.1-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libyaml-0-2",
+      "source": "libyaml",
+      "sourceVersion": "0.2.5-1",
+      "version": "0.2.5-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libz3-4",
+      "source": "z3",
+      "sourceVersion": "4.8.12-3.1",
+      "version": "4.8.12-3.1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libzimg2",
+      "source": "zimg",
+      "sourceVersion": "3.0.4+ds1-1",
+      "version": "3.0.4+ds1-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libzmq5",
+      "source": "zeromq3",
+      "sourceVersion": "4.3.4-6",
+      "version": "4.3.4-6"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libzstd1",
+      "source": "libzstd",
+      "sourceVersion": "1.5.4+dfsg2-5",
+      "version": "1.5.4+dfsg2-5"
+    },
+    {
+      "architecture": "all",
+      "package": "libzvbi-common",
+      "source": "zvbi",
+      "sourceVersion": "0.2.41-1+deb12u1",
+      "version": "0.2.41-1+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "libzvbi0",
+      "source": "zvbi",
+      "sourceVersion": "0.2.41-1+deb12u1",
+      "version": "0.2.41-1+deb12u1"
+    },
+    {
+      "architecture": "all",
+      "package": "locales",
+      "source": "glibc",
+      "sourceVersion": "2.36-9+deb12u14",
+      "version": "2.36-9+deb12u14"
+    },
+    {
+      "architecture": "arm64",
+      "package": "login",
+      "source": "shadow",
+      "sourceVersion": "1:4.13+dfsg1-1+deb12u2",
+      "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "logsave",
+      "source": "e2fsprogs",
+      "sourceVersion": "1.47.0-2",
+      "version": "1.47.0-2+b2"
+    },
+    {
+      "architecture": "all",
+      "package": "mailcap",
+      "source": "mailcap",
+      "sourceVersion": "3.70+nmu1",
+      "version": "3.70+nmu1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "mawk",
+      "source": "mawk",
+      "sourceVersion": "1.3.4.20200120-3.1",
+      "version": "1.3.4.20200120-3.1"
+    },
+    {
+      "architecture": "all",
+      "package": "media-types",
+      "source": "media-types",
+      "sourceVersion": "10.0.0",
+      "version": "10.0.0"
+    },
+    {
+      "architecture": "all",
+      "package": "mime-support",
+      "source": "mime-support",
+      "sourceVersion": "3.66",
+      "version": "3.66"
+    },
+    {
+      "architecture": "arm64",
+      "package": "mount",
+      "source": "util-linux",
+      "sourceVersion": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "architecture": "all",
+      "package": "ncurses-base",
+      "source": "ncurses",
+      "sourceVersion": "6.4-4",
+      "version": "6.4-4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "ncurses-bin",
+      "source": "ncurses",
+      "sourceVersion": "6.4-4",
+      "version": "6.4-4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "net-tools",
+      "source": "net-tools",
+      "sourceVersion": "2.10-0.1+deb12u2",
+      "version": "2.10-0.1+deb12u2"
+    },
+    {
+      "architecture": "all",
+      "package": "netbase",
+      "source": "netbase",
+      "sourceVersion": "6.4",
+      "version": "6.4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "nginx",
+      "source": "nginx",
+      "sourceVersion": "1.22.1-9+deb12u12",
+      "version": "1.22.1-9+deb12u12"
+    },
+    {
+      "architecture": "all",
+      "package": "nginx-common",
+      "source": "nginx",
+      "sourceVersion": "1.22.1-9+deb12u12",
+      "version": "1.22.1-9+deb12u12"
+    },
+    {
+      "architecture": "all",
+      "package": "node-acorn",
+      "source": "acorn",
+      "sourceVersion": "8.8.1+ds+~cs25.17.7-2",
+      "version": "8.8.1+ds+~cs25.17.7-2"
+    },
+    {
+      "architecture": "all",
+      "package": "node-busboy",
+      "source": "node-busboy",
+      "sourceVersion": "1.6.0+~cs2.6.0-2",
+      "version": "1.6.0+~cs2.6.0-2"
+    },
+    {
+      "architecture": "all",
+      "package": "node-cjs-module-lexer",
+      "source": "node-cjs-module-lexer",
+      "sourceVersion": "1.2.2+dfsg-5",
+      "version": "1.2.2+dfsg-5"
+    },
+    {
+      "architecture": "all",
+      "package": "node-undici",
+      "source": "node-undici",
+      "sourceVersion": "5.15.0+dfsg1+~cs20.10.9.3-1+deb12u4",
+      "version": "5.15.0+dfsg1+~cs20.10.9.3-1+deb12u4"
+    },
+    {
+      "architecture": "all",
+      "package": "node-xtend",
+      "source": "node-xtend",
+      "sourceVersion": "4.0.2-3",
+      "version": "4.0.2-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "nodejs",
+      "source": "nodejs",
+      "sourceVersion": "18.20.4+dfsg-1~deb12u3",
+      "version": "18.20.4+dfsg-1~deb12u3"
+    },
+    {
+      "architecture": "all",
+      "package": "novnc",
+      "source": "novnc",
+      "sourceVersion": "1:1.3.0-1",
+      "version": "1:1.3.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "ocl-icd-libopencl1",
+      "source": "ocl-icd",
+      "sourceVersion": "2.3.1-1",
+      "version": "2.3.1-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "openbox",
+      "source": "openbox",
+      "sourceVersion": "3.6.1-10",
+      "version": "3.6.1-10"
+    },
+    {
+      "architecture": "arm64",
+      "package": "openssl",
+      "source": "openssl",
+      "sourceVersion": "3.0.22-1~deb12u2",
+      "version": "3.0.22-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "passwd",
+      "source": "shadow",
+      "sourceVersion": "1:4.13+dfsg1-1+deb12u2",
+      "version": "1:4.13+dfsg1-1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "perl",
+      "source": "perl",
+      "sourceVersion": "5.36.0-7+deb12u4",
+      "version": "5.36.0-7+deb12u4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "perl-base",
+      "source": "perl",
+      "sourceVersion": "5.36.0-7+deb12u4",
+      "version": "5.36.0-7+deb12u4"
+    },
+    {
+      "architecture": "all",
+      "package": "perl-modules-5.36",
+      "source": "perl",
+      "sourceVersion": "5.36.0-7+deb12u4",
+      "version": "5.36.0-7+deb12u4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "pinentry-curses",
+      "source": "pinentry",
+      "sourceVersion": "1.2.1-1",
+      "version": "1.2.1-1"
+    },
+    {
+      "architecture": "all",
+      "package": "poppler-data",
+      "source": "poppler-data",
+      "sourceVersion": "0.4.12-1",
+      "version": "0.4.12-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "postgresql-18",
+      "source": "postgresql-18",
+      "sourceVersion": "18.7-1.pgdg12+5",
+      "version": "18.7-1.pgdg12+5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "postgresql-18-jit",
+      "source": "postgresql-18",
+      "sourceVersion": "18.7-1.pgdg12+5",
+      "version": "18.7-1.pgdg12+5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "postgresql-client-18",
+      "source": "postgresql-18",
+      "sourceVersion": "18.7-1.pgdg12+5",
+      "version": "18.7-1.pgdg12+5"
+    },
+    {
+      "architecture": "all",
+      "package": "postgresql-client-common",
+      "source": "postgresql-common",
+      "sourceVersion": "297.pgdg12+1",
+      "version": "297.pgdg12+1"
+    },
+    {
+      "architecture": "all",
+      "package": "postgresql-common",
+      "source": "postgresql-common",
+      "sourceVersion": "297.pgdg12+1",
+      "version": "297.pgdg12+1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "procps",
+      "source": "procps",
+      "sourceVersion": "2:4.0.2-3",
+      "version": "2:4.0.2-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "python3",
+      "source": "python3-defaults",
+      "sourceVersion": "3.11.2-1",
+      "version": "3.11.2-1+b1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-certifi",
+      "source": "python-certifi",
+      "sourceVersion": "2022.9.24-1",
+      "version": "2022.9.24-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "python3-cffi-backend",
+      "source": "python-cffi",
+      "sourceVersion": "1.15.1-5",
+      "version": "1.15.1-5+b1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-chardet",
+      "source": "chardet",
+      "sourceVersion": "5.1.0+dfsg-2",
+      "version": "5.1.0+dfsg-2"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-charset-normalizer",
+      "source": "python-charset-normalizer",
+      "sourceVersion": "3.0.1-2",
+      "version": "3.0.1-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "python3-cryptography",
+      "source": "python-cryptography",
+      "sourceVersion": "38.0.4-3+deb12u1",
+      "version": "38.0.4-3+deb12u1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-dateutil",
+      "source": "python-dateutil",
+      "sourceVersion": "2.8.2-2",
+      "version": "2.8.2-2"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-debtcollector",
+      "source": "python-debtcollector",
+      "sourceVersion": "2.5.0-2",
+      "version": "2.5.0-2"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-deprecated",
+      "source": "python-deprecated",
+      "sourceVersion": "1.2.13-3",
+      "version": "1.2.13-3"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-distutils",
+      "source": "python3-stdlib-extensions",
+      "sourceVersion": "3.11.2-3",
+      "version": "3.11.2-3"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-docutils",
+      "source": "python-docutils",
+      "sourceVersion": "0.19+dfsg-6",
+      "version": "0.19+dfsg-6"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-idna",
+      "source": "python-idna",
+      "sourceVersion": "3.3-1+deb12u1",
+      "version": "3.3-1+deb12u1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-importlib-metadata",
+      "source": "python-importlib-metadata",
+      "sourceVersion": "4.12.0-1",
+      "version": "4.12.0-1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-iso8601",
+      "source": "python-iso8601",
+      "sourceVersion": "1.0.2-1",
+      "version": "1.0.2-1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-jwcrypto",
+      "source": "python-jwcrypto",
+      "sourceVersion": "1.1.0-1+deb12u1",
+      "version": "1.1.0-1+deb12u1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-lib2to3",
+      "source": "python3-stdlib-extensions",
+      "sourceVersion": "3.11.2-3",
+      "version": "3.11.2-3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "python3-minimal",
+      "source": "python3-defaults",
+      "sourceVersion": "3.11.2-1",
+      "version": "3.11.2-1+b1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-more-itertools",
+      "source": "more-itertools",
+      "sourceVersion": "8.10.0-2",
+      "version": "8.10.0-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "python3-msgpack",
+      "source": "python-msgpack",
+      "sourceVersion": "1.0.3-2",
+      "version": "1.0.3-2+b1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-netaddr",
+      "source": "python-netaddr",
+      "sourceVersion": "0.8.0-2",
+      "version": "0.8.0-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "python3-netifaces",
+      "source": "netifaces",
+      "sourceVersion": "0.11.0-2",
+      "version": "0.11.0-2+b1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-novnc",
+      "source": "novnc",
+      "sourceVersion": "1:1.3.0-1",
+      "version": "1:1.3.0-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "python3-numpy",
+      "source": "numpy",
+      "sourceVersion": "1:1.24.2-1+deb12u1",
+      "version": "1:1.24.2-1+deb12u1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-oslo.config",
+      "source": "python-oslo.config",
+      "sourceVersion": "1:9.0.0-3",
+      "version": "1:9.0.0-3"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-oslo.context",
+      "source": "python-oslo.context",
+      "sourceVersion": "5.0.0-2",
+      "version": "5.0.0-2"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-oslo.i18n",
+      "source": "python-oslo.i18n",
+      "sourceVersion": "5.1.0-3",
+      "version": "5.1.0-3"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-oslo.log",
+      "source": "python-oslo.log",
+      "sourceVersion": "5.0.1-1",
+      "version": "5.0.1-1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-oslo.serialization",
+      "source": "python-oslo.serialization",
+      "sourceVersion": "5.0.0-2",
+      "version": "5.0.0-2"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-oslo.utils",
+      "source": "python-oslo.utils",
+      "sourceVersion": "6.0.1-2",
+      "version": "6.0.1-2"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-packaging",
+      "source": "python-packaging",
+      "sourceVersion": "23.0-1",
+      "version": "23.0-1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-pbr",
+      "source": "python-pbr",
+      "sourceVersion": "5.10.0-2",
+      "version": "5.10.0-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "python3-pil",
+      "source": "pillow",
+      "sourceVersion": "9.4.0-1.1+deb12u1",
+      "version": "9.4.0-1.1+deb12u1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-pkg-resources",
+      "source": "setuptools",
+      "sourceVersion": "66.1.1-1+deb12u2",
+      "version": "66.1.1-1+deb12u2"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-pyinotify",
+      "source": "pyinotify",
+      "sourceVersion": "0.9.6-2",
+      "version": "0.9.6-2"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-pyparsing",
+      "source": "pyparsing",
+      "sourceVersion": "3.0.9-1",
+      "version": "3.0.9-1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-requests",
+      "source": "requests",
+      "sourceVersion": "2.28.1+dfsg-1",
+      "version": "2.28.1+dfsg-1"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-rfc3986",
+      "source": "python-rfc3986",
+      "sourceVersion": "1.5.0-2",
+      "version": "1.5.0-2"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-roman",
+      "source": "python-roman",
+      "sourceVersion": "3.3-3",
+      "version": "3.3-3"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-setuptools",
+      "source": "setuptools",
+      "sourceVersion": "66.1.1-1+deb12u2",
+      "version": "66.1.1-1+deb12u2"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-six",
+      "source": "six",
+      "sourceVersion": "1.16.0-4",
+      "version": "1.16.0-4"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-stevedore",
+      "source": "stevedore",
+      "sourceVersion": "4.0.2-2",
+      "version": "4.0.2-2"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-tz",
+      "source": "python-tz",
+      "sourceVersion": "2022.7.1-4",
+      "version": "2022.7.1-4"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-urllib3",
+      "source": "python-urllib3",
+      "sourceVersion": "1.26.12-1+deb12u4",
+      "version": "1.26.12-1+deb12u4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "python3-websockify",
+      "source": "websockify",
+      "sourceVersion": "0.10.0+dfsg1-4",
+      "version": "0.10.0+dfsg1-4+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "python3-wrapt",
+      "source": "python-wrapt",
+      "sourceVersion": "1.14.1-2",
+      "version": "1.14.1-2+b2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "python3-yaml",
+      "source": "pyyaml",
+      "sourceVersion": "6.0-3",
+      "version": "6.0-3+b2"
+    },
+    {
+      "architecture": "all",
+      "package": "python3-zipp",
+      "source": "python-zipp",
+      "sourceVersion": "1.0.0-6+deb12u1",
+      "version": "1.0.0-6+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "python3.11",
+      "source": "python3.11",
+      "sourceVersion": "3.11.2-6+deb12u9",
+      "version": "3.11.2-6+deb12u9"
+    },
+    {
+      "architecture": "arm64",
+      "package": "python3.11-minimal",
+      "source": "python3.11",
+      "sourceVersion": "3.11.2-6+deb12u9",
+      "version": "3.11.2-6+deb12u9"
+    },
+    {
+      "architecture": "all",
+      "package": "readline-common",
+      "source": "readline",
+      "sourceVersion": "8.2-1.3",
+      "version": "8.2-1.3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "sed",
+      "source": "sed",
+      "sourceVersion": "4.9-1+deb12u1",
+      "version": "4.9-1+deb12u1"
+    },
+    {
+      "architecture": "all",
+      "package": "sensible-utils",
+      "source": "sensible-utils",
+      "sourceVersion": "0.0.17+nmu1",
+      "version": "0.0.17+nmu1"
+    },
+    {
+      "architecture": "all",
+      "package": "sgml-base",
+      "source": "sgml-base",
+      "sourceVersion": "1.31",
+      "version": "1.31"
+    },
+    {
+      "architecture": "arm64",
+      "package": "shared-mime-info",
+      "source": "shared-mime-info",
+      "sourceVersion": "2.2-1",
+      "version": "2.2-1"
+    },
+    {
+      "architecture": "all",
+      "package": "ssl-cert",
+      "source": "ssl-cert",
+      "sourceVersion": "1.1.2",
+      "version": "1.1.2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "systemd",
+      "source": "systemd",
+      "sourceVersion": "252.39-1~deb12u2",
+      "version": "252.39-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "systemd-sysv",
+      "source": "systemd",
+      "sourceVersion": "252.39-1~deb12u2",
+      "version": "252.39-1~deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "sysvinit-utils",
+      "source": "sysvinit",
+      "sourceVersion": "3.06-4",
+      "version": "3.06-4"
+    },
+    {
+      "architecture": "arm64",
+      "package": "tar",
+      "source": "tar",
+      "sourceVersion": "1.34+dfsg-1.2+deb12u1",
+      "version": "1.34+dfsg-1.2+deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "tcl",
+      "source": "tcltk-defaults",
+      "sourceVersion": "8.6.13",
+      "version": "8.6.13"
+    },
+    {
+      "architecture": "arm64",
+      "package": "tcl8.6",
+      "source": "tcl8.6",
+      "sourceVersion": "8.6.13+dfsg-2",
+      "version": "8.6.13+dfsg-2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "tk",
+      "source": "tcltk-defaults",
+      "sourceVersion": "8.6.13",
+      "version": "8.6.13"
+    },
+    {
+      "architecture": "arm64",
+      "package": "tk8.6",
+      "source": "tk8.6",
+      "sourceVersion": "8.6.13-2",
+      "version": "8.6.13-2"
+    },
+    {
+      "architecture": "all",
+      "package": "tzdata",
+      "source": "tzdata",
+      "sourceVersion": "2026f-0+deb12u1",
+      "version": "2026f-0+deb12u1"
+    },
+    {
+      "architecture": "all",
+      "package": "ucf",
+      "source": "ucf",
+      "sourceVersion": "3.0043+nmu1+deb12u1",
+      "version": "3.0043+nmu1+deb12u1"
+    },
+    {
+      "architecture": "all",
+      "package": "usr-is-merged",
+      "source": "usrmerge",
+      "sourceVersion": "37~deb12u1",
+      "version": "37~deb12u1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "util-linux",
+      "source": "util-linux",
+      "sourceVersion": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "util-linux-extra",
+      "source": "util-linux",
+      "sourceVersion": "2.38.1-5+deb12u3",
+      "version": "2.38.1-5+deb12u3"
+    },
+    {
+      "architecture": "arm64",
+      "package": "websockify",
+      "source": "websockify",
+      "sourceVersion": "0.10.0+dfsg1-4",
+      "version": "0.10.0+dfsg1-4+b1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "wget",
+      "source": "wget",
+      "sourceVersion": "1.21.3-1+deb12u1",
+      "version": "1.21.3-1+deb12u1"
+    },
+    {
+      "architecture": "all",
+      "package": "x11-common",
+      "source": "xorg",
+      "sourceVersion": "1:7.7+23",
+      "version": "1:7.7+23"
+    },
+    {
+      "architecture": "arm64",
+      "package": "x11-utils",
+      "source": "x11-utils",
+      "sourceVersion": "7.7+5",
+      "version": "7.7+5"
+    },
+    {
+      "architecture": "arm64",
+      "package": "x11-xkb-utils",
+      "source": "x11-xkb-utils",
+      "sourceVersion": "7.7+7",
+      "version": "7.7+7"
+    },
+    {
+      "architecture": "arm64",
+      "package": "x11vnc",
+      "source": "x11vnc",
+      "sourceVersion": "0.9.16-9",
+      "version": "0.9.16-9"
+    },
+    {
+      "architecture": "arm64",
+      "package": "xauth",
+      "source": "xauth",
+      "sourceVersion": "1:1.1.2-1",
+      "version": "1:1.1.2-1"
+    },
+    {
+      "architecture": "all",
+      "package": "xdg-utils",
+      "source": "xdg-utils",
+      "sourceVersion": "1.1.3-4.1",
+      "version": "1.1.3-4.1"
+    },
+    {
+      "architecture": "all",
+      "package": "xfonts-encodings",
+      "source": "xfonts-encodings",
+      "sourceVersion": "1:1.0.4-2.2",
+      "version": "1:1.0.4-2.2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "xfonts-utils",
+      "source": "xfonts-utils",
+      "sourceVersion": "1:7.7+6",
+      "version": "1:7.7+6"
+    },
+    {
+      "architecture": "all",
+      "package": "xkb-data",
+      "source": "xkeyboard-config",
+      "sourceVersion": "2.35.1-1",
+      "version": "2.35.1-1"
+    },
+    {
+      "architecture": "all",
+      "package": "xml-core",
+      "source": "xml-core",
+      "sourceVersion": "0.18+nmu1",
+      "version": "0.18+nmu1"
+    },
+    {
+      "architecture": "all",
+      "package": "xserver-common",
+      "source": "xorg-server",
+      "sourceVersion": "2:21.1.7-3+deb12u13",
+      "version": "2:21.1.7-3+deb12u13"
+    },
+    {
+      "architecture": "arm64",
+      "package": "xvfb",
+      "source": "xorg-server",
+      "sourceVersion": "2:21.1.7-3+deb12u13",
+      "version": "2:21.1.7-3+deb12u13"
+    },
+    {
+      "architecture": "arm64",
+      "package": "xz-utils",
+      "source": "xz-utils",
+      "sourceVersion": "5.4.1-1+deb12u2",
+      "version": "5.4.1-1+deb12u2"
+    },
+    {
+      "architecture": "arm64",
+      "package": "zlib1g",
+      "source": "zlib",
+      "sourceVersion": "1:1.2.13.dfsg-1",
+      "version": "1:1.2.13.dfsg-1"
+    },
+    {
+      "architecture": "arm64",
+      "package": "zstd",
+      "source": "libzstd",
+      "sourceVersion": "1.5.4+dfsg2-5",
+      "version": "1.5.4+dfsg2-5"
+    }
+  ],
+  "sharpLibvips": {
+    "aom": "3.15.1",
+    "archive": "3.8.9",
+    "cairo": "1.18.6",
+    "cgif": "0.5.4",
+    "exif": "0.6.26",
+    "expat": "2.8.5",
+    "ffi": "3.8.0",
+    "fontconfig": "2.18.3",
+    "freetype": "2.14.3",
+    "fribidi": "1.0.17",
+    "glib": "2.90.0",
+    "harfbuzz": "14.5.0",
+    "heif": "1.23.5",
+    "highway": "1.4.0",
+    "imagequant": "2.4.1",
+    "lcms": "2.19.1",
+    "mozjpeg": "0826579",
+    "pango": "1.58.2",
+    "pixman": "0.46.4",
+    "png": "1.6.58",
+    "proxy-libintl": "0.5",
+    "rsvg": "2.63.2",
+    "tiff": "4.7.2",
+    "uhdr": "2.0.2",
+    "vips": "8.18.7",
+    "webp": "1.6.0",
+    "xml2": "2.15.4",
+    "zlib-ng": "2.3.3"
+  }
+}
