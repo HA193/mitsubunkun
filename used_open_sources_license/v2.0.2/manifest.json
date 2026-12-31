@@ -1,0 +1,540 @@
+{
+  "format": 1,
+  "tag": "v2.0.2",
+  "chunkSize": 50331648,
+  "files": [
+    {
+      "path": "addons/ADDON-SOURCES-SHA256SUMS.txt",
+      "size": 332,
+      "sha256": "e399fbae99a376ef8601b7e2cc04329574d9ce3daaa8654cf3bf4010002aa064",
+      "parts": [
+        "e399fbae99a376ef8601b7e2cc04329574d9ce3daaa8654cf3bf4010002aa064"
+      ]
+    },
+    {
+      "path": "addons/Mitsubunkun-Add-on-Android-usbdac-0.2.2-relink-source.zip",
+      "size": 16134615,
+      "sha256": "372b547d4a4825972fc67b436fc391539cb2e0d71e4588858588eb41c8df2e4b",
+      "parts": [
+        "372b547d4a4825972fc67b436fc391539cb2e0d71e4588858588eb41c8df2e4b"
+      ]
+    },
+    {
+      "path": "addons/Mitsubunkun-Add-on-Notices-2.0.2.zip",
+      "size": 10726173,
+      "sha256": "9d1ef49259becc8c7858772fa253a1208e0c1c7f600eb891cd8f6282e869ef7a",
+      "parts": [
+        "9d1ef49259becc8c7858772fa253a1208e0c1c7f600eb891cd8f6282e869ef7a"
+      ]
+    },
+    {
+      "path": "addons/Mitsubunkun-Add-on-Sources-2.0.2.ko.md",
+      "size": 5146,
+      "sha256": "0930685ddddefd255b3731c565091f2a8d7d6d2f3ccfb3cf43e309bb7133532b",
+      "parts": [
+        "0930685ddddefd255b3731c565091f2a8d7d6d2f3ccfb3cf43e309bb7133532b"
+      ]
+    },
+    {
+      "path": "docker/DOCKER-SOURCES-SHA256SUMS.txt",
+      "size": 3229,
+      "sha256": "a45ab2fa6d005e633ea4b208313b6ec92657a2b73fdd4fe342c34c59c3f0ab9c",
+      "parts": [
+        "a45ab2fa6d005e633ea4b208313b6ec92657a2b73fdd4fe342c34c59c3f0ab9c"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-Sources.ko.md",
+      "size": 1256,
+      "sha256": "0f14deb3f4c2aa6b81183aace49b4d743b4edfd113070f2e009e2faaac93265a",
+      "parts": [
+        "0f14deb3f4c2aa6b81183aace49b4d743b4edfd113070f2e009e2faaac93265a"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-amd64-Debian-01.zip",
+      "size": 1448917338,
+      "sha256": "45ad172d0a3068ea8ebcfd495c1afa21b2432c6c0dc102d6df1018f40d54273e",
+      "parts": [
+        "61ecd4461348ae4c63e52d1eb40f01b2ece749ecbbf8ab3ba26748922562859e",
+        "45a0cfd3ce089f35c23a4de440640f89d72dd79244d28177db685d63c7bb1458",
+        "226e493880b9580c8cc76bab9f75c6be9e2f4c7c34365ef6fdee70e88bb1061f",
+        "cab2e0f836e9ef4f6f2fd4ce07fa85776eecc4d0347a3e899391e9f198cd80b2",
+        "9c802769756b3bc433fa6261296ada59b2802ebb84095ed1d4caef3a4ac6ef20",
+        "7d4a2c373fc5532a49234aa7e5902f51ae5e7cd9e32d46f37bf7f7315ad27969",
+        "dee4ef6a9389a962aaceb6b93f4aa1c16e953f4fdf7bf20a7d8076dc0b16e488",
+        "814631db5fd4976f566174053e57a2e0a0b9a4accfb662453718c283c5ba99f6",
+        "91de4b295ea4bf442f69a084c2ff504abf2f45241358dc54b950f26f7fe62422",
+        "135e889882dca75ee06f679af79c5813f4f906171b968938399e4c483503463e",
+        "b69afe0bbf97b3453ce17f1b776e368770e6aa980ffebde398644538310856de",
+        "4ccb93dfb428dc9c877f46c96dcfcd421712fa6ebc690e7077234e12265c6c31",
+        "2f2eb17fcc779b22f16c0ea5d15afe5e062bbfb7b483dca0787ef1faae100548",
+        "44a238988f294fd3b6914d439bb71075c9bd36adebd3edd423b61c85e00b3481",
+        "aff14a9da852ea48798350f693f55b803fdec6087e233130f3a431c7b7a1bde4",
+        "6870377d909e62b90e4a563f115fe7709b01c6b62db18c60213ccb48d573fab3",
+        "58fc7b6859aadb91a759deecf89c442578d93f2f05816b03180699f52384c9a6",
+        "5777055dc546e54c429276f992a449c5ad438b4188070c81c2409f6f2762848c",
+        "4db1a957bf713eae117248cfbd179f0212c99e055ea694219606038c7b4f43a0",
+        "c146da50454e33128fba1be510ff53f377472285f39857c81f7bb1c799be075d",
+        "9f791c149cf8c8f0f5a917c131646c0307fc82d6aefc0c9da40d9acae7b02782",
+        "ff8fe667dceea9ebbff49682ef5ffc530ff5c303d10a32252e76a9c491531027",
+        "ae3953d3cbf876651c36582d5dbae510dd800114305c148012504de21d0c96cd",
+        "9bf0158c478bc2f1e0836bcdf5eb3f142d775e1b89020907582fbaf0afb3431d",
+        "4d3fb1c3821c92e051977e48f7db190f4e0a64afc3ffd0bc7a06d3c6fad3302a",
+        "7a8636c5ab97ce09171fd3e5a9c016453bf83cc3ef4c4472735838575fb93c40",
+        "98c95424c0b9920ad7339d1ece3b120003e3f69e45f25a07c51df45fc2520e3f",
+        "f02e57a135c45ad25679e40ab941cfa6f88b243626ece5901451d7bbd490c3b5",
+        "6f8c6e68295c822dc3b9715a5dbb0acbd59e6f4ec70570ed60f36a2cd563a5ed"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-amd64-Debian-02.zip",
+      "size": 1118728282,
+      "sha256": "24a3907a05dbaca6a4b01b540a16f0aae4be94bc2b0bdf4d565c29e93fe4dede",
+      "parts": [
+        "99bc3766a64f05846d2e185cf5cc2835438eb2c54b9b0fd027a77941bf9335c7",
+        "3fb408e0f2dc4ba7367c03e3397236368b15346ba95f71c80b557e71bacdccad",
+        "ed4972693f3e3b449905f91d9c447fdab164688db5bb78bcea958eaf6abdeda7",
+        "102788048c390b2b8388e881a39cc59cd50576e04ce955174cbc2d9f1a9fbd9e",
+        "feb089cd8ae4ff37c621364d3e3a3bc5c60ac8c7fc11b351d23f9d54249f2981",
+        "bbcb43eeb0f8f3cc7625d4c4b942218147645ae1fd91bc23b758cceeb26af5d2",
+        "070576df5b64b36a96440774776dd9389f7a430b040ede53cc64812266e123cd",
+        "2959368f45ec6a5d24c36e73243a94a1260c63bcbec44854ccf0c4796fdc6841",
+        "f950296bc6433e9d59454c7e177bc865740b9bdb02bb76419ae372e63cadb3b9",
+        "20ada7815f10ba85d5c3fe4fc70fe4967f582030304571ae61a60686841897db",
+        "b7236311f9236f48cd2f645063cb67c068b9ba66933f0d6e329a32a2728e2b70",
+        "8e8bd9d52807ca554efc31cac5341b0689e812d0474d138dbc6490978fbf5a69",
+        "986c32b110fdba7b9a93e89c15dd4e60241526a312f36210b1e72d8b8c466f84",
+        "a15ccdc5416e7fc64436b02981a9ad1589beff658245820f88f4973437937732",
+        "98f46bd07ce6dc2eda0ac6c6e485d61c2af13e7fd9fcc1f1efe421798710c016",
+        "0d973d8192250d5b7d40b5b275aa86f8decc18d7d26efc3f1245b1d16f177048",
+        "fca94f22906dfefc14e29eb2ac2561bddb0f3df9d734128d5e50a6f537715908",
+        "27b52f5c7efe061a2c31e445044f5cb58eb261ef04202e2afd9810b3f7dc9737",
+        "ec24dc7dc9280d563b9bcb04a53acb8c16a21023826810da5d730ce7399acf76",
+        "a6dd32ba23aef2e5dcbaaa38add19f132451c7a97ac606e896920056fd11e558",
+        "6493883448d0f40e7605d15da35df56b59fdd9cdb7e2038a2626b72a6b9bad2e",
+        "bcb4eb0f44a941386a41d169a102897970016c2b2e0e6963932cc5c8fa978d09",
+        "d136f336cd2235a584cf981ba9ac831ceb8d3b204a454abf9446d001321ab64e"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-amd64-Debian.json",
+      "size": 417964,
+      "sha256": "5601d228f087b1f07a2dae047cbeb0113c4fd7276f622c8600b41ab3af63f22b",
+      "parts": [
+        "5601d228f087b1f07a2dae047cbeb0113c4fd7276f622c8600b41ab3af63f22b"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-amd64-Extra-Sources.zip",
+      "size": 238616024,
+      "sha256": "5820e3157a581768eed0e7e2b80fe3c57a99a6a60d666c8ca44f2beb8f57ec7b",
+      "parts": [
+        "f90b907e2f605ed4d1cda23940c8461d375cf03988f78b47de022ea6501d2a0d",
+        "cadf75ba5838c62db0747565c49d7d0d3df6af0f9bb815bd50f8b103845f78bf",
+        "8ff19c6333e6a89603f876f2a010147e9da30188840c2533787dd29524f4c6a5",
+        "019c94e6b7388cde5bab38a3449e96c5238c410b886944c5dc7cb14544b7e908",
+        "be12684aa82b94aabab2ab5f9b968f886819e8b9c26af1ce44bdd331d26ff2de"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-amd64-Image.sbom.cdx.json",
+      "size": 676304,
+      "sha256": "6f3ff7ff6ce8fc5e78bdcff4af2265d3150d54cec9be436de39d548a6def9bd4",
+      "parts": [
+        "6f3ff7ff6ce8fc5e78bdcff4af2265d3150d54cec9be436de39d548a6def9bd4"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-amd64-Notices.zip",
+      "size": 2430715,
+      "sha256": "98f52270e7566dbcb45687720a80c4a1a35e20f8d885d95b4b56fccceab8ab47",
+      "parts": [
+        "98f52270e7566dbcb45687720a80c4a1a35e20f8d885d95b4b56fccceab8ab47"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-amd64-Packages.json",
+      "size": 142043,
+      "sha256": "6a4ec39622258b229bec9d929cac38dcaa1bc74d6a65c31aec95dd26c5588800",
+      "parts": [
+        "6a4ec39622258b229bec9d929cac38dcaa1bc74d6a65c31aec95dd26c5588800"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-arm64-Debian-01.zip",
+      "size": 1448917338,
+      "sha256": "45ad172d0a3068ea8ebcfd495c1afa21b2432c6c0dc102d6df1018f40d54273e",
+      "parts": [
+        "61ecd4461348ae4c63e52d1eb40f01b2ece749ecbbf8ab3ba26748922562859e",
+        "45a0cfd3ce089f35c23a4de440640f89d72dd79244d28177db685d63c7bb1458",
+        "226e493880b9580c8cc76bab9f75c6be9e2f4c7c34365ef6fdee70e88bb1061f",
+        "cab2e0f836e9ef4f6f2fd4ce07fa85776eecc4d0347a3e899391e9f198cd80b2",
+        "9c802769756b3bc433fa6261296ada59b2802ebb84095ed1d4caef3a4ac6ef20",
+        "7d4a2c373fc5532a49234aa7e5902f51ae5e7cd9e32d46f37bf7f7315ad27969",
+        "dee4ef6a9389a962aaceb6b93f4aa1c16e953f4fdf7bf20a7d8076dc0b16e488",
+        "814631db5fd4976f566174053e57a2e0a0b9a4accfb662453718c283c5ba99f6",
+        "91de4b295ea4bf442f69a084c2ff504abf2f45241358dc54b950f26f7fe62422",
+        "135e889882dca75ee06f679af79c5813f4f906171b968938399e4c483503463e",
+        "b69afe0bbf97b3453ce17f1b776e368770e6aa980ffebde398644538310856de",
+        "4ccb93dfb428dc9c877f46c96dcfcd421712fa6ebc690e7077234e12265c6c31",
+        "2f2eb17fcc779b22f16c0ea5d15afe5e062bbfb7b483dca0787ef1faae100548",
+        "44a238988f294fd3b6914d439bb71075c9bd36adebd3edd423b61c85e00b3481",
+        "aff14a9da852ea48798350f693f55b803fdec6087e233130f3a431c7b7a1bde4",
+        "6870377d909e62b90e4a563f115fe7709b01c6b62db18c60213ccb48d573fab3",
+        "58fc7b6859aadb91a759deecf89c442578d93f2f05816b03180699f52384c9a6",
+        "5777055dc546e54c429276f992a449c5ad438b4188070c81c2409f6f2762848c",
+        "4db1a957bf713eae117248cfbd179f0212c99e055ea694219606038c7b4f43a0",
+        "c146da50454e33128fba1be510ff53f377472285f39857c81f7bb1c799be075d",
+        "9f791c149cf8c8f0f5a917c131646c0307fc82d6aefc0c9da40d9acae7b02782",
+        "ff8fe667dceea9ebbff49682ef5ffc530ff5c303d10a32252e76a9c491531027",
+        "ae3953d3cbf876651c36582d5dbae510dd800114305c148012504de21d0c96cd",
+        "9bf0158c478bc2f1e0836bcdf5eb3f142d775e1b89020907582fbaf0afb3431d",
+        "4d3fb1c3821c92e051977e48f7db190f4e0a64afc3ffd0bc7a06d3c6fad3302a",
+        "7a8636c5ab97ce09171fd3e5a9c016453bf83cc3ef4c4472735838575fb93c40",
+        "98c95424c0b9920ad7339d1ece3b120003e3f69e45f25a07c51df45fc2520e3f",
+        "f02e57a135c45ad25679e40ab941cfa6f88b243626ece5901451d7bbd490c3b5",
+        "6f8c6e68295c822dc3b9715a5dbb0acbd59e6f4ec70570ed60f36a2cd563a5ed"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-arm64-Debian-02.zip",
+      "size": 1106533345,
+      "sha256": "74ddc47959e0cc55f25ae301e2a897c0a5493a373fddf6a47882d82582de3d43",
+      "parts": [
+        "99bc3766a64f05846d2e185cf5cc2835438eb2c54b9b0fd027a77941bf9335c7",
+        "e1806b07206266f230f1e753fa9e4dea509d81e15db46f75bfcc81ee3d6ab448",
+        "e0e37e9a5ec74e5e39a894b57df8ec4b955183511ba745ffc079091d96ceb9f1",
+        "538ef8d3558d24d7e2dfaba61691417bd6ffb5eb7e0e1a63cb792fd8e8abe64a",
+        "4738fcf9ac3b4493f2c7856278b45f5ebb3a13eda0e66f0f7e1f1be7aff8d518",
+        "0e3d709c0a65dcce1471be3daff499efbc9bcad20ee53129ec95518398f76d4d",
+        "229d51ce80d9a866d2fccc7730f245f3607d53ca32c21ba841e28469ba026ffe",
+        "044e145e3a117e7a57669d1805299471d6d19938b20ca8f928dd2662bedb9abd",
+        "e95199e763dbffa1ee3741e71527e3e64a3fb87be08573fa2c80024670080130",
+        "c3efb9b2979ef48799eaf9a4243aadc2f0e4805e0a78f4c63a7d61a83edf13f3",
+        "128e787760665aabeb8db2f06cf39a48a5b0f988afca39ffcfcfa5bf22dfe84d",
+        "d40c4712bbc3e3572d2e4b440cf5f35888a1c7452e28d128d20da18b52377d63",
+        "dd5fc34f2de571ebadfbc694e3839e296c32e114516ed6676d2c217e1ff614c8",
+        "b20509f3222c20672977ff25e449ee5a0488367c1a97803641dcaae628bd1db1",
+        "6dd86d4af41462521fb5204251bfc0dfb3a475b6e0c3b87af46375778d7e70b1",
+        "443cf2abf9c0b400e5c95985a860a1512b7555c248a26853769427693793c1c3",
+        "de64159912a119f92b34232779c35606ce07e38dfbae63a9399085a39699d742",
+        "d34f9174f2bb0e0a571fd69a86867e3a06bba5e05b9d2ffafbb79c14b5b54fcc",
+        "f6d8bee9c2b71bd05440c7228e6a4667ffad19393865cb24fb9fbe090c64a443",
+        "f8f5a55de3c7c2b5e590b8d885f0429d85cacefd97e975e62e7a78717b31498d",
+        "39c55dbfbbf73a122bb6cf0dfe1fc6f8a6f42d1ac3131b30d9e80cf2042c441d",
+        "29e348cbe71c0f11b663e6d6984b9643f67d0385fe9e8d1f27579446a4e43385"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-arm64-Debian.json",
+      "size": 415493,
+      "sha256": "c3f7809ca241c87a916b88077779d527cda203cbf3474d2eb8760cfa89253e9c",
+      "parts": [
+        "c3f7809ca241c87a916b88077779d527cda203cbf3474d2eb8760cfa89253e9c"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-arm64-Extra-Sources.zip",
+      "size": 238616024,
+      "sha256": "5820e3157a581768eed0e7e2b80fe3c57a99a6a60d666c8ca44f2beb8f57ec7b",
+      "parts": [
+        "f90b907e2f605ed4d1cda23940c8461d375cf03988f78b47de022ea6501d2a0d",
+        "cadf75ba5838c62db0747565c49d7d0d3df6af0f9bb815bd50f8b103845f78bf",
+        "8ff19c6333e6a89603f876f2a010147e9da30188840c2533787dd29524f4c6a5",
+        "019c94e6b7388cde5bab38a3449e96c5238c410b886944c5dc7cb14544b7e908",
+        "be12684aa82b94aabab2ab5f9b968f886819e8b9c26af1ce44bdd331d26ff2de"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-arm64-Image.sbom.cdx.json",
+      "size": 672194,
+      "sha256": "eefe99f7b58d3a34b19cb84dead9ac6714ac0d6cc714afa8fdda5e281188a70d",
+      "parts": [
+        "eefe99f7b58d3a34b19cb84dead9ac6714ac0d6cc714afa8fdda5e281188a70d"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-arm64-Notices.zip",
+      "size": 2411079,
+      "sha256": "b98683b8deb413f7e580a18bb681b3123afa333fa1ed15962b4d3998e972db93",
+      "parts": [
+        "b98683b8deb413f7e580a18bb681b3123afa333fa1ed15962b4d3998e972db93"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-all-in-one-arm64-Packages.json",
+      "size": 141367,
+      "sha256": "f8ba6160f6b8a123281205cad557ae738651b44866f19a1e62098cb524fa268a",
+      "parts": [
+        "f8ba6160f6b8a123281205cad557ae738651b44866f19a1e62098cb524fa268a"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-slim-amd64-Debian-01.zip",
+      "size": 993772157,
+      "sha256": "a4c8031127eee8d242a890007ffae01b1de9ccddd34f3168aa64935d0513770a",
+      "parts": [
+        "0f773f706e06ddfe1aa5e703580cdb05257d0c361575fb0f22086e67fbfc0566",
+        "b7b151ba2a4ee39126c8c6e77646a6306613c23d24aebf70f08389c5ae1ad312",
+        "648c810c4aa3830a0253b8db45c5d18c98ca7e4913bdb81aa5176253686536ea",
+        "f0d10bfb6e54197c8e86b7492b6513a849a5f0a0f15ec18c8f1d3429c05e7802",
+        "fab5bd4271d38b32f7e9c30892f9eda645445337cdd604f74bd1523fae5227ba",
+        "266c69693f896dc38991f7258b0188758b0c355083be85ad2ebb94a43d32548c",
+        "f2561b50a0c1118a85383379ee89fecdedbdee0b3f38fe558d35407b555ccb95",
+        "1f748e1a356c58fbabb1eb2be6ba92550aadc218a2f20773003a83012c72cb60",
+        "b481f14aed09a1dbe358929cecf90d7e85c17819c1fd47951f6d51eca1b54b44",
+        "8175ad916040d36dacdf165f09a8fe56049f24e54dd811f28d4109b907747a30",
+        "01efba7bc00d10db2f026456e7eb4d708dc3de92c8df81c0f487898bb7696fca",
+        "b94bdbfa01c635f641d60ac15a4cf94aec763a69bae15026062a9f9d61368b7f",
+        "149877c6f1d1934be0034d92c6426e1113c7b7bf501688fe6e7ce5f629d28e3b",
+        "4944a49ffdf1908fc6455b6418037cc6d4b6e79ab7c0672d88d5d16d4c7be7f6",
+        "4b157231f217982ad4ef34a9fd22476d5f4fb79882c985efd901b028e5271a78",
+        "ff422ee3dc729159393b9f84363f73ade9d8bd13f3583645035e19be76d30d21",
+        "6236968f432b644ee423a46f9295d392caccac3439f4622743120aa7fd77db70",
+        "8db90c0ab87f8953c16496fe59e361ab701628fb208bd1d8066109cd833c169c",
+        "5d7343d0cf429b512de7268bf80e0dc2e70ef1e138761f57c601ff73080c30a4",
+        "27f1d75a684b60744129a53c65399989032894d0bd9ef7bdb59cc7131beb5ccf"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-slim-amd64-Debian.json",
+      "size": 229700,
+      "sha256": "e830aa208bd241df3bea50c7ef34acde6b58ce9ed21b2cb114a8ed2d0291a6bb",
+      "parts": [
+        "e830aa208bd241df3bea50c7ef34acde6b58ce9ed21b2cb114a8ed2d0291a6bb"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-slim-amd64-Extra-Sources.zip",
+      "size": 237048357,
+      "sha256": "a5ab9c50ecd487270775b4d7c1f331e8534c5ec7eaebfdb215dfc7bd7bef86f0",
+      "parts": [
+        "b912f7d4d3df653ab5cbf5c39a314819a187388ff0aeca66a5ee30ec430f399d",
+        "93a23371dce9bb8bcbc2f3dcf7d01002658d63e178c754b537305c4e90158688",
+        "2b94e3be6e9004457035069f0a08287faeb17f0296407456628d9715fffaaf5a",
+        "b4a07ee144063eef8c0cd010678d6f154d51cbd0c9777b612509dd55da596206",
+        "db50139d5138caa9bec619981a7aac8ca1c2d53d3261510d13a11a1b3e6cefe5"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-slim-amd64-Image.sbom.cdx.json",
+      "size": 425500,
+      "sha256": "f88a237f13e8d31baede7aa5f7daa7e78950f60f09fb778588194684dff68441",
+      "parts": [
+        "f88a237f13e8d31baede7aa5f7daa7e78950f60f09fb778588194684dff68441"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-slim-amd64-Notices.zip",
+      "size": 1367090,
+      "sha256": "5e02445a4c76b321c4cb0e45ed05dc5d7796551d8c1b98fbfca514702ea92817",
+      "parts": [
+        "5e02445a4c76b321c4cb0e45ed05dc5d7796551d8c1b98fbfca514702ea92817"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-slim-amd64-Packages.json",
+      "size": 98847,
+      "sha256": "45c7abcf6d92d48bbd74ecb3cfdfd612319eb1aa0414464579740610ed6f7928",
+      "parts": [
+        "45c7abcf6d92d48bbd74ecb3cfdfd612319eb1aa0414464579740610ed6f7928"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-slim-arm64-Debian-01.zip",
+      "size": 972926667,
+      "sha256": "06bb6689f629fb24ecb3b1cc85e564bfb66549a89472ec0332b8b17d8825cb6d",
+      "parts": [
+        "0f773f706e06ddfe1aa5e703580cdb05257d0c361575fb0f22086e67fbfc0566",
+        "b7b151ba2a4ee39126c8c6e77646a6306613c23d24aebf70f08389c5ae1ad312",
+        "648c810c4aa3830a0253b8db45c5d18c98ca7e4913bdb81aa5176253686536ea",
+        "f0d10bfb6e54197c8e86b7492b6513a849a5f0a0f15ec18c8f1d3429c05e7802",
+        "fab5bd4271d38b32f7e9c30892f9eda645445337cdd604f74bd1523fae5227ba",
+        "266c69693f896dc38991f7258b0188758b0c355083be85ad2ebb94a43d32548c",
+        "f2561b50a0c1118a85383379ee89fecdedbdee0b3f38fe558d35407b555ccb95",
+        "1f748e1a356c58fbabb1eb2be6ba92550aadc218a2f20773003a83012c72cb60",
+        "4fc0d72db6cf507374992c20c07a795773f8c34fdc186b121176f7731c2f0531",
+        "a729a419eff24e828073f96806ff0bd018c9459cd434d29e33aebacd91e4b34e",
+        "8f26812ed5052c90291acbf5c699ad0477e6184ad2b35e26c0acb3b19d4b302e",
+        "cc507afc3aedb5ab6caeae75c7494bbccdc9d32d0cf3316802bb7979b914ece2",
+        "f8bbb1803d014964f1f1b68371fe645a17a911af987731dc9df7bee350797c4d",
+        "7b07ebd381ac463563ef08a69d81f881d81ccee5199f49201997fe2c5082fafa",
+        "767d0daeeef501a89b6c99609b540cceffaf83b51520745bd775142167089112",
+        "0864fc8c00a49cd09af666435fd5919996d578df2156426ca60c3a2f52a81dd9",
+        "72f20c7875e08028ebb512e5128680348b45dbe1348e2458eee048888683292b",
+        "a63f8591747dcf536af4e14a7f43c05927cdf691f01341c3439ca539facb10a1",
+        "b70c69d00640283b69ee57ecf5c03138a8d22e1f1dd80d7cc4827b623dce52a7",
+        "54a796bb5e01e25806b014d491ee46083c6a3a70ed55667c9c0629c38d8a62d7"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-slim-arm64-Debian.json",
+      "size": 224976,
+      "sha256": "8788fad68361c761e9fc84d0e107f1857e9ab41be333e97762d1f37a2b2ed514",
+      "parts": [
+        "8788fad68361c761e9fc84d0e107f1857e9ab41be333e97762d1f37a2b2ed514"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-slim-arm64-Extra-Sources.zip",
+      "size": 237048357,
+      "sha256": "a5ab9c50ecd487270775b4d7c1f331e8534c5ec7eaebfdb215dfc7bd7bef86f0",
+      "parts": [
+        "b912f7d4d3df653ab5cbf5c39a314819a187388ff0aeca66a5ee30ec430f399d",
+        "93a23371dce9bb8bcbc2f3dcf7d01002658d63e178c754b537305c4e90158688",
+        "2b94e3be6e9004457035069f0a08287faeb17f0296407456628d9715fffaaf5a",
+        "b4a07ee144063eef8c0cd010678d6f154d51cbd0c9777b612509dd55da596206",
+        "db50139d5138caa9bec619981a7aac8ca1c2d53d3261510d13a11a1b3e6cefe5"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-slim-arm64-Image.sbom.cdx.json",
+      "size": 419194,
+      "sha256": "df0c17d9c96ae9034220d98269637e5850ded7351a1a48c0246cddcb3f4e86ff",
+      "parts": [
+        "df0c17d9c96ae9034220d98269637e5850ded7351a1a48c0246cddcb3f4e86ff"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-slim-arm64-Notices.zip",
+      "size": 1343840,
+      "sha256": "f1916f809adfcfb47f8e955e5a9103d80fcfb38e230019bcdcf4cd1db33c68a2",
+      "parts": [
+        "f1916f809adfcfb47f8e955e5a9103d80fcfb38e230019bcdcf4cd1db33c68a2"
+      ]
+    },
+    {
+      "path": "docker/Mitsubunkun-Docker-2.0.2-slim-arm64-Packages.json",
+      "size": 97793,
+      "sha256": "590e954fa7ccf19e32dd6eb03aaaff7e7a0d8b006847124f66a3327ee5677ed8",
+      "parts": [
+        "590e954fa7ccf19e32dd6eb03aaaff7e7a0d8b006847124f66a3327ee5677ed8"
+      ]
+    },
+    {
+      "path": "docker/docker-release.json",
+      "size": 17444,
+      "sha256": "381698566521c0239b9c6ebcdc19f12c109eab45b1313d14e51a45d46707aa0c",
+      "parts": [
+        "381698566521c0239b9c6ebcdc19f12c109eab45b1313d14e51a45d46707aa0c"
+      ]
+    },
+    {
+      "path": "extensions/Mitsubunkun-DeepFilterNet-Streaming-Corresponding-Source-0.5.6.zip",
+      "size": 79247,
+      "sha256": "badebde834f8619b949a2c0bccb2ec34c912bca842dbf8c25147fb25b5e8d8ed",
+      "parts": [
+        "badebde834f8619b949a2c0bccb2ec34c912bca842dbf8c25147fb25b5e8d8ed"
+      ]
+    },
+    {
+      "path": "extensions/Mitsubunkun-Neural-Noise-Corresponding-Source-0.2-0.5.6.zip",
+      "size": 106110086,
+      "sha256": "9e59ee792fbcbef7de0a22420f7a790457842729ee56df0bf2eea598c1f5fe4d",
+      "parts": [
+        "c66991adb35413506b7401a00c436f13bef524b533e7bf4fcf971d0adb29a7cc",
+        "486e2ee62560955815cb20259f23d212bb2271e3d199b570195c04f1e657d0ec",
+        "36405a41d9986de832fb50e69033a7e2217eb74d7c8cd46513465baab7933c5e"
+      ]
+    },
+    {
+      "path": "extensions/Mitsubunkun-Neural-Noise-Windows-arm64-Build-0.2-0.5.6.zip",
+      "size": 510220,
+      "sha256": "29cdbc689d6c0f97658804df363184a979935246eb8359f3101d0b39efcbd3d5",
+      "parts": [
+        "29cdbc689d6c0f97658804df363184a979935246eb8359f3101d0b39efcbd3d5"
+      ]
+    },
+    {
+      "path": "extensions/Mitsubunkun-Player-Tools-and-Notices-1.0.3.zip",
+      "size": 24610,
+      "sha256": "82cb9fca861f4b3e8f05525f502495542e14b3ea0a32259c74b4f5620e94ab37",
+      "parts": [
+        "82cb9fca861f4b3e8f05525f502495542e14b3ea0a32259c74b4f5620e94ab37"
+      ]
+    },
+    {
+      "path": "extensions/Mitsubunkun-Resampler-Corresponding-Source-1.2.0.zip",
+      "size": 18859085,
+      "sha256": "69b6a832922f271bf4b731ade0dac353c2b35775c4bbe691a43df52858ddd4b1",
+      "parts": [
+        "69b6a832922f271bf4b731ade0dac353c2b35775c4bbe691a43df52858ddd4b1"
+      ]
+    },
+    {
+      "path": "extensions/Neokikoeru-Codec-Corresponding-Source-1.6.9.zip",
+      "size": 43396756,
+      "sha256": "b528af3f4600bf97bccd56c91a5c8431f4aed2dce107aecb760ba99ec610cf7e",
+      "parts": [
+        "b528af3f4600bf97bccd56c91a5c8431f4aed2dce107aecb760ba99ec610cf7e"
+      ]
+    },
+    {
+      "path": "server/Mitsubunkun-Server-Source-Materials-2.0.2.zip",
+      "size": 188603842,
+      "sha256": "51fd8248c964e86d0ce236b223c5b39d9bab95e3bcbe0acae0305d1366655873",
+      "parts": [
+        "bfdafbd2aeea8df8a19f8dd82889be219521f44a66eeaf13b93a25610cd6c4dc",
+        "a9ee7966fcfff1dfab5cefcb5164e55f756a9782ffa51bc6c9c350bae2e4d272",
+        "96278d1e9d07c1f9a7c3eaaf5a76f6a6b99bac6dbdad3c3f8a91b07ac2cf54e9",
+        "c5b95fc536d3603a9bbf23b62cfbc5ce279aedea2f3b398bcfb7a78cf10382d1"
+      ]
+    },
+    {
+      "path": "server/Mitsubunkun-Server-Source-Materials-2.0.2.zip.sha256",
+      "size": 112,
+      "sha256": "eb163aa649344859f328fb668e63675de0ab71f1f21a81a9ac77928975d271aa",
+      "parts": [
+        "eb163aa649344859f328fb668e63675de0ab71f1f21a81a9ac77928975d271aa"
+      ]
+    },
+    {
+      "path": "server/Mitsubunkun-Server-Source-Materials-win-arm64-2.0.2.zip",
+      "size": 290108478,
+      "sha256": "ed763411806dc39cbe7c428911d5ef7a97ce3bded35e54200b35c4476718c89f",
+      "parts": [
+        "de377b2dda7cc91ae43e8bfd377a9eb8fcba1200bd21951416d7ce68c541881a",
+        "0766ed69177114878b62f708fbdd6761ffb2cf3a5f134a7524dd92b1a83289cd",
+        "c56f5954cddcfcbedf50a5eaf2d1ee86287d9b34beb910e9fc558f22f3718ea7",
+        "e71e587a2f5a0f87d580de036afa62c7bee81875b28e2816d4266d4ea2a3de34",
+        "1ebda436e523c17915a43d068368f4238970c71d583e4bf53ab55e666f4508d4",
+        "7e03cf2de6cb9d7ae3884a3d0b37874f70d8dfd895262a9daab48609c83d2b1d"
+      ]
+    },
+    {
+      "path": "server/Mitsubunkun-Server-Source-Materials-win-arm64-2.0.2.zip.sha256",
+      "size": 122,
+      "sha256": "308951eadc2ef25c5a008474b8d630d59382ea6ff24018c153db64a0e78b72e4",
+      "parts": [
+        "308951eadc2ef25c5a008474b8d630d59382ea6ff24018c153db64a0e78b72e4"
+      ]
+    },
+    {
+      "path": "server/Neokikoeru-Codec-Corresponding-Source-1.6.9.zip",
+      "size": 43396756,
+      "sha256": "b528af3f4600bf97bccd56c91a5c8431f4aed2dce107aecb760ba99ec610cf7e",
+      "parts": [
+        "b528af3f4600bf97bccd56c91a5c8431f4aed2dce107aecb760ba99ec610cf7e"
+      ]
+    },
+    {
+      "path": "server/Neokikoeru-FFmpeg-Windows-arm64-8.1.1-source.zip",
+      "size": 101060646,
+      "sha256": "9a402de3155fbeb7cfe176d4252cfe5c2d5d40733191e41deccd3141fdf41cc0",
+      "parts": [
+        "f7f939b38ed4ed6677d2d9d0da5310cb387d8fb7859e2d92e178b96ee4370620",
+        "99236745de4cb0899f52cf57a56b5da92e9ad844a9c448e039c5c3fa62ec723c",
+        "a6d2225faa01eb0716a6881f7f09c089120288b10519763c58f65d246801f302"
+      ]
+    },
+    {
+      "path": "server/Neokikoeru-Whisper-Windows-arm64-1.9.6-source.zip",
+      "size": 10194056,
+      "sha256": "2f1e400b4e66f41afab1ce393f1ab28f224bf654b033b10c1f213d0b45f9ac98",
+      "parts": [
+        "2f1e400b4e66f41afab1ce393f1ab28f224bf654b033b10c1f213d0b45f9ac98"
+      ]
+    }
+  ]
+}
